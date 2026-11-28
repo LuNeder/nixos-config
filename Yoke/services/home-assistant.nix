@@ -48,6 +48,27 @@
 
     customComponents = [
       pkgs.home-assistant-custom-components.valetudo
+      (pkgs.buildHomeAssistantComponent rec {
+        owner = "stncttr908";
+        domain = "zengge_ble";
+        version = "0.3.0";
+      
+        src = pkgs.fetchFromGitHub {
+          owner = "stncttr908";
+          repo = "ha-zengge-ble";
+          rev = "1870c57c93bd3f76b4b07be952c83dd3a385ec15";
+          hash = "sha256-vM+rxX0ZHB8saHUY9QjcaNPI4unrsq54Dkzu8++Xiew=";
+        };
+        dependencies = [
+          pkgs.python3Packages.bleak-retry-connector
+        ];
+        meta = {
+          description = "Control Suprlife BLE LED strips directly from Home Assistant.";
+          homepage = "https://github.com/stncttr908/ha-zengge-ble";
+          license = lib.licenses.mit;
+          maintainers = with lib.maintainers; [ luNeder ];
+        };
+      })
     ];
 
     customLovelaceModules = [

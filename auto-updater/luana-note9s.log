@@ -1,0 +1,107 @@
+warning: Git tree '/tmp/nix-cache-compiler/repo' is dirty
+Using saved setting for 'extra-substituters = https://bincache.yoke.sereia.gay https://nixos-raspberrypi.cachix.org' from ~/.local/share/nix/trusted-settings.json.
+Using saved setting for 'extra-trusted-public-keys = yoke-bin-cache:ddWddUNLU59tCn5o6xwweO88tXpcnJql6pqpF2aYkc4= nixos-raspberrypi.cachix.org-1:4iMO9LXa8BqhU+Rpg6LQKiGa2lsNh/j2oiYLNOQ5sPI=' from ~/.local/share/nix/trusted-settings.json.
+warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
+
+response body:
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>; retrying in 44 ms (attempt 1/5)
+warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
+
+response body:
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>; retrying in 165 ms (attempt 2/5)
+warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
+
+response body:
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>; retrying in 259 ms (attempt 3/5)
+warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
+
+response body:
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>; retrying in 353 ms (attempt 4/5)
+warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
+
+         response body:
+
+         <html>
+         <head><title>502 Bad Gateway</title></head>
+         <body>
+         <center><h1>502 Bad Gateway</h1></center>
+         <hr><center>nginx</center>
+         </body>
+         </html>
+error:
+       … from call site
+         at /nix/store/h8808g0kqpb648qbnjw2sqwladyslqrj-source/flake.nix:121:24:
+          120|         };
+          121|         luana-note9s = system-manager.lib.makeSystemConfig {
+             |                        ^
+          122|           # Specify your system configuration modules here, for example,
+
+       … while calling 'makeSystemConfig'
+         at /nix/store/cklnbwi7qz0cbhxg2adb731b7dh1l8i8-source/nix/lib.nix:46:7:
+           45|     makeSystemConfig =
+           46|       {
+             |       ^
+           47|         modules,
+
+       … from call site
+         at /nix/store/cklnbwi7qz0cbhxg2adb731b7dh1l8i8-source/nix/lib.nix:221:7:
+          220|       in
+          221|       checkNixpkgsRelease allowUnsupportedNixpkgs (returnIfNoAssertions toplevel);
+             |       ^
+          222|
+
+       … while calling 'checkNixpkgsRelease'
+         at /nix/store/cklnbwi7qz0cbhxg2adb731b7dh1l8i8-source/nix/lib.nix:12:30:
+           11|   checkNixpkgsRelease =
+           12|     allowUnsupportedNixpkgs: value:
+             |                              ^
+           13|     if allowUnsupportedNixpkgs || lib.elem lib.trivial.release supportedReleases then
+
+       … while calling the 'throw' builtin
+         at /nix/store/cklnbwi7qz0cbhxg2adb731b7dh1l8i8-source/nix/lib.nix:16:7:
+           15|     else
+           16|       throw ''
+             |       ^
+           17|         This version of system-manager is meant to be used with nixpkgs ${lib.concatStringsSep " or " supportedReleases}, but you are using nixpkgs ${lib.trivial.release}.
+
+       error: This version of system-manager is meant to be used with nixpkgs 26.11, but you are using nixpkgs 27.05.
+
+       system-manager follows the same branching model as home-manager:
+         - the main branch tracks nixos-unstable
+         - the release-XX.YY branches track the matching nixpkgs stable release
+
+       Either point system-manager at the release-27.05 branch:
+
+         inputs.system-manager.url = "github:numtide/system-manager/release-27.05";
+
+       or make your nixpkgs input follow nixos-26.11.
+
+       Set `allowUnsupportedNixpkgs = true;` in `makeSystemConfig` to bypass this check.

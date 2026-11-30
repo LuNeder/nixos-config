@@ -11,7 +11,7 @@ response body:
 <center><h1>502 Bad Gateway</h1></center>
 <hr><center>nginx</center>
 </body>
-</html>; retrying in 44 ms (attempt 1/5)
+</html>; retrying in 5 ms (attempt 1/5)
 warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
 
 response body:
@@ -22,7 +22,7 @@ response body:
 <center><h1>502 Bad Gateway</h1></center>
 <hr><center>nginx</center>
 </body>
-</html>; retrying in 165 ms (attempt 2/5)
+</html>; retrying in 10 ms (attempt 2/5)
 warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
 
 response body:
@@ -33,7 +33,7 @@ response body:
 <center><h1>502 Bad Gateway</h1></center>
 <hr><center>nginx</center>
 </body>
-</html>; retrying in 259 ms (attempt 3/5)
+</html>; retrying in 34 ms (attempt 3/5)
 warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
 
 response body:
@@ -44,7 +44,7 @@ response body:
 <center><h1>502 Bad Gateway</h1></center>
 <hr><center>nginx</center>
 </body>
-</html>; retrying in 353 ms (attempt 4/5)
+</html>; retrying in 619 ms (attempt 4/5)
 warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
 
          response body:
@@ -58,7 +58,7 @@ warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': H
          </html>
 error:
        … from call site
-         at /nix/store/h8808g0kqpb648qbnjw2sqwladyslqrj-source/flake.nix:121:24:
+         at /nix/store/g25gd0gq50a0f695gqc3mmf1wxkc2pd8-source/flake.nix:121:24:
           120|         };
           121|         luana-note9s = system-manager.lib.makeSystemConfig {
              |                        ^

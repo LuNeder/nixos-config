@@ -11,7 +11,7 @@ response body:
 <center><h1>502 Bad Gateway</h1></center>
 <hr><center>nginx</center>
 </body>
-</html>; retrying in 10 ms (attempt 1/5)
+</html>; retrying in 9 ms (attempt 1/5)
 warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
 
 response body:
@@ -22,7 +22,7 @@ response body:
 <center><h1>502 Bad Gateway</h1></center>
 <hr><center>nginx</center>
 </body>
-</html>; retrying in 53 ms (attempt 2/5)
+</html>; retrying in 29 ms (attempt 2/5)
 warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
 
 response body:
@@ -33,7 +33,7 @@ response body:
 <center><h1>502 Bad Gateway</h1></center>
 <hr><center>nginx</center>
 </body>
-</html>; retrying in 186 ms (attempt 3/5)
+</html>; retrying in 87 ms (attempt 3/5)
 warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
 
 response body:
@@ -44,7 +44,7 @@ response body:
 <center><h1>502 Bad Gateway</h1></center>
 <hr><center>nginx</center>
 </body>
-</html>; retrying in 679 ms (attempt 4/5)
+</html>; retrying in 259 ms (attempt 4/5)
 warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
 
          response body:
@@ -58,35 +58,35 @@ warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': H
          </html>
 error:
        … from call site
-         at /nix/store/x2qzadwg3rp28zwxbww11iws0bndnmcl-source/flake.nix:121:24:
+         at /nix/store/2dmfl977n7cky7abrvbwisk6qi6m8lpc-source/flake.nix:121:24:
           120|         };
           121|         luana-note9s = system-manager.lib.makeSystemConfig {
              |                        ^
           122|           # Specify your system configuration modules here, for example,
 
        … while calling 'makeSystemConfig'
-         at /nix/store/cklnbwi7qz0cbhxg2adb731b7dh1l8i8-source/nix/lib.nix:46:7:
+         at /nix/store/7d4dnzq750q18429ssyk8y1qbfb41z6r-source/nix/lib.nix:46:7:
            45|     makeSystemConfig =
            46|       {
              |       ^
            47|         modules,
 
        … from call site
-         at /nix/store/cklnbwi7qz0cbhxg2adb731b7dh1l8i8-source/nix/lib.nix:221:7:
+         at /nix/store/7d4dnzq750q18429ssyk8y1qbfb41z6r-source/nix/lib.nix:221:7:
           220|       in
           221|       checkNixpkgsRelease allowUnsupportedNixpkgs (returnIfNoAssertions toplevel);
              |       ^
           222|
 
        … while calling 'checkNixpkgsRelease'
-         at /nix/store/cklnbwi7qz0cbhxg2adb731b7dh1l8i8-source/nix/lib.nix:12:30:
+         at /nix/store/7d4dnzq750q18429ssyk8y1qbfb41z6r-source/nix/lib.nix:12:30:
            11|   checkNixpkgsRelease =
            12|     allowUnsupportedNixpkgs: value:
              |                              ^
            13|     if allowUnsupportedNixpkgs || lib.elem lib.trivial.release supportedReleases then
 
        … while calling the 'throw' builtin
-         at /nix/store/cklnbwi7qz0cbhxg2adb731b7dh1l8i8-source/nix/lib.nix:16:7:
+         at /nix/store/7d4dnzq750q18429ssyk8y1qbfb41z6r-source/nix/lib.nix:16:7:
            15|     else
            16|       throw ''
              |       ^

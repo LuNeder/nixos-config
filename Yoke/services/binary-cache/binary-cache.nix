@@ -2,6 +2,7 @@
   # Server configuration
   services.nix-serve = {
     enable = true;
+    package = pkgs.nix-serve-ng; # nix-serve broken
     port = 2025;
     openFirewall = true;
     bindAddress = "0.0.0.0"; # https://github.com/miyagawa/Starman/issues/149

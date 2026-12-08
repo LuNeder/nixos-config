@@ -536,11 +536,11 @@
         "systems": "systems_4"
       },
       "locked": {
-        "lastModified": 1796345251,
-        "narHash": "sha256-uW+OtV7QOlT3lmf2Xz5+PHOG1kE0CfBT8w1fg8rACSI=",
+        "lastModified": 1796629120,
+        "narHash": "sha256-g97PJIfNKuUwJUu1wNjh5WIZA3ZMrFC0cCyEwRpEaVk=",
         "owner": "Infinidoge",
         "repo": "nix-minecraft",
-        "rev": "fcb84e73ad9601b13be72a1f0c47b72306b6de29",
+        "rev": "54f9705c127debdf3c1ddb8d741624ff49808a44",
         "type": "github"
       },
       "original": {
@@ -981,11 +981,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796303628,
-        "narHash": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
+        "lastModified": 1796436265,
+        "narHash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=",
         "owner": "Mic92",
         "repo": "sops-nix",
-        "rev": "d797e27c9d03344ffafabb8552549441517b04df",
+        "rev": "c60841d57ffe90c58b845298e873b63cca15afdd",
         "type": "github"
       },
       "original": {
@@ -1003,11 +1003,11 @@
         "userborn": "userborn"
       },
       "locked": {
-        "lastModified": 1796297097,
-        "narHash": "sha256-nwkxSRXkb71KaMXFv4eitNmvCdyup0xqt1Kg27ibSUY=",
+        "lastModified": 1796690513,
+        "narHash": "sha256-Qj+O1zwZ9IPWdmKHy8pa7q0nFGcYjjgEiG120ZhaB9M=",
         "owner": "numtide",
         "repo": "system-manager",
-        "rev": "c4a8dc72b843f38bf203e07f1b6f60b63315df22",
+        "rev": "f4fcf9d73fb25bc0ac932c4132806dfcce9d5fe6",
         "type": "github"
       },
       "original": {

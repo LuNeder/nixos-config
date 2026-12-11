@@ -745,13 +745,6 @@
   # Tailscale
   services.tailscale.enable = true;
 
-  # Syncthing (enabled in common.nix)
-  services.syncthing = {
-    user = "luana";
-    dataDir = "/home/luana/Documents";    # Default folder for new synced folders
-    configDir = "/home/luana/.config/syncthing";   # Folder for Syncthing's settings and keys
-  };
-
   # VirtualBox
   virtualisation.virtualbox.host.enable = true;
   users.extraGroups.vboxusers.members = [ "luana" ];

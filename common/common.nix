@@ -79,9 +79,6 @@
 
   environment.sessionVariables.CARGO_MOMMYS_ROLES = "big sis";
 
-  # Syncthing
-  services.syncthing.enable = true;
-
   # fwupd
   services.fwupd.enable = true;
 

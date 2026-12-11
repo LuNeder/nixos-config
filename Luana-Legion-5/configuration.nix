@@ -72,9 +72,6 @@
   pkgs.baobab
   pkgs.github-desktop
   pkgs.godot_4
-  # inputs.nix-software-center.packages.${pkgs.stdenv.hostPlatform.system}.nix-software-center # TODO: Broken (The ‘gnome.adwaita-icon-theme’ was moved to top-level. Please use ‘pkgs.adwaita-icon-theme’ directly.)
-  # inputs.nixos-conf-editor.packages.${pkgs.stdenv.hostPlatform.system}.nixos-conf-editor # TODO: Broken (The ‘gnome.adwaita-icon-theme’ was moved to top-level. Please use ‘pkgs.adwaita-icon-theme’ directly.)
-  inputs.snow.packages.${pkgs.stdenv.hostPlatform.system}.snow
   pkgs.gparted
   pkgs.alvr
   pkgs.prismlauncher 

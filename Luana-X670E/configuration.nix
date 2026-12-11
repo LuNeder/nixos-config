@@ -106,8 +106,20 @@
       #'';
       secureBoot.enable = true;
       style = {
-        wallpapers = [ "${builtins.fetchGit{url = "https://github.com/qdwp/CyberRe.git";}}/CyberRe/background.png" ];
-        #wallpapers = [ "${builtins.fetchGit{url = "https://github.com/Patato777/dotfiles.git";}}/grub/themes/virtuaverse/background.png" ];
+        wallpapers = [ # Randomizes on boot if more than 1
+          "${pkgs.fetchFromGitHub{
+            owner = "qdwp";
+            repo = "CyberRe";
+            rev = "c8398413ca65b203bbb80c0805c9fb46a7d0b6b0";
+            hash = "sha256-FH/KmmANlxfztroBD1rVdA/XxCGxJPT4CeWWmNs+CIg=";
+          }}/CyberRe/background.png"
+          #"${pkgs.fetchFromGitHub{ # For laptop
+          #  owner = "Patato777";
+          #  repo = "dotfiles";
+          #  rev = "cc363921707807d7ad3e36b462f0df793a0fe18a";
+          #  hash = "sha256-fpXGFNrzbV6K9hoZRX4tGieTLzhpPeGm6wn8CF4OGow=";
+          #}}/grub/themes/virtuaverse/background.png"
+        ];
         graphicalTerminal.background = "FF000000";
 
       };
@@ -450,7 +462,7 @@
 
   # Enable the KDE Plasma Desktop Environment.
   services.displayManager.sddm.enable = true;
-  services.displayManager.sddm.wayland.enable = false;
+  services.displayManager.sddm.wayland.enable = true;
   services.desktopManager.plasma6.enable = true; # TODO: seems to be slop now, find new DE
   home-manager.useGlobalPkgs = true;
   home-manager.useUserPackages = true;

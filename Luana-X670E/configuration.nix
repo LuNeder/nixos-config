@@ -17,27 +17,9 @@
       ./sync.nix # auto sync to NAS
     ];
 
-# Broken due to uutils issue #6351 # TODO: Wait for fix  # No GNU on this house! Use Uutils instead of GNU coreutils
-#  system.replaceRuntimeDependencies = [{
-#     original = pkgs.coreutils;
-#      replacement = pkgs.uutils-coreutils-noprefix.overrideAttrs (old: {
-#       name = pkgs.coreutils.name;
-#     });
-#   }{
-#     original = pkgs.pkgs.pkgsMusl.coreutils;
-#     replacement = pkgs.pkgs.pkgsMusl.uutils-coreutils-noprefix.overrideAttrs (old: {
-#       name = pkgs.pkgs.pkgsMusl.coreutils.name;
-#     });
-#   }{
-#     original = pkgs.pkgsGnu.coreutils;
-#     replacement = pkgs.pkgsGnu.uutils-coreutils-noprefix.overrideAttrs (old: {
-#       name = pkgs.pkgsGnu.coreutils.name;
-#     });
-#   }]; # TODO: pkgs.pkgsNoCu
+  # TODO: Port Chimera Linux bsdutils to get rid of gnu coreutils and slopped uutils
 
-
-
-  # TODO: FIX - URGENT ###### Use Musl
+  # TODO: FIX - Use Musl
    nixpkgs = {
                 hostPlatform = { system = "x86_64-linux";
                 };#  config = "x86_64-unknown-linux-musl"; };
@@ -177,7 +159,7 @@
     # inputs.compiz.packages.${pkgs.stdenv.hostPlatform.system}.default # todo: Broken (maybe just updating fixes it?)
     pkgs.python3Packages.pygobject3
     pkgs.pkgsNoCu.thunderbird
-    pkgs.uutils-coreutils-noprefix # not good enough, here just while I don't fix the full replace
+    pkgs.uutils-coreutils-noprefix # TODO: Chimera Linux bsdutils
     pkgs.gparted
     pkgs.ntfs3g
     pkgs.e2fsprogs
@@ -461,14 +443,6 @@
     "com.github.tchx84.Flatseal"
   ];
 
-  # Enable the X11 windowing system.
-  services.xserver.enable = true;
-
-  # Enable the XFCE Desktop Environment.
-  # services.xserver.displayManager.lightdm.enable = true;
-  services.xserver.desktopManager.xfce.enable = true;
-  programs.xfconf.enable = true;
-
   # Enable the COSMIC Desktop Environment.
   #services.desktopManager.cosmic.enable = true;
   # services.displayManager.cosmic-greeter.enable = true;
@@ -477,7 +451,7 @@
   # Enable the KDE Plasma Desktop Environment.
   services.displayManager.sddm.enable = true;
   services.displayManager.sddm.wayland.enable = false;
-  services.desktopManager.plasma6.enable = true;
+  services.desktopManager.plasma6.enable = true; # TODO: seems to be slop now, find new DE
   home-manager.useGlobalPkgs = true;
   home-manager.useUserPackages = true;
   home-manager.sharedModules = [ inputs.plasma-manager.homeModules.plasma-manager ];
@@ -501,12 +475,6 @@
   home-manager.backupFileExtension = "hm.bkp";
   home-manager.users.luana = {
     home.stateVersion = "23.11";
-
-    # Autostart Compiz
-    xfconf.settings = {
-      xfce4-session."sessions/Failsafe/Client1_Command" = [ "xfsettingsd" ];
-      xfce4-session."sessions/Failsafe/Client0_Command" = [ "compiz" ];
-    };
 
     home.file = {
       # StardustXR (needs to be compiled at ~/Documentos/GitHub/StartustXR/*, see zsh aliases on common.nix)
@@ -573,15 +541,6 @@
         Comment=
         RunHook=0'';
 
-      # Autostart plank
-      "autostart/plank.desktop".text = ''
-        [Desktop Entry]
-        Type=Application
-        Name=Plank
-        Exec=plank
-        Comment=
-        RunHook=0'';
-
       # Autostart crystal-dock
       "autostart/crystal-dock.desktop".text = ''
         [Desktop Entry]
@@ -645,7 +604,6 @@
   gtk.iconCache.enable = false; # Broken
 
 
-  environment.sessionVariables.CURR_SPECIALISATION = "base"; # TODO: problem - this only updates on reboot
   systemd.services.remove-openvr-bkp-file = {
       wantedBy = [ "multi-user.target" ];
       serviceConfig.ExecStart = pkgs.writeShellScript "rmovrbkp" "rm -v -f /home/luana/.config/openvr/openvrpaths.vrpath.hm.bkp";
@@ -793,8 +751,6 @@
     dataDir = "/home/luana/Documents";    # Default folder for new synced folders
     configDir = "/home/luana/.config/syncthing";   # Folder for Syncthing's settings and keys
   };
-
-  # services.transmission.enable = true;
 
   # VirtualBox
   virtualisation.virtualbox.host.enable = true;

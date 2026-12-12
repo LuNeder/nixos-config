@@ -72,9 +72,6 @@
   pkgs.baobab
   pkgs.github-desktop
   pkgs.godot_4
-  # inputs.nix-software-center.packages.${pkgs.stdenv.hostPlatform.system}.nix-software-center # TODO: Broken (The ‘gnome.adwaita-icon-theme’ was moved to top-level. Please use ‘pkgs.adwaita-icon-theme’ directly.)
-  # inputs.nixos-conf-editor.packages.${pkgs.stdenv.hostPlatform.system}.nixos-conf-editor # TODO: Broken (The ‘gnome.adwaita-icon-theme’ was moved to top-level. Please use ‘pkgs.adwaita-icon-theme’ directly.)
-  inputs.snow.packages.${pkgs.stdenv.hostPlatform.system}.snow
   pkgs.gparted
   pkgs.alvr
   pkgs.prismlauncher 
@@ -296,13 +293,6 @@
       kdePackages.kate
     #  thunderbird
     ];
-  };
-
-  # Syncthing (enabled in common.nix)
-  services.syncthing = {
-    user = "luana";
-    dataDir = "/home/luana/Documents";    # Default folder for new synced folders
-    configDir = "/home/luana/.config/syncthing";   # Folder for Syncthing's settings and keys
   };
 
   # Some programs need SUID wrappers, can be configured further or are

@@ -20,7 +20,7 @@ in {
     nextcloud = {
       inherit hostName;
 
-      package = pkgs.nextcloud34;
+      package = pkgs.nextcloud35;
       enable = true;
 
       https = true;

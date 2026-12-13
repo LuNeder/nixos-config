@@ -2,12 +2,9 @@
 { pkgs, inputs, outputs, config, home-manager, lib, stdenv, fetchFromGitHub, rustPlatform, ... }: {
   imports = [ ./common.nix ];
 
-  # Bluetooth GUI
-  services.blueman.enable = true;
-
   # Common Packages
   environment.systemPackages = [
-    pkgs.pkgsCu.nvtopPackages.full
+    pkgs.nvtop
     pkgs.xfce4-terminal
     pkgs.tuba
     inputs.librepods.packages.${pkgs.stdenv.hostPlatform.system}.default

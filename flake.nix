@@ -79,9 +79,9 @@
             specialArgs = {inherit inputs outputs;};
             modules = [ ./Luana-X670E/configuration.nix ];
         });
-        Luana-Legion-5 = ( nixpkgs.lib.nixosSystem {
+        Sanni = ( nixpkgs.lib.nixosSystem {
             specialArgs = {inherit inputs outputs;};
-            modules = [ ./Luana-Legion-5/configuration.nix ];
+            modules = [ ./Sanni/configuration.nix ];
         });
         Yoke = ( nixpkgs.lib.nixosSystem {
             specialArgs = {inherit inputs outputs;};

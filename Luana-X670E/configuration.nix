@@ -453,6 +453,7 @@
     "net.sourceforge.scidavis"
     "com.ultimaker.cura"
     "com.github.tchx84.Flatseal"
+    "com.adilhanney.saber"
   ];
 
   # Enable the COSMIC Desktop Environment.

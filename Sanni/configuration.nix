@@ -58,6 +58,7 @@
   pkgs.kdePackages.qtwebsockets # for KDE Home Assistant applet
   pkgs.kdePackages.kamera
   pkgs.pmbootstrap
+  pkgs.rnote
   ];
 
   # Steam
@@ -74,7 +75,11 @@
   ];
   services.flatpak.packages = [
    "com.valvesoftware.SteamLink"
+   "com.adilhanney.saber"
   ];
+
+  # Latest kernel, needed for audio
+  boot.kernelPackages = pkgs.pkgsGnu.linuxPackages_latest;
 
   # Kernel Modules
   boot.extraModulePackages = with config.boot.kernelPackages; [
@@ -157,7 +162,7 @@
 
   home-manager.backupFileExtension = "hm.bkp";
   home-manager.users.luana = {
-    home.stateVersion = "25.11";
+    home.stateVersion = "26.05";
 
     home.file = {
       ".local/share/applications/Steam.desktop" = { 
@@ -201,7 +206,7 @@
   };
 
   # Enable touchpad support (enabled default in most desktopManager).
-   services.libinput.enable = true;
+  # services.libinput.enable = true;
 
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.luana = {

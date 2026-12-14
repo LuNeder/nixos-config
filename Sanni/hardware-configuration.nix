@@ -39,28 +39,27 @@
 
   hardware.sensor.iio.enable = true; # Tablet rotation TODO: Not working
 
-  boot.initrd.unl0kr = {  # Touchscreen input for disk encryption TODO: Touch input not working
+  boot.initrd.unl0kr = {
     enable = true;
-    allowVendorDrivers = true;
   };
 
   # Fingerprint
   services.fprintd = {
     enable = true;
-    #tod = {
-    #  enable = true;
-    #  driver = pkgs.libfprint-2-tod1-goodix-550a;
-    #};
   };
 
   # Audio TODO: NOT WORKING
   hardware.firmware = [
     pkgs.sof-firmware
-    pkgs.alsa-firmware
+    #pkgs.alsa-firmware
   ];
   environment.systemPackages = [
     pkgs.pavucontrol
     pkgs.alsa-ucm-conf
+    pkgs.alsa-utils
+    pkgs.plasmavantage
+    pkgs.pulseaudioFull
+    pkgs.qpwgraph
   ];
   environment = {
     sessionVariables.ALSA_CONFIG_UCM2 = "${pkgs.alsa-ucm-conf}/share/alsa/ucm2";

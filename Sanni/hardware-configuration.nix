@@ -2,7 +2,14 @@
 # and may be overwritten by future invocations.  Please make changes
 # to /etc/nixos/configuration.nix instead.
 { config, lib, pkgs, modulesPath, ... }:
-
+let
+  ucm-fixed = (pkgs.alsa-ucm-conf.overrideAttrs { # Needed for audio, might be able to be removed once a new ucm-conf release comes out
+    postFixup = ''
+      mkdir -p $out/share/alsa/ucm2/codecs/rt721+rt1320
+      echo "# Empty file so audio codecs can load (https://github.com/alsa-project/alsa-ucm-conf/pull/852)" >> $out/share/alsa/ucm2/codecs/rt721+rt1320/init.conf
+    '';
+  });
+in
 {
   imports =
     [ (modulesPath + "/installer/scan/not-detected.nix")
@@ -47,25 +54,26 @@
   services.fprintd = {
     enable = true;
   };
+  security.pam.services.login.fprintAuth = false; # Avoid 30s hang on SDDM. Disables fprint on 1st login, but password is needed for kwallet anyway
 
-  # Audio TODO: NOT WORKING
+  # Audio
   hardware.firmware = [
     pkgs.sof-firmware
-    #pkgs.alsa-firmware
+    pkgs.alsa-firmware
   ];
   environment.systemPackages = [
     pkgs.pavucontrol
-    pkgs.alsa-ucm-conf
+    ucm-fixed
     pkgs.alsa-utils
     pkgs.plasmavantage
     pkgs.pulseaudioFull
     pkgs.qpwgraph
   ];
   environment = {
-    sessionVariables.ALSA_CONFIG_UCM2 = "${pkgs.alsa-ucm-conf}/share/alsa/ucm2";
-    variables.ALSA_CONFIG_UCM2 = "${pkgs.alsa-ucm-conf}/share/alsa/ucm2";
-    sessionVariables.ALSA_CONFIG_UCM = "${pkgs.alsa-ucm-conf}/share/alsa/ucm";
-    variables.ALSA_CONFIG_UCM = "${pkgs.alsa-ucm-conf}/share/alsa/ucm";
+    sessionVariables.ALSA_CONFIG_UCM2 = "${ucm-fixed}/share/alsa/ucm2";
+    variables.ALSA_CONFIG_UCM2 = "${ucm-fixed}/share/alsa/ucm2";
+    sessionVariables.ALSA_CONFIG_UCM = "${ucm-fixed}/share/alsa/ucm";
+    variables.ALSA_CONFIG_UCM = "${ucm-fixed}/share/alsa/ucm";
   };
 
   networking.hostId = "abcdef21";

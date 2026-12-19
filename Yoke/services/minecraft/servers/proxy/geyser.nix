@@ -15,15 +15,15 @@ in {
     symlinks = {
       "plugins/Geyser.jar" = pkgs.fetchurl rec {
         pname = "geyser";
-        version = "2.11.3";
-        url = geyserUrl pname version "1247";
-        hash = "sha256-PvZLiv6HeIc8BuVeiac/gQkhR4GrH5ZGNgMaUtLu5hk=";
+        version = "2.12.2";
+        url = geyserUrl pname version "1344";
+        hash = "sha256-OHuhteXnWjZVZayD4fTaY3S7Vj9r+LgUAx588OtVlEY=";
       };
       "plugins/Floodgate.jar" = pkgs.fetchurl rec {
         pname = "floodgate";
         version = "2.2.5";
-        url = geyserUrl pname version "141";
-        hash = "sha256-ZJg1Ai3jf/CSVfxibUv+e8KjuSbQew368fUeEr83AB0=";
+        url = geyserUrl pname version "143";
+        hash = "sha256-bwe7Xgx7oxyRzCTnu/g7G2tIEF/SOsVPe1GQ7ddyARM=";
       };
     };
     files = {

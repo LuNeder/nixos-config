@@ -17,6 +17,7 @@
     files = {
       "config/paper-global.yml".value = {
         proxies.bungee-cord = {
+          enabled = true;
           online-mode = true;
           proxy-protocol = true;
         };

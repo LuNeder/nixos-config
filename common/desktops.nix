@@ -19,6 +19,7 @@
     pkgs.pmbootstrap
     pkgs.android-tools
     pkgs.eddie
+    pkgs.uxplay
   ];
 
   # Thunderbird

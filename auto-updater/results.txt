@@ -1,10 +1,10 @@
-bot: Auto Update (2 Failures, 6 Succeeded)
+bot: Auto Update (6 Failures, 2 Succeeded)
 
 Fabricator: FAIL
-Luana-X670E: SUCCESS
-Sanni: SUCCESS
-Yoke: SUCCESS
+Luana-X670E: FAIL
+Sanni: FAIL
+Yoke: FAIL
 ilbl-dash: FAIL
-oraclevps: SUCCESS
+oraclevps: FAIL
 Luana-Fairphone6: SUCCESS
 luana-note9s: SUCCESS

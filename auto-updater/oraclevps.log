@@ -1,0 +1,423 @@
+building the system configuration...
+warning: Git tree '/tmp/nix-cache-compiler/repo' is dirty
+Using saved setting for 'extra-substituters = https://bincache.yoke.sereia.gay https://nixos-raspberrypi.cachix.org' from ~/.local/share/nix/trusted-settings.json.
+Using saved setting for 'extra-trusted-public-keys = yoke-bin-cache:ddWddUNLU59tCn5o6xwweO88tXpcnJql6pqpF2aYkc4= nixos-raspberrypi.cachix.org-1:4iMO9LXa8BqhU+Rpg6LQKiGa2lsNh/j2oiYLNOQ5sPI=' from ~/.local/share/nix/trusted-settings.json.
+warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
+
+response body:
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>; retrying in 68 ms (attempt 1/5)
+warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
+
+response body:
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>; retrying in 81 ms (attempt 2/5)
+warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
+
+response body:
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>; retrying in 225 ms (attempt 3/5)
+warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
+
+response body:
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>; retrying in 38 ms (attempt 4/5)
+warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
+
+         response body:
+
+         <html>
+         <head><title>502 Bad Gateway</title></head>
+         <body>
+         <center><h1>502 Bad Gateway</h1></center>
+         <hr><center>nginx</center>
+         </body>
+         </html>
+these 201 derivations will be built:
+  /nix/store/03dnpvm41cyqca0apb6gybqhh48ickk7-config.json.drv
+  /nix/store/2618r7zhq9plsmysby5d1s4g330k4n1l-acme-setup-privileged.drv
+  /nix/store/l90cz6gxv82bw2mr0m06ld3pahi115bn-unit-script-acme-setup-start.drv
+  /nix/store/0751nlrj4ayxcrk8xsw5mwzcirki6pzx-unit-acme-setup.service.drv
+  /nix/store/0jdvfdi9rnylknk79gxfn4fsjzpmzxj1-unit-systemd-timesyncd.service.drv
+  /nix/store/qgp5hryvdpxndc6smmlxsjcq0sdi303z-etc-systemd-journald.conf.drv
+  /nix/store/mx5di42fkc4cdpg0v8akg3cbqn8bf96h-X-Restart-Triggers-systemd-journald-.drv
+  /nix/store/0saavpmpd4ab4iicjs2ig2mrrz2xxjap-unit-systemd-journald-.service.drv
+  /nix/store/1i0wmplhpmp7rr1r8x8cr9k7lgmwbpb2-unit-acme-renew-cryptpad.rp.sereia.gay.timer.drv
+  /nix/store/dk7zj0qlk66pckpllm5jdq84v6np6qiz-unit-script-network-addresses-ens3-start.drv
+  /nix/store/yv2yzjhn7376xziy9rvma0h2bqvbx3na-unit-script-network-addresses-ens3-pre-stop.drv
+  /nix/store/1k23lgh4fb7617r135ls11h3yvcfmk11-unit-network-addresses-ens3.service.drv
+  /nix/store/1p8yba5v9mcibdlkjfbap5vs5apkdg7g-unit-systemd-remount-fs.service.drv
+  /nix/store/1wr857kz7dxinqaa14mk6i34vq1ymr0p-etc-environment.d-50-systemd-path.conf.drv
+  /nix/store/1xh04rcbml1ipd4c41sym6y2mpfwwgps-unit-sleep-actions.service.drv
+  /nix/store/202lb5iza33yfff5nm03dzd80i90g68k-unit-systemd-update-utmp.service.drv
+  /nix/store/20xv6ai4mkh48p76j4p89c84fa874clg-X-Restart-Triggers-systemd-journald.drv
+  /nix/store/23dy52jmqa03ahvzz4i2j7x3mizyh65n-initrd-bin-env.drv
+  /nix/store/25079r34g4cgxw4yakn7cq0lsia866hh-unit-systemd-hostnamed.service.drv
+  /nix/store/27hx3bn66kwivrr6x8zwddy5czl1c2ak-unit-serial-getty-.service.drv
+  /nix/store/2knsplf5y121m7zkrgmpbgmllxbmfz3n-unit-systemd-timedated.service.drv
+  /nix/store/2lliwlgrp46zqc78lz638m8nczi7id1f-unit-logrotate.service.drv
+  /nix/store/2m9xgmmjhq47bi18kz8fqwwnwhf4anvs-unit-systemd-zram-setup-.service.drv
+  /nix/store/h3qahkviqyqhc0l1xgdhqzqlxhr43ajd-unit-script-acme-account-b4fe5d782aa089a0d0ab-start.drv
+  /nix/store/2pzzl5n6s14ig6lcirnm7r0kncp8hvh4-unit-acme-account-b4fe5d782aa089a0d0ab.service.drv
+  /nix/store/2xzlrjv72ih7c93xkj2y94hp0bcnssmc-unit-acme-renew-sandbox.cryptpad.rp.sereia.gay.timer.drv
+  /nix/store/35q75drgvh5pcqygq5f9l7ifhcz1k7id-unit-generate-shutdown-ramfs.service.drv
+  /nix/store/5bg68ir2hrvy8g54773zy5dbp51w15wg-set-environment.drv
+  /nix/store/38i2jv5sha94afan6x7qdnha7w63yzxv-etc-zshenv.drv
+  /nix/store/391ipkgpcwfxby4snj4vxrv9h67kwdpy-unit-acme-renew-photos.rp.sereia.gay.timer.drv
+  /nix/store/3mcsgpim6wxcw6y228iq4hz33w5958h8-acme-postrun.drv
+  /nix/store/3n45csv6344hb57ipxfgw1n9s0aj83q0-acme-postrun.drv
+  /nix/store/46nkhvq15x7ac6b39zxk5lzhn9cap8zj-unit-sshd-vsock-.service.drv
+  /nix/store/4by1rwwmhf0bd9v6n9xnckq1fkph60yw-unit-initrd-find-nixos-closure.service.drv
+  /nix/store/4ggzzjy5ldzfil43vi217r5kmgs7s9vj-users-groups.json.drv
+  /nix/store/4ckfvmakx0fgqxw91m3kvknzmr6p7syj-dry-activate.drv
+  /nix/store/52m2wkv0z4cwfyci1zavpzxapflfbzsb-etc-pam-environment.drv
+  /nix/store/5awlxd4wy6jd9rxmazwijcz4syv2469w-system-generators.drv
+  /nix/store/5p273xqqlsmdisjmdjcm85y7v5qs2j34-system-shutdown.drv
+  /nix/store/5p2m6dw4in588ldrglydsyqxbs7bfhrz-logrotate.conf.drv
+  /nix/store/7pqsqn0w1xvbkjgmxicvnic6dkc6vil9-etc-systemd-system.conf.drv
+  /nix/store/4hiv8pbkn1cd94c6gbg8hna8g4lng5q6-unit-systemd-importd.service.drv
+  /nix/store/4v8adm4zv98wdzj5gahy1cixjwg9p0x9-unit-systemd-nspawn-.service.drv
+  /nix/store/5lvlwn1ksyhyy2b1jrfzv9br74da7gpg-unit-sshd-.service.drv
+  /nix/store/5qq20vkqxsd27qd109vkyy70bzkawxyn-unit-systemd-user-sessions.service.drv
+  /nix/store/6jpc0fisjfl5xnd4drvf1a5mlgy1zrc5-unit-systemd-random-seed.service.drv
+  /nix/store/71zpfp0by5pihh29z5n44w3ndvkxbh40-unit-modprobe-.service.drv
+  /nix/store/7namrk40sz5dz2l3r82ghjasdmfjvl59-unit-systemd-coredump-register.service.drv
+  /nix/store/7snwy89qzqghdif97qnh1y039l05xzhx-unit-systemd-backlight-.service.drv
+  /nix/store/baqg6nfzdpj8xaaqgr7ifcksy2gawjw0-acme-postrun.drv
+  /nix/store/k7vhkgvyyv0rl6f7ijghlndqr432xwdi-unit-script-acme-order-renew-vanilla-map.rp.sereia.gay-start.drv
+  /nix/store/81xp2r0jr0g8qyfyci0vwwkdb0a64yxf-unit-acme-order-renew-vanilla-map.rp.sereia.gay.service.drv
+  /nix/store/84vpjzapjhaljmpkqbxxcdlqilhr4hpz-unit-user-.service.drv
+  /nix/store/8r996kn2cmzdqjnrc0qlykdpmrvbmnpk-unit-systemd-mkswap-.service.drv
+  /nix/store/m44fhllfxsyv95avrn01q78js44vlhqj-nginx.conf.drv
+  /nix/store/pxjjda3cjpajjfv2xapzwjh7pxivd46v-X-Restart-Triggers-nginx-config-reload.drv
+  /nix/store/94dj5rqwvjivfm7gk7k3z7m3p7d63607-unit-nginx-config-reload.service.drv
+  /nix/store/95scpjv3qqik0574cdk7wxhfh6sm27dw-unit-systemd-pcrlogin-.service.drv
+  /nix/store/7hmg0m9gl1qa0hdgwfnq2fn3y1d7qjd5-unit-script-network-local-commands-start.drv
+  /nix/store/99yjyx4qzv6i35b4lj7k4gdd8nbzw7mb-unit-network-local-commands.service.drv
+  /nix/store/9fms7618y6ppwngdlbp7mmmy13hidvmr-unit-systemd-journald.service.drv
+  /nix/store/fly66shkfc3g8dl6c92413pq5n1v1brc-unit-script-acme-order-renew-agenda.rp.sereia.gay-start.drv
+  /nix/store/rb8xz39s6qc9g6vnabmrv8bklayhdivy-acme-postrun.drv
+  /nix/store/9q2qq1zrwj39wnqkidxki7zc4yib8b2m-unit-acme-order-renew-agenda.rp.sereia.gay.service.drv
+  /nix/store/pr37607crplgril9gv8y9mrywsv57bpb-unit-script-acme-order-renew-photos.rp.sereia.gay-start.drv
+  /nix/store/aqn205kwal23g4zzikhmlfm0f4r3dj26-unit-acme-order-renew-photos.rp.sereia.gay.service.drv
+  /nix/store/aq5c4mkihbgh4a35rg4488xwaab05zzx-nix.conf.drv
+  /nix/store/y810xpw17mndfxh869cy12zww8skdvnk-X-Restart-Triggers-nix-daemon.drv
+  /nix/store/aywp1z77rix6cbm7lxyw7bf1bkgqpvwk-unit-nix-daemon.service.drv
+  /nix/store/b18l32s3z5jbpzxv7hk45lyd2azkk6v8-unit-container-getty-.service.drv
+  /nix/store/rpgnn0hv85i1ah09ni4jdfvzwf8j8f2b-unit-script-acme-order-renew-cryptpad.rp.sereia.gay-start.drv
+  /nix/store/b9rx2qydw9bc50h8qxhfr4c4wdis1l27-unit-acme-order-renew-cryptpad.rp.sereia.gay.service.drv
+  /nix/store/bv2va3lqdvxr1fdcxmdxzmp2ch2rvs90-unit-script-acme-sandbox.cryptpad.rp.sereia.gay-start.drv
+  /nix/store/n532znfrk8mdna87mx0a0rvfss2b2m8m-X-Restart-Triggers-acme-sandbox.cryptpad.rp.sereia.gay.drv
+  /nix/store/byfyb0jcxzvvgavrklnsdqndgd4bgkvk-unit-acme-sandbox.cryptpad.rp.sereia.gay.service.drv
+  /nix/store/cbpfk7ghxb49fy3d64iah2k2vjq2y98a-unit-acme-renew-agenda.rp.sereia.gay.timer.drv
+  /nix/store/ccnr9zm9mxpvi1lw7qff7z94qryp718s-unit-systemd-journal-flush.service.drv
+  /nix/store/kfk087aibpykln0pkdqf19df4r5vrgss-firewall-start.drv
+  /nix/store/5v5zgxbi6sjk75dj6vivq9bxvlq6g623-firewall-reload.drv
+  /nix/store/d89m01pw5fcynw4kgwvylliqh4qya0sk-unit-firewall.service.drv
+  /nix/store/aqz6kknkjyhrhq9768hn8h2br60b1c3q-vconsole.conf.drv
+  /nix/store/da1zpligjlwq4lp4gwzkk2mf8v1h9c8n-X-Restart-Triggers-reload-systemd-vconsole-setup.drv
+  /nix/store/fa3b4kaw12p2wxcr455drcli3jiin5cy-unit-reload-systemd-vconsole-setup.service.drv
+  /nix/store/fhvrfm9sv6grpsgli7rk5as695psvijh-unit-systemd-bless-boot.service.drv
+  /nix/store/nidnqanzqcl0bq0rj4d7n9l2szjj74xp-nixos.conf.drv
+  /nix/store/9vw2276zmswgjmqjg9ks656rr6pp2pav-X-Restart-Triggers-systemd-modules-load.drv
+  /nix/store/fq8y4fsvpqddg9i1w26d9g7hs6pi90qf-unit-systemd-modules-load.service.drv
+  /nix/store/9gr365vzkvrj6plg450zg0lmbi0qg7gb-unit-script-acme-agenda.rp.sereia.gay-start.drv
+  /nix/store/m6kl40d3rg6mv1ihhid218lv6rl0y7gg-X-Restart-Triggers-acme-agenda.rp.sereia.gay.drv
+  /nix/store/g74fiw6sfqm54gqxy8dk9a75q5gjcygb-unit-acme-agenda.rp.sereia.gay.service.drv
+  /nix/store/gwgjblrv4zw6pl9nlar58sjhisgj6m01-unit-linger-users.service.drv
+  /nix/store/h5225kypzw6fidbj1n1sn9i8wqglq199-unit-sshd-keygen.service.drv
+  /nix/store/hy10b2mjarclzsw53313x79r2s0qqzyp-unit-prepare-kexec.service.drv
+  /nix/store/rqr2qzbjw10ddl39gcy09gsdwfhbr7mz-extra-udev-rules.drv
+  /nix/store/vqw4gfz8skwzy3zbry47ji3yxiwypcrf-udev-rules.drv
+  /nix/store/ncxcrbay3q6wfq11bm84shdjjhds3s7x-X-Restart-Triggers-systemd-udevd.drv
+  /nix/store/icl8mhqawldxid59nmki0ps7clzk6dq0-unit-systemd-udevd.service.drv
+  /nix/store/ippz0g4mpmli9hlz9xjf5qbmkwgkmxw3-unit-nix-optimise.service.drv
+  /nix/store/j304x77r6hr32prcgsf8qlvclgl9465z-unit-acme-renew-ask.rp.sereia.gay.timer.drv
+  /nix/store/c2am5gpgf6pgy9w8bb64x98ndsqw1whz-X-Restart-Triggers-acme-ask.rp.sereia.gay.drv
+  /nix/store/r3vz4gijb5sg3mj4rzh3l3hqszc4s04y-unit-script-acme-ask.rp.sereia.gay-start.drv
+  /nix/store/j8kx2z44264n8z6j5rh7fy5xh4y0qh82-unit-acme-ask.rp.sereia.gay.service.drv
+  /nix/store/jmdzcz1lqrj1bh5dazi9g42blpgc0ly2-unit-tailscaled.service.drv
+  /nix/store/jn7r2g9pv5vjzxrlv7ray78rzvgczw1b-unit-systemd-makefs-.service.drv
+  /nix/store/jq1hfair0zs7aj9qif3vksf2p2yyyi6c-unit-post-boot.service.drv
+  /nix/store/jq4w075wkfg7dqrb1rva81y9kd6hzlqq-unit-systemd-boot-random-seed.service.drv
+  /nix/store/jq8rg8dhsppdp1gaa9bdfidll7cilx1z-acme-postrun.drv
+  /nix/store/q63s86glg3d3q6f9npj887lms15hhpvy-unit-script-acme-order-renew-sandbox.cryptpad.rp.sereia.gay-start.drv
+  /nix/store/jv5xldmw02vyi1fwmncsrazp75zhnswx-unit-acme-order-renew-sandbox.cryptpad.rp.sereia.gay.service.drv
+  /nix/store/ivcfgihxas15c4lavlkw985n8anp7nnz-X-Restart-Triggers-acme-vanilla-map.rp.sereia.gay.drv
+  /nix/store/q0gplrbaqgcd6bvaxx3gd9jqxfxd4z0h-unit-script-acme-vanilla-map.rp.sereia.gay-start.drv
+  /nix/store/l30s8r8kv1bl6kxj9qvpnmhbq5vyhpxf-unit-acme-vanilla-map.rp.sereia.gay.service.drv
+  /nix/store/l85b0j3kgpiakzakr93a2l1xbxnhdf57-unit-systemd-oomd.service.drv
+  /nix/store/lphb794mv6i35sb8s2jifdc5kj5ldm7h-unit-acme-renew-vanilla-map.rp.sereia.gay.timer.drv
+  /nix/store/m2zy8nw1psvdlg5g3lkymvl4kqixh181-unit-logrotate-checkconf.service.drv
+  /nix/store/m4982d266gpndkgxy7zrdyjhsfwz6mrs-unit-dbus.service.drv
+  /nix/store/5v7q1k8rh1mnjq9ynd2yhs70ahl7m03x-10-acme.conf.drv
+  /nix/store/sk8wl7z447xy44i9vbfplf1b4nm64hqh-nixos-tmpfiles.d.drv
+  /nix/store/gj7p2skfnr24b2cv73sb7gwrqvz9q087-tmpfiles.d.drv
+  /nix/store/dcx3pnjgxd9lqf7hfznvfw5dlvfq9mfn-X-Restart-Triggers-systemd-tmpfiles-resetup.drv
+  /nix/store/mk6ls2w23j534sw28bwy6l8pk5a6g0ki-unit-systemd-tmpfiles-resetup.service.drv
+  /nix/store/xcygh3xldnqyg0hzvdmp152h6jw1jpyl-system-path.drv
+  /nix/store/dzph7wxbafpdnfdnbmcn9igyvqr7iw3r-dbus-1.drv
+  /nix/store/5p60n8hc1srskh9f2pfycl5mix2a2qpy-X-Restart-Triggers-dbus-broker.drv
+  /nix/store/n0iyz9bxg41b7k2a17sfnql2807ivzdq-unit-dbus-broker.service.drv
+  /nix/store/n8ckcv3xs1kfvgrw5qwp47fbacbhv3nz-unit-nginx.service.drv
+  /nix/store/npjrzl57pwznv3z168s5lfin49jfz9as-unit-lastlog2-import.service.drv
+  /nix/store/p0x13lj1h28bgqn7ybxfj6gwxvr6y374-unit-getty-.service.drv
+  /nix/store/pqbvs4zrfhnd2qy3wqm7n6pxjfmnq8f7-unit-xfs_scrub_all.service.drv
+  /nix/store/pz57rfbjczwmk09isv1rj4r26zkpbh1m-unit-systemd-pstore.service.drv
+  /nix/store/qyb1h3akfmvr4kv7svg16k14ma4kp6rk-unit-systemd-fsck-.service.drv
+  /nix/store/r6pkkdpmyrbhx8jiy6l97mbbi7dgyx1w-unit-sshd.service.drv
+  /nix/store/r8qrv3h82rf46xa2kizh4cyk0sdhb1v5-unit-resolvconf.service.drv
+  /nix/store/ry4zsndplfgnfcg2wxcvahgdgpzzqdr7-unit-systemd-coredumpd.service.drv
+  /nix/store/s12n4firdbfmvxbw3av62gyj64fbd5rx-unit-nix-gc.service.drv
+  /nix/store/s9bc8a6qlmpcr8s2bll2dww38qncrx3a-unit-immich-public-proxy.service.drv
+  /nix/store/w5yx00y6vincybll405v65wsbwj8adaz-unit-nscd.service.drv
+  /nix/store/w7rm64ni6bplfs53wq4mydxg36v3ldch-unit-systemd-localed.service.drv
+  /nix/store/hk6f5zfx90ixnldllryqpn150gy04b9p-etc-sysctl.d-60-nixos.conf.drv
+  /nix/store/lwc6czvfcwcqimjg685xg8p4wgqjksvm-X-Restart-Triggers-systemd-sysctl.drv
+  /nix/store/w9g5ysfpck5yppd1a54h3421bw7hdlsy-unit-systemd-sysctl.service.drv
+  /nix/store/xrw3a3xcclvyb6dkvyg0qib6xg8h9l3c-unit-user-runtime-dir-.service.drv
+  /nix/store/yjk7z91dd1km89gkxppzbky6ls2xyr44-unit-systemd-logind.service.drv
+  /nix/store/lly3rdr6carsfwv94ih979kxgxr2v85j-X-Restart-Triggers-acme-photos.rp.sereia.gay.drv
+  /nix/store/m5xqnwh3qgrl44ry7h8y54qrkxs2n2c6-unit-script-acme-photos.rp.sereia.gay-start.drv
+  /nix/store/yl5fhwph8d4iav3z529ajw7d7lidmypg-unit-acme-photos.rp.sereia.gay.service.drv
+  /nix/store/yni0mmzg1q3c3yazqc085xl2dm49xx2m-unit-kmod-static-nodes.service.drv
+  /nix/store/gprgs50hmng57g47ay8i140s87lrixs6-unit-script-suid-sgid-wrappers-start.drv
+  /nix/store/zpmhqf8ssjqgqn6na3ii78w06zz2m83d-unit-suid-sgid-wrappers.service.drv
+  /nix/store/dal04jyhj707n4i8wzn3kamz31zjmc00-unit-script-acme-cryptpad.rp.sereia.gay-start.drv
+  /nix/store/kc4pkijixw1n5q4haxgls4lkdvnfny0h-X-Restart-Triggers-acme-cryptpad.rp.sereia.gay.drv
+  /nix/store/zrq9pmj9ijg3cx43jbx7b9g2sz9az1lz-unit-acme-cryptpad.rp.sereia.gay.service.drv
+  /nix/store/6aw85y13x1w04gsg02w3m9ja9br47a3j-acme-postrun.drv
+  /nix/store/da21yh5k185k6mkqrr0k2rx0qy94i3z2-unit-script-acme-order-renew-ask.rp.sereia.gay-start.drv
+  /nix/store/zxsajr44d7drcla36h9hscpdzrbwgcgp-unit-acme-order-renew-ask.rp.sereia.gay.service.drv
+  /nix/store/920ilwrwihsj5kcfh4z6g4xnzi8ig7bs-system-units.drv
+  /nix/store/ajvrsgrg0lfbk7iywnh8k49gidd22fr8-etc-fstab.drv
+  /nix/store/sjn1igfn3j2zyh4q3wyy5f0dahvw25b6-firmware.drv
+  /nix/store/bcwad44vgglwyv41b4nglf2ylxfs1wrg-etc-modprobe.d-firmware.conf.drv
+  /nix/store/c8vi5gv6sqks7dyahgvbvv4ykxqh0hx2-zram-generator.conf.drv
+  /nix/store/gbmh63l347bv93k6mydd73i7lday4gsr-user-generators.drv
+  /nix/store/ia01qabgjkxzgwl5mjlskdcgphpfm9w7-hwdb.bin.drv
+  /nix/store/igf594f8w1cchrh5b3p6gmvj8ndbvbyg-etc-profile.drv
+  /nix/store/lagacfbh74vmbxl41wwk1x2ixymp778x-systemd-generator-environment.json.drv
+  /nix/store/jd1gg59jk8khdb4hrb4gbs7bl2b3w1p3-string-hosts.drv
+  /nix/store/m9846814xk6swd672z94qzznaqc6cb9k-hosts.drv
+  /nix/store/ns0yfw8xchil4952vhwqplxffv6b30d0-locale.conf.drv
+  /nix/store/ppp8c525ghz65fj0dlx2nbch3434hq6h-etc-zshrc.drv
+  /nix/store/rdnm8544dp9il9k4g6vx344h71slyk6a-etc-hostname.drv
+  /nix/store/v6l34fpdq9zhrw8k99a309m6w73q52g8-etc-modprobe.d-nixos.conf.drv
+  /nix/store/w306jx60xv0iksi67gf053l0cdbicz5n-unit-40-ens3.link.drv
+  /nix/store/g4wvvr6a7m4ybf7zqr2j73ywhfysvdqd-unit-dbus-broker.service.drv
+  /nix/store/gpcf6nkv1pb5jq0cb8xvz32sw3ycz01c-unit-nixos-activation.service.drv
+  /nix/store/xrvfny27s3k24v9w7ppia0d58zw57wwl-unit-systemd-tmpfiles-setup.service.drv
+  /nix/store/xyn29v0ri39ysjg6q0gq5afjjaqlcm1q-user-units.drv
+  /nix/store/bj1sbzs2cbbfjv6w1l1p7m9k9z1pxkjx-etc.drv
+  /nix/store/a05b4w0a8f7nf90r5l4x3252z7b4l59y-activate.drv
+  /nix/store/bq736rb5qgh9lwb3krcssiwxwdp8qhrx-linux-6.18.71-modules.drv
+  /nix/store/c1573nbmlw9fgk6zgfm29zsp5pjjr7vs-perl-5.42.3-env.drv
+  /nix/store/qwb1wspl5z9zz7idjirvm6cjn3dpgxs2-grub-config.xml.drv
+  /nix/store/swka5zm8ll904xazarzrmm7sdclb7d55-install-grub.pl.drv
+  /nix/store/gv857biybkr001mx8mnvw5ys6nw2i40d-install-grub.sh.drv
+  /nix/store/4y5jfibns26fa3a96isimk2lxkmgw7vi-initrd-hostname.drv
+  /nix/store/7vy2bk40zhwkcjiji6w7gx0j5kn7jhrr-linux-6.18.71-modules-shrunk.drv
+  /nix/store/byz4qb06xqc87ci4z74n4qjmkaqbq4aw-initrd-udev-rules.drv
+  /nix/store/rw5296mcsxijy4hzpylf2aj1r5x3k4c5-initrd-fstab.drv
+  /nix/store/4zpwq00zfbhhs81685dcx5llvaglvmhp-unit-initrd-parse-etc.service.drv
+  /nix/store/dnnmn87zfmwnb44rnprqxakvbkbvgfd7-unit-initrd-nixos-activation.service.drv
+  /nix/store/j0p5lrvlic492gdzca87ym4m0dvngp0v-unit-initrd-switch-root.service.drv
+  /nix/store/kbnzg8w02kyd4fvssyfh5nlr0bqlbr1n-unit-dbus.service.drv
+  /nix/store/vmzkzch1rdjh3zmvdi69arwh8f274qwn-unit-systemd-tmpfiles-setup.service.drv
+  /nix/store/xk99pphs6ksr53cl0wc1s4zsswj8d6c3-unit-modprobe-.service.drv
+  /nix/store/yjc7mkg8dqvq79ym3s3bfcahvfkk94yx-unit-panic-on-fail.service.drv
+  /nix/store/zix78ypf9frjd6llbs568z3i1irflaca-unit-systemd-tmpfiles-setup-sysroot.service.drv
+  /nix/store/fsil73cd4k150barbip5ay63p4r29zh8-initrd-units.drv
+  /nix/store/n2jsacqzrwr8jr8n5q0qfi7r8himx9v5-initrd-system.conf.drv
+  /nix/store/vfpx1qa7cq8jlw38qb9pas24apznh38s-initrd-nixos.conf.drv
+  /nix/store/vwdac8f4nhk1nlr1mv0l8b7sidfxlji6-initrd-linux-6.18.71.drv
+  /nix/store/s3l04j50y4z00r8d84gpz4m4v546z627-boot.json.drv
+  /nix/store/w2mw8pcamqpkkdiqc7p7af6sdagh55i5-ensure-wrapper-integrity.drv
+  /nix/store/4dcxkcpj1y8dal0njaak4ds4812i5giv-nixos-system-oraclevps-27.05.20261224.cdaea04.drv
+these 15 paths will be fetched (29.8 MiB download, 166.1 MiB unpacked):
+  /nix/store/2vxnq4w93w60xdfbg27pc8jk8mbncw1b-flock-0.4.0
+  /nix/store/nj507kqxqx9wszcwnz5rx57sf3a56phq-glibc-locales-2.44-94
+  /nix/store/myf972wm946dq8cfilvfhl549in3gd0v-grub-2.14
+  /nix/store/zynm47hjv985sg0hhk2lz4nrvr2nbsg9-grub-2.14
+  /nix/store/jwmmi5w7x4m76rlgdn9q8rknssl9984k-immich-public-proxy-4.2.0
+  /nix/store/wsnjrh5bpnngglrcy72fkq7h556pzs1i-lego-5.10.2
+  /nix/store/mv0h4h1rggc730v71gj4j78apirl9rbs-minica-1.1.0
+  /nix/store/ww8c3aib164b9jlgk9bf9f78w2463a87-pam.d
+  /nix/store/avkk6vs47fx7jdnq2gramjhhxiv5i01c-perl5.42.3-File-Copy-Recursive-0.45
+  /nix/store/36aihylip440hf0nw44rzcjfdwi2yxbp-perl5.42.3-List-Compare-0.55
+  /nix/store/ssigl76l6cfkj7f53x7w5068al4pswa5-perl5.42.3-XML-LibXML-2.0213
+  /nix/store/mhi9nw6nsdba8prza66rfavllfgmdxmf-simple-dark-gray-bootloader-2018-08-28
+  /nix/store/19dzpfs1hla316675nss77h9cib4jb93-xfsprogs-7.2.1-doc
+  /nix/store/1bf7mq5gs7cyzm7is4qrxxnd61q3n2iz-xfsprogs-7.2.1-man
+  /nix/store/fn164sjfxz36saica14zrixqbancd228-zram-generator-1.2.1
+building '/nix/store/w2mw8pcamqpkkdiqc7p7af6sdagh55i5-ensure-wrapper-integrity.drv'...
+building '/nix/store/sjn1igfn3j2zyh4q3wyy5f0dahvw25b6-firmware.drv'...
+copying path '/nix/store/nj507kqxqx9wszcwnz5rx57sf3a56phq-glibc-locales-2.44-94' from 'https://cache.nixos.org'...
+copying path '/nix/store/avkk6vs47fx7jdnq2gramjhhxiv5i01c-perl5.42.3-File-Copy-Recursive-0.45' from 'https://cache.nixos.org'...
+copying path '/nix/store/36aihylip440hf0nw44rzcjfdwi2yxbp-perl5.42.3-List-Compare-0.55' from 'https://cache.nixos.org'...
+copying path '/nix/store/19dzpfs1hla316675nss77h9cib4jb93-xfsprogs-7.2.1-doc' from 'https://cache.nixos.org'...
+copying path '/nix/store/2vxnq4w93w60xdfbg27pc8jk8mbncw1b-flock-0.4.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/1bf7mq5gs7cyzm7is4qrxxnd61q3n2iz-xfsprogs-7.2.1-man' from 'https://cache.nixos.org'...
+copying path '/nix/store/myf972wm946dq8cfilvfhl549in3gd0v-grub-2.14' from 'https://cache.nixos.org'...
+copying path '/nix/store/zynm47hjv985sg0hhk2lz4nrvr2nbsg9-grub-2.14' from 'https://cache.nixos.org'...
+copying path '/nix/store/wsnjrh5bpnngglrcy72fkq7h556pzs1i-lego-5.10.2' from 'https://cache.nixos.org'...
+copying path '/nix/store/jwmmi5w7x4m76rlgdn9q8rknssl9984k-immich-public-proxy-4.2.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/ssigl76l6cfkj7f53x7w5068al4pswa5-perl5.42.3-XML-LibXML-2.0213' from 'https://cache.nixos.org'...
+copying path '/nix/store/ww8c3aib164b9jlgk9bf9f78w2463a87-pam.d' from 'https://cache.nixos.org'...
+copying path '/nix/store/mv0h4h1rggc730v71gj4j78apirl9rbs-minica-1.1.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/mhi9nw6nsdba8prza66rfavllfgmdxmf-simple-dark-gray-bootloader-2018-08-28' from 'https://cache.nixos.org'...
+copying path '/nix/store/fn164sjfxz36saica14zrixqbancd228-zram-generator-1.2.1' from 'https://cache.nixos.org'...
+building '/nix/store/bq736rb5qgh9lwb3krcssiwxwdp8qhrx-linux-6.18.71-modules.drv'...
+building '/nix/store/gprgs50hmng57g47ay8i140s87lrixs6-unit-script-suid-sgid-wrappers-start.drv'...
+building '/nix/store/84vpjzapjhaljmpkqbxxcdlqilhr4hpz-unit-user-.service.drv'...
+building '/nix/store/pqbvs4zrfhnd2qy3wqm7n6pxjfmnq8f7-unit-xfs_scrub_all.service.drv'...
+building '/nix/store/5p273xqqlsmdisjmdjcm85y7v5qs2j34-system-shutdown.drv'...
+building '/nix/store/xrw3a3xcclvyb6dkvyg0qib6xg8h9l3c-unit-user-runtime-dir-.service.drv'...
+building '/nix/store/5awlxd4wy6jd9rxmazwijcz4syv2469w-system-generators.drv'...
+building '/nix/store/7vy2bk40zhwkcjiji6w7gx0j5kn7jhrr-linux-6.18.71-modules-shrunk.drv'...
+building '/nix/store/7hmg0m9gl1qa0hdgwfnq2fn3y1d7qjd5-unit-script-network-local-commands-start.drv'...
+building '/nix/store/dk7zj0qlk66pckpllm5jdq84v6np6qiz-unit-script-network-addresses-ens3-start.drv'...
+building '/nix/store/yv2yzjhn7376xziy9rvma0h2bqvbx3na-unit-script-network-addresses-ens3-pre-stop.drv'...
+building '/nix/store/kfk087aibpykln0pkdqf19df4r5vrgss-firewall-start.drv'...
+building '/nix/store/l90cz6gxv82bw2mr0m06ld3pahi115bn-unit-script-acme-setup-start.drv'...
+building '/nix/store/5v5zgxbi6sjk75dj6vivq9bxvlq6g623-firewall-reload.drv'...
+building '/nix/store/h3qahkviqyqhc0l1xgdhqzqlxhr43ajd-unit-script-acme-account-b4fe5d782aa089a0d0ab-start.drv'...
+building '/nix/store/qwb1wspl5z9zz7idjirvm6cjn3dpgxs2-grub-config.xml.drv'...
+building '/nix/store/2618r7zhq9plsmysby5d1s4g330k4n1l-acme-setup-privileged.drv'...
+building '/nix/store/rb8xz39s6qc9g6vnabmrv8bklayhdivy-acme-postrun.drv'...
+building '/nix/store/jq8rg8dhsppdp1gaa9bdfidll7cilx1z-acme-postrun.drv'...
+building '/nix/store/baqg6nfzdpj8xaaqgr7ifcksy2gawjw0-acme-postrun.drv'...
+building '/nix/store/6aw85y13x1w04gsg02w3m9ja9br47a3j-acme-postrun.drv'...
+building '/nix/store/3n45csv6344hb57ipxfgw1n9s0aj83q0-acme-postrun.drv'...
+building '/nix/store/3mcsgpim6wxcw6y228iq4hz33w5958h8-acme-postrun.drv'...
+building '/nix/store/lphb794mv6i35sb8s2jifdc5kj5ldm7h-unit-acme-renew-vanilla-map.rp.sereia.gay.timer.drv'...
+building '/nix/store/2xzlrjv72ih7c93xkj2y94hp0bcnssmc-unit-acme-renew-sandbox.cryptpad.rp.sereia.gay.timer.drv'...
+building '/nix/store/2pzzl5n6s14ig6lcirnm7r0kncp8hvh4-unit-acme-account-b4fe5d782aa089a0d0ab.service.drv'...
+building '/nix/store/d89m01pw5fcynw4kgwvylliqh4qya0sk-unit-firewall.service.drv'...
+building '/nix/store/391ipkgpcwfxby4snj4vxrv9h67kwdpy-unit-acme-renew-photos.rp.sereia.gay.timer.drv'...
+building '/nix/store/1i0wmplhpmp7rr1r8x8cr9k7lgmwbpb2-unit-acme-renew-cryptpad.rp.sereia.gay.timer.drv'...
+building '/nix/store/j304x77r6hr32prcgsf8qlvclgl9465z-unit-acme-renew-ask.rp.sereia.gay.timer.drv'...
+building '/nix/store/cbpfk7ghxb49fy3d64iah2k2vjq2y98a-unit-acme-renew-agenda.rp.sereia.gay.timer.drv'...
+building '/nix/store/jd1gg59jk8khdb4hrb4gbs7bl2b3w1p3-string-hosts.drv'...
+building '/nix/store/sk8wl7z447xy44i9vbfplf1b4nm64hqh-nixos-tmpfiles.d.drv'...
+building '/nix/store/rqr2qzbjw10ddl39gcy09gsdwfhbr7mz-extra-udev-rules.drv'...
+building '/nix/store/m9846814xk6swd672z94qzznaqc6cb9k-hosts.drv'...
+building '/nix/store/5v7q1k8rh1mnjq9ynd2yhs70ahl7m03x-10-acme.conf.drv'...
+building '/nix/store/ia01qabgjkxzgwl5mjlskdcgphpfm9w7-hwdb.bin.drv'...
+building '/nix/store/zpmhqf8ssjqgqn6na3ii78w06zz2m83d-unit-suid-sgid-wrappers.service.drv'...
+building '/nix/store/gj7p2skfnr24b2cv73sb7gwrqvz9q087-tmpfiles.d.drv'...
+building '/nix/store/gbmh63l347bv93k6mydd73i7lday4gsr-user-generators.drv'...
+building '/nix/store/dcx3pnjgxd9lqf7hfznvfw5dlvfq9mfn-X-Restart-Triggers-systemd-tmpfiles-resetup.drv'...
+building '/nix/store/vqw4gfz8skwzy3zbry47ji3yxiwypcrf-udev-rules.drv'...
+building '/nix/store/0751nlrj4ayxcrk8xsw5mwzcirki6pzx-unit-acme-setup.service.drv'...
+building '/nix/store/mk6ls2w23j534sw28bwy6l8pk5a6g0ki-unit-systemd-tmpfiles-resetup.service.drv'...
+building '/nix/store/99yjyx4qzv6i35b4lj7k4gdd8nbzw7mb-unit-network-local-commands.service.drv'...
+building '/nix/store/1k23lgh4fb7617r135ls11h3yvcfmk11-unit-network-addresses-ens3.service.drv'...
+building '/nix/store/ncxcrbay3q6wfq11bm84shdjjhds3s7x-X-Restart-Triggers-systemd-udevd.drv'...
+building '/nix/store/q63s86glg3d3q6f9npj887lms15hhpvy-unit-script-acme-order-renew-sandbox.cryptpad.rp.sereia.gay-start.drv'...
+building '/nix/store/c1573nbmlw9fgk6zgfm29zsp5pjjr7vs-perl-5.42.3-env.drv'...
+building '/nix/store/icl8mhqawldxid59nmki0ps7clzk6dq0-unit-systemd-udevd.service.drv'...
+building '/nix/store/jv5xldmw02vyi1fwmncsrazp75zhnswx-unit-acme-order-renew-sandbox.cryptpad.rp.sereia.gay.service.drv'...
+building '/nix/store/bcwad44vgglwyv41b4nglf2ylxfs1wrg-etc-modprobe.d-firmware.conf.drv'...
+building '/nix/store/xcygh3xldnqyg0hzvdmp152h6jw1jpyl-system-path.drv'...
+building '/nix/store/p0x13lj1h28bgqn7ybxfj6gwxvr6y374-unit-getty-.service.drv'...
+building '/nix/store/dzph7wxbafpdnfdnbmcn9igyvqr7iw3r-dbus-1.drv'...
+building '/nix/store/4by1rwwmhf0bd9v6n9xnckq1fkph60yw-unit-initrd-find-nixos-closure.service.drv'...
+building '/nix/store/5p60n8hc1srskh9f2pfycl5mix2a2qpy-X-Restart-Triggers-dbus-broker.drv'...
+building '/nix/store/1wr857kz7dxinqaa14mk6i34vq1ymr0p-etc-environment.d-50-systemd-path.conf.drv'...
+building '/nix/store/ajvrsgrg0lfbk7iywnh8k49gidd22fr8-etc-fstab.drv'...
+building '/nix/store/g4wvvr6a7m4ybf7zqr2j73ywhfysvdqd-unit-dbus-broker.service.drv'...
+building '/nix/store/n0iyz9bxg41b7k2a17sfnql2807ivzdq-unit-dbus-broker.service.drv'...
+building '/nix/store/rdnm8544dp9il9k4g6vx344h71slyk6a-etc-hostname.drv'...
+building '/nix/store/v6l34fpdq9zhrw8k99a309m6w73q52g8-etc-modprobe.d-nixos.conf.drv'...
+building '/nix/store/52m2wkv0z4cwfyci1zavpzxapflfbzsb-etc-pam-environment.drv'...
+building '/nix/store/hk6f5zfx90ixnldllryqpn150gy04b9p-etc-sysctl.d-60-nixos.conf.drv'...
+building '/nix/store/qgp5hryvdpxndc6smmlxsjcq0sdi303z-etc-systemd-journald.conf.drv'...
+building '/nix/store/7pqsqn0w1xvbkjgmxicvnic6dkc6vil9-etc-systemd-system.conf.drv'...
+building '/nix/store/lwc6czvfcwcqimjg685xg8p4wgqjksvm-X-Restart-Triggers-systemd-sysctl.drv'...
+building '/nix/store/20xv6ai4mkh48p76j4p89c84fa874clg-X-Restart-Triggers-systemd-journald.drv'...
+building '/nix/store/mx5di42fkc4cdpg0v8akg3cbqn8bf96h-X-Restart-Triggers-systemd-journald-.drv'...
+building '/nix/store/w9g5ysfpck5yppd1a54h3421bw7hdlsy-unit-systemd-sysctl.service.drv'...
+building '/nix/store/9fms7618y6ppwngdlbp7mmmy13hidvmr-unit-systemd-journald.service.drv'...
+building '/nix/store/0saavpmpd4ab4iicjs2ig2mrrz2xxjap-unit-systemd-journald-.service.drv'...
+building '/nix/store/ppp8c525ghz65fj0dlx2nbch3434hq6h-etc-zshrc.drv'...
+building '/nix/store/swka5zm8ll904xazarzrmm7sdclb7d55-install-grub.pl.drv'...
+building '/nix/store/ns0yfw8xchil4952vhwqplxffv6b30d0-locale.conf.drv'...
+building '/nix/store/5p2m6dw4in588ldrglydsyqxbs7bfhrz-logrotate.conf.drv'...
+building '/nix/store/gv857biybkr001mx8mnvw5ys6nw2i40d-install-grub.sh.drv'...
+building '/nix/store/m44fhllfxsyv95avrn01q78js44vlhqj-nginx.conf.drv'...
+building '/nix/store/aq5c4mkihbgh4a35rg4488xwaab05zzx-nix.conf.drv'...
+building '/nix/store/nidnqanzqcl0bq0rj4d7n9l2szjj74xp-nixos.conf.drv'...
+building '/nix/store/y810xpw17mndfxh869cy12zww8skdvnk-X-Restart-Triggers-nix-daemon.drv'...
+building '/nix/store/9vw2276zmswgjmqjg9ks656rr6pp2pav-X-Restart-Triggers-systemd-modules-load.drv'...
+error: Cannot build '/nix/store/m44fhllfxsyv95avrn01q78js44vlhqj-nginx.conf.drv'.
+       Reason: builder failed with exit code 1.
+       Output paths:
+         /nix/store/dg8rzilbypf2xf506mark8vm8y2aq46c-nginx.conf
+       Last 25 log lines:
+       >             root /var/lib/acme/acme-challenge;
+       >             auth_basic off;
+       >             auth_request off;
+       >         }
+       >         location / {
+       >             proxy_pass http://100.64.0.9:8100;
+       >             include /nix/store/g649qc0fn1ldp5p18nhjrf3xdbjyfd6w-nginx-recommended-proxy_set_header-headers.conf;
+       >         }
+       >         client_max_body_size 30M;
+       >     }
+       > }
+       > stream {
+       >     # Minecraft Velocity Servers
+       >     server {
+       >         listen 25565;
+       >         proxy_pass yoke:25565;
+       >         proxy_timeout 60m;
+       >     }
+       >     server {
+       >         listen 19132 udp;
+       >         proxy_pass yoke:19132;
+       >         proxy_timeout 60m;
+       >         proxy_responses 0;
+       >     }
+       > }
+       For full logs, run:
+         nix log /nix/store/m44fhllfxsyv95avrn01q78js44vlhqj-nginx.conf.drv
+building '/nix/store/aywp1z77rix6cbm7lxyw7bf1bkgqpvwk-unit-nix-daemon.service.drv'...
+building '/nix/store/5bg68ir2hrvy8g54773zy5dbp51w15wg-set-environment.drv'...
+error: Cannot build '/nix/store/bj1sbzs2cbbfjv6w1l1p7m9k9z1pxkjx-etc.drv'.
+       Reason: 1 dependency failed.
+       Output paths:
+         /nix/store/6937kkyps2z0bwfnwan0snqdkz78sm97-etc
+building '/nix/store/w306jx60xv0iksi67gf053l0cdbicz5n-unit-40-ens3.link.drv'...
+building '/nix/store/j0p5lrvlic492gdzca87ym4m0dvngp0v-unit-initrd-switch-root.service.drv'...
+building '/nix/store/aqz6kknkjyhrhq9768hn8h2br60b1c3q-vconsole.conf.drv'...
+error: Cannot build '/nix/store/4dcxkcpj1y8dal0njaak4ds4812i5giv-nixos-system-oraclevps-27.05.20261224.cdaea04.drv'.
+       Reason: 1 dependency failed.
+       Output paths:
+         /nix/store/mz7xa1dzdlvqn0jaz1izpxx309qbflz4-nixos-system-oraclevps-27.05.20261224.cdaea04
+Command 'nix --extra-experimental-features 'nix-command flakes' build --print-out-paths '.#nixosConfigurations."oraclevps".config.system.build.toplevel' --max-jobs 2 --cores 2 --option eval-cache false --show-trace --impure' returned non-zero exit status 1.

@@ -12,7 +12,7 @@ response body:
 <center><h1>502 Bad Gateway</h1></center>
 <hr><center>nginx</center>
 </body>
-</html>; retrying in 8 ms (attempt 1/5)
+</html>; retrying in 94 ms (attempt 1/5)
 warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
 
 response body:
@@ -23,7 +23,7 @@ response body:
 <center><h1>502 Bad Gateway</h1></center>
 <hr><center>nginx</center>
 </body>
-</html>; retrying in 79 ms (attempt 2/5)
+</html>; retrying in 130 ms (attempt 2/5)
 warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
 
 response body:
@@ -34,7 +34,7 @@ response body:
 <center><h1>502 Bad Gateway</h1></center>
 <hr><center>nginx</center>
 </body>
-</html>; retrying in 22 ms (attempt 3/5)
+</html>; retrying in 375 ms (attempt 3/5)
 warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
 
 response body:
@@ -45,7 +45,7 @@ response body:
 <center><h1>502 Bad Gateway</h1></center>
 <hr><center>nginx</center>
 </body>
-</html>; retrying in 327 ms (attempt 4/5)
+</html>; retrying in 747 ms (attempt 4/5)
 warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
 
          response body:
@@ -59,29 +59,20 @@ warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': H
          </html>
 evaluation warning: `boot.zfs.forceImportRoot` is using the default value of `true`. It is highly recommended to set it to `false`, the new default from 26.11 on, to reduce the risk of data loss. Alternatively, you can silence this warning by explicitly setting it to `true`.
 evaluation warning: cage-tty1.service is ordered after 'network-online.target' but doesn't depend on it
-these 929 derivations will be built:
-  /nix/store/6ij9xaygf6b7dwrzdl93fcs65x4751sv-libbsd-aarch64-unknown-linux-gnu-0.12.2.drv
+these 892 derivations will be built:
   /nix/store/169km2dyr85k45yq2b0zsg0mpqs6a20v-db-aarch64-unknown-linux-gnu-4.8.30.drv
   /nix/store/9zfsp5d1y9s4fdwbfxj054fwsrmi8q0f-libcap-ng-aarch64-unknown-linux-gnu-0.9.6.drv
-  /nix/store/rv9pwnjw37g8mp2hkpamp6daa962xpmq-gawk-aarch64-unknown-linux-gnu-5.4.2.drv
   /nix/store/lsspcpfypi9hcch058kmdhab5cpk7gm8-audit-aarch64-unknown-linux-gnu-4.2.2.drv
   /nix/store/pnk06jr0d716v6avzb3klig5k5zcjs5q-meson-1.12.1.drv
-  /nix/store/12rxyrwhg410pgh485is84w0af32h4dk-zstd-aarch64-unknown-linux-gnu-1.6.0.drv
   /nix/store/3wffq25yaf95glyxn18xpx4i3sb19m9j-util-linux-minimal-aarch64-unknown-linux-gnu-2.42.4.drv
-  /nix/store/q1iw2w3aws25cax81asf5p3lwil1l1d4-xz-aarch64-unknown-linux-gnu-5.8.4.drv
   /nix/store/bd72bkhn0l9qlwii5d25pz09fx38q0h8-kmod-aarch64-unknown-linux-gnu-34.2.drv
-  /nix/store/ifb0m5fnaxr7j6nbml5qff433njycq1w-bzip2-aarch64-unknown-linux-gnu-1.0.8.drv
-  /nix/store/j809jlqghqcnnd182az901iz8csxmaqn-python3-3.14.11-env.drv
-  /nix/store/nip9v034yw5ig295gjhqkicl8kwa96bk-lz4-aarch64-unknown-linux-gnu-1.11.1.drv
   /nix/store/x1wyvndf1imwb8hbldzrqlmlmpgciwn5-systemd-minimal-libs-aarch64-unknown-linux-gnu-262.2.drv
   /nix/store/ih0fbd4dh88hwbirn5w5c9yshb823bb9-linux-pam-aarch64-unknown-linux-gnu-1.7.4.drv
   /nix/store/wcj9g1x0xqh26r4k8lin1vrbf8mgd9p7-tcb-aarch64-unknown-linux-gnu-1.2.drv
   /nix/store/9nsa7m1ccqwm3pi3zfmckj0yp4cix4wq-shadow-aarch64-unknown-linux-gnu-4.20.4.drv
-  /nix/store/la4ysbfngyknyi52mmry4nkbfddfgaq9-tzdata-aarch64-unknown-linux-gnu-2026f.drv
   /nix/store/m7mgv5zgbmvps1si4zgbc9vdpxhz3vi5-tcl-aarch64-unknown-linux-gnu-8.6.16.drv
   /nix/store/f4zfwhw6y0bq169xjggcdvj1cnxcsimc-sqlite-aarch64-unknown-linux-gnu-3.54.1.drv
   /nix/store/fjghyx7cq8czq9xkipnpgi5qmq019sky-util-linux-aarch64-unknown-linux-gnu-2.42.4.drv
-  /nix/store/hi0bv22f9zn8hdcsvlglmyasnqa1c4v4-perl-aarch64-unknown-linux-gnu-5.42.3.drv
   /nix/store/33iw4pn7wsdlqbx7chbxcqg863nr0yqi-perl5.42.3-File-Slurp-9999.32-aarch64-unknown-linux-gnu.drv
   /nix/store/28l4c340fiqpmfib2v0v4drmpm9x7w56-perl5.42.3-Test-Pod-1.52-aarch64-unknown-linux-gnu.drv
   /nix/store/9j3y2cq8b37v0hah5n8q1ch64jcbyg6g-perl5.42.3-JSON-4.10-aarch64-unknown-linux-gnu.drv
@@ -89,11 +80,7 @@ these 929 derivations will be built:
   /nix/store/wfrvq0a71x6f5vqx3h3b8whb20vmzqn3-users-groups.json.drv
   /nix/store/00phw8bk1mjf7s9l8g0z9k2dqr3as7jd-dry-activate.drv
   /nix/store/7d5k72fbk31h4bd2vzlq6s1610c2s3jg-python3-3.14.11-env.drv
-  /nix/store/kmc3cw1pfbwwgh2bn4n3a9hp841c9jxx-pythoncheck.sh.drv
-  /nix/store/ahh57q2rk91rqvwy5cpfp2d1jjjz9007-pythoncheck.sh.drv
   /nix/store/7hxl62i1rizdzp2zsp6rr5lj4hqns3c4-fetch-cargo-vendor-util.drv
-  /nix/store/3lwqmysyhmvq779yrivpg980ila2k2r3-pythoncheck.sh.drv
-  /nix/store/71r6jv7xhk8a8p8qbhlwq3z49yhaxjgl-pythoncheck.sh.drv
   /nix/store/vfrj9imv3xqhcbxkgqg9qhr7dyh0ddim-python3-3.14.11-env.drv
   /nix/store/bzmcplkbk9bk9r2rsh7j8rxh3xiwkijv-replace-workspace-values.drv
   /nix/store/6m73placlg0fnz4csmjnrsyq8jypa6v9-jemalloc-5.4.0.drv
@@ -119,7 +106,6 @@ these 929 derivations will be built:
   /nix/store/5in5k5f3jhbl6xcc2djvixzpga5zq4p7-gobject-introspection-1.86.0.drv
   /nix/store/h2zmswgvvsrdqhbkn0x7abp3kjl5w095-gobject-introspection-wrapped-1.86.0.drv
   /nix/store/cy0k2g23if2ba63pg4k04pgk09nwgmj1-glib-2.90.1.drv
-  /nix/store/q9yapjdfmhbx8i9g7k2xnkvr5870jim9-set-python-sys-path.patch.drv
   /nix/store/s1gajhsaikcmvwksp4vkhgm3pjxmjnj5-fontforge-20251009.drv
   /nix/store/qkddincni14yhbkp8anxxj6z5cw1hfy6-dejavu-fonts-full-2.37.drv
   /nix/store/n9k0cxh7jhdgmwh5id2sc7g6812flplw-dejavu-fonts-minimal-2.37.drv
@@ -156,15 +142,15 @@ these 929 derivations will be built:
   /nix/store/016pcx7yzmmcrk23y4c8wfzwqw74micp-python3.14-python-dbusmock-0.37.2.drv
   /nix/store/019yvsfzlpf9fp1c6b05hfy85jr4acsm-c-list-aarch64-unknown-linux-gnu-3.1.0.drv
   /nix/store/0arcnddys1w0xcv87w2j2rjzhwphamyq-libpsl-aarch64-unknown-linux-gnu-0.23.3.drv
+  /nix/store/37qnmknwmadq0qvr9rj5jw7nhrwxx5ck-brotli-aarch64-unknown-linux-gnu-1.2.1.drv
   /nix/store/asj97x9rgd0j49mb5bk0rmp71b2dvvrs-nghttp3-aarch64-unknown-linux-gnu-1.19.0.drv
-  /nix/store/km9d30h3jvvmgkrpk61hc8pb21g4hqpq-nghttp2-aarch64-unknown-linux-gnu-1.71.0.drv
+  /nix/store/nkr9bdcnhlbmg0b6072n0ab5ggwgrshs-libssh2-aarch64-unknown-linux-gnu-1.11.1.drv
   /nix/store/4ixx7l4gdgwvjpdzr5b1g731jlaznpck-libedit-aarch64-unknown-linux-gnu-20260512-3.1.drv
-  /nix/store/hl5ppn4qgrsyqyw12jvm5q6144y214d0-keyutils-aarch64-unknown-linux-gnu-1.6.3.drv
   /nix/store/r1jhcck8rid6i8yiram8njnal44p8n89-krb5-aarch64-unknown-linux-gnu-1.22.3.drv
   /nix/store/v601fw4fhs4mzsf49xchp734m0dlspmm-ngtcp2-aarch64-unknown-linux-gnu-1.26.0.drv
   /nix/store/5ghbihgjs4wm1n1xfwf0s8wam2jmvwf9-curl-aarch64-unknown-linux-gnu-8.24.0.drv
+  /nix/store/7m202cdbi77s7a887dp0w8lpl7pw539c-json-c-aarch64-unknown-linux-gnu-0.19.drv
   /nix/store/6mmjnxf80i70qh3lhqlky60g8ilh1zlh-lzo-aarch64-unknown-linux-gnu-2.10.drv
-  /nix/store/gfczs625sfy5gm37bkwz2gckwc7gd367-libxml2-aarch64-unknown-linux-gnu-2.15.4.drv
   /nix/store/gj5xh97qh2gyfkdi8nnjwk02mhh41cr8-libarchive-aarch64-unknown-linux-gnu-3.8.10.drv
   /nix/store/f13lkl1qycyvj745mwmd44djjjg1s5r2-p11-kit-aarch64-unknown-linux-gnu-0.26.5.drv
   /nix/store/w8lccsi10ma5k6qci56ihv1247hf0q3w-leancrypto-aarch64-unknown-linux-gnu-1.9.1.drv
@@ -176,14 +162,14 @@ these 929 derivations will be built:
   /nix/store/klahws7spgvjsyjf38z09zjv3q46gx6p-cross-file.conf.drv
   /nix/store/g03x228bwfkpi4mgzb8yjv2hj755bs8x-mesonEmulatorHook.drv
   /nix/store/g3rxqsicwf1ryzz111yhlcmimn5279an-libsysprof-capture-aarch64-unknown-linux-gnu-51.0.drv
+  /nix/store/113qv9z76zwl83bs1xacifz2lnkyn7zg-gdbm-aarch64-unknown-linux-gnu-1.26.drv
   /nix/store/f0g03swz447sy7aag7virdcmpgvprc89-mailcap-aarch64-unknown-linux-gnu-2.1.54.drv
+  /nix/store/qgfwjq55swb3yd1dv54irgap7pdsarfh-expat-aarch64-unknown-linux-gnu-2.11.0.drv
   /nix/store/sjfddbly5ckhrzy3ifyjv6qb6vnnqmbl-python3-aarch64-unknown-linux-gnu-3.14.11.drv
   /nix/store/ihssv26y1cb9jhlsfd573q14i1zj4jqx-wrap-python-hook.drv
-  /nix/store/mbxn323cl70bzhy0y6c9h5k47rjnccda-pypa-build-hook.sh.drv
   /nix/store/sy2v1i6zmksh0k218sj1vd0998mzd6r4-pypa-install-hook.drv
   /nix/store/2lfb8r7d68pzca7l9framshnx2wl0si2-python3.14-packaging-26.3-aarch64-unknown-linux-gnu.drv
   /nix/store/3dwa53c2p88jfhkshrpdp3hjbzmq6498-python-runtime-deps-check-hook.sh.drv
-  /nix/store/ggy0rfj6l1qbhi1xrby0sqykcvcsgg8n-python-metadata-check-hook.sh.drv
   /nix/store/sdx5bq56bjqhnm6ash1ckpdsasj3vill-python3.14-wheel-0.48.0-aarch64-unknown-linux-gnu.drv
   /nix/store/nilj3q52jkx3zff2xsnpchrv9inw00x1-pypa-build-hook.sh.drv
   /nix/store/fci072qfqqj162b8p8mlwwjqzzvl1zpv-python3.14-markdown-3.11.4-aarch64-unknown-linux-gnu.drv
@@ -191,6 +177,8 @@ these 929 derivations will be built:
   /nix/store/kwlmgjzgb81hhvsyqr6yfq99pp497pbh-python3.14-setuptools-84.2.1-aarch64-unknown-linux-gnu.drv
   /nix/store/zjklln8wii02kwmq4h9hza9557340myp-python3.14-mako-1.4.3-aarch64-unknown-linux-gnu.drv
   /nix/store/3m686xkqg02s0pp761p5l1v7wnfhccw8-python3-aarch64-unknown-linux-gnu-3.14.11-env.drv
+  /nix/store/8v700h6vly02qcjf77m3vr6kr33n2r29-g-ir-scanner-lddwrapper.drv
+  /nix/store/wiqpax1mbrs357d8lyp8yzn148s6z98f-libselinux-aarch64-unknown-linux-gnu-3.11.drv
   /nix/store/f4dcz9l47nydav1iz6cxhv4yr3cg9kgj-glib-aarch64-unknown-linux-gnu-2.90.1.drv
   /nix/store/wy50zqg67rld51zg2c4pphgzib2d9q9n-gobject-introspection-aarch64-unknown-linux-gnu-1.86.0.drv
   /nix/store/p8bry2q9l1h8xiiwq4db2v8m6pgzcdqm-gobject-introspection-wrapped-1.86.0.drv
@@ -206,6 +194,7 @@ these 929 derivations will be built:
   /nix/store/b3xcmv4c4fzl0cbzyfqzzvwdphb9zr3x-pixman-aarch64-unknown-linux-gnu-0.46.4.drv
   /nix/store/ciihi1spi59k8h0jy4y3qpwr483bj6x1-libxext-aarch64-unknown-linux-gnu-1.3.7.drv
   /nix/store/c6gzchgmrchi5plc22k3b2d54ldjfdh5-pkg-config-aarch64-unknown-linux-gnu-0.29.2.drv
+  /nix/store/r3frymh0qbrvaqycfaigbh0hjv0psi31-utils.bash.drv
   /nix/store/fy9dak4hfbzknsq0j9xp45xq42mcwg88-pkg-config-wrapper-0.29.2.drv
   /nix/store/qjr5h4zkrd8grjbw4ljrxl062ayz3w0h-freetype-aarch64-unknown-linux-gnu-2.15.0.drv
   /nix/store/60gp1rssvkf75xrq4z9bip2vbqq5k1av-dejavu-fonts-full-aarch64-unknown-linux-gnu-2.37.drv
@@ -216,7 +205,6 @@ these 929 derivations will be built:
   /nix/store/q09as06mbxnw46g1ylra808i5y3p043w-gobject-introspection-aarch64-unknown-linux-gnu-1.86.0.drv
   /nix/store/x0i4vmksbsn8kl1x29n5fczawrnxm7cb-gobject-introspection-wrapped-1.86.0.drv
   /nix/store/3hknngr2jvcijqpd5vwavydgcm4gfnff-libgudev-aarch64-unknown-linux-gnu-238.drv
-  /nix/store/i873wh5b2syx0mzqadi3yp349rpvc2r7-bash-completion-aarch64-unknown-linux-gnu-2.18.0.drv
   /nix/store/3l2ds777vx72qkjj1nkgwnhzvm5x9cm4-libmbim-aarch64-unknown-linux-gnu-1.34.0.drv
   /nix/store/8cflphzgrak6xdfza96c6vjbmqc49njc-libqrtr-glib-aarch64-unknown-linux-gnu-1.4.0.drv
   /nix/store/h4ph84wh14r07m5imbspbvpmgl6sbhr4-libqmi-aarch64-unknown-linux-gnu-1.38.0.drv
@@ -224,8 +212,8 @@ these 929 derivations will be built:
   /nix/store/8nn3fghczf0302ggy9x1hlagly2w0srs-libsm-aarch64-unknown-linux-gnu-1.2.6.drv
   /nix/store/np630p2anlmjbkb51gb9c4d2vsha448d-libapparmor-aarch64-unknown-linux-gnu-5.0.2.drv
   /nix/store/r406pf437lryg2bagx0jsngmn9hi6fba-dbus-aarch64-unknown-linux-gnu-1.16.6.drv
+  /nix/store/yc6318hccci8m1fxdsx1g62sfjwwkb1y-duktape-aarch64-unknown-linux-gnu-2.7.0.drv
   /nix/store/ksn56z4g62p3rr0k10rs81c8ljv91rhs-polkit-aarch64-unknown-linux-gnu-128.drv
-  /nix/store/lfwvjx765xs425gi06p1g86q9g1nlkrb-libnl-aarch64-unknown-linux-gnu-3.12.0.drv
   /nix/store/zgdw1m8qg7vyvfrfj9j2fnq0hj8wga3x-rdma-core-aarch64-unknown-linux-gnu-66.0.drv
   /nix/store/78fiqr9yrgzxg30pry5vmqbrq2nd05qh-libpcap-aarch64-unknown-linux-gnu-1.10.7.drv
   /nix/store/r1yy7m6yg30qs65i91a85mkfq6rjxh5i-ppp-aarch64-unknown-linux-gnu-2.5.5.drv
@@ -242,16 +230,12 @@ these 929 derivations will be built:
   /nix/store/kwg25mfcrfqp1x5r18c1n8f45n9fr9ha-aws-c-io-1.1.4.drv
   /nix/store/05zkcww860s7v9yfzi60iw93xxvllnnj-aws-c-event-stream-1.0.0.drv
   /nix/store/062k2228v7rn1wxjm4aax3phdd4242hs-w3m-mktable.drv
-  /nix/store/va7fln2rkb6bmd9l6v5lw3kyvz30qgyn-libdaemon-aarch64-unknown-linux-gnu-0.14.drv
   /nix/store/06cy7ynga0dfgwxjjd689zjfh1vvqgws-avahi-aarch64-unknown-linux-gnu-0.8.drv
-  /nix/store/ihmqx7jj17znv5s2v19y7qclaaj8gxb4-psmisc-aarch64-unknown-linux-gnu-23.7.drv
-  /nix/store/07fkpg3gxj22kdx12f2znn94bm6fp3cg-killall-psmisc-aarch64-unknown-linux-gnu-23.7.drv
+  /nix/store/078a9bxrpawvjrfi3kg5yqlwvcbn5flh-zd1211-firmware-1.5.drv
   /nix/store/pggsl7msd6j1qbclcl15gnrh0l3kd8kn-icu4c-build-root-78.3.drv
   /nix/store/aa175y1k68didgdqa7mzsx97dnbaffpv-icu4c-aarch64-unknown-linux-gnu-78.3.drv
   /nix/store/07jrhr89h301ijlji9r3g7mic749rw8j-libical-aarch64-unknown-linux-gnu-3.0.20.drv
   /nix/store/0n4vlj79awbqjj4x26cd8dv75mvl1axm-kexec-tools-aarch64-unknown-linux-gnu-2.0.32.drv
-  /nix/store/2vznffd7wbhya1gd3d67037y3gj07qxj-python3-3.14.11-env.drv
-  /nix/store/i8x8y4jgzjl1b5v6j5qnhxdci7m0a1jf-cracklib-aarch64-unknown-linux-gnu-2.10.4.drv
   /nix/store/6za7214nbhhlaf60jkh4xy51qrav41wj-libpwquality-aarch64-unknown-linux-gnu-1.4.5.drv
   /nix/store/id90i8zkb2ii3ghmabpwqsba05hjhqgz-compiler-rt-src-23.1.7.drv
   /nix/store/73cbxkk9jyiqjbcrjm2vc8143qpnza6p-compiler-rt-libc-aarch64-unknown-linux-gnu-23.1.7.drv
@@ -262,17 +246,18 @@ these 929 derivations will be built:
   /nix/store/9nbz1b5y7xv3amhmvq8nr11ybd3kpph1-lvm2-aarch64-unknown-linux-gnu-2.03.41.drv
   /nix/store/x47zz8i1ypmj77abg6fc1ygr6s50rfzn-popt-aarch64-unknown-linux-gnu-1.19.drv
   /nix/store/b14p5xjvd81r622p35d47kxsky2vdi3r-cryptsetup-aarch64-unknown-linux-gnu-2.8.9.drv
-  /nix/store/b5jalzjzsvsl6zj5knkfy1q2y0d1xpaz-kbd-aarch64-unknown-linux-gnu-2.9.0.drv
   /nix/store/gc3zz5n8qip6dri0sd6jj7vxj4l80l4j-tpm2-tss-aarch64-unknown-linux-gnu-4.2.3.drv
   /nix/store/gx79w6bs0m4jhss2apk42x938dw28avs-qrencode-aarch64-unknown-linux-gnu-4.1.1.drv
   /nix/store/h9xqjpk4afbxx5k5rg4b5zxw59z8mgv0-libbpf-aarch64-unknown-linux-gnu-1.8.0.drv
+  /nix/store/pvh03kqyrpf7zy8p5406ql83pfp6mvjr-libseccomp-aarch64-unknown-linux-gnu-2.6.2.drv
+  /nix/store/jffxmssvlcz5490z9svqrxxmp5zqd9w7-aarch64-unknown-linux-gnu-binutils-2.46.1.drv
+  /nix/store/x4zg376qcibki1d8b7ny3bs4h1q8v19j-bpftools-7.3.drv
   /nix/store/pcqxgj7kj3gx2k9lqnxihndin9lpphwz-cmocka-aarch64-unknown-linux-gnu-2.0.2.drv
   /nix/store/kyzg0wrx6pi97k99sh8rikyg6ymlxg8j-libcbor-aarch64-unknown-linux-gnu-0.14.1.drv
   /nix/store/smydfa5jf07mz9lpf8lqkdqrg6xcq4ay-pcsclite-aarch64-unknown-linux-gnu-2.5.4.drv
   /nix/store/yxclzrkkbn58psfd8xxllas9nhcn2wd2-libfido2-aarch64-unknown-linux-gnu-1.17.0.drv
   /nix/store/8cdrvp335i3baq03r6dsqmnjsamx8hg8-systemd-aarch64-unknown-linux-gnu-262.2.drv
   /nix/store/08ics7xd1rffsbmcmzgc19z3xn97b297-etc-sysctl.d-60-nixos.conf.drv
-  /nix/store/0brrj78gayhlpncjlfkvb63cjv0c4jxk-groff-aarch64-unknown-linux-gnu-1.24.2.drv
   /nix/store/g0cbl6yfqsxp1s4ci1fj929ksykbzwnm-aarch64-unknown-linux-gnu-rustc-1.100.1.drv
   /nix/store/62brycgn14hy5nfxhbynwmrf3snb8lvw-aarch64-unknown-linux-gnu-rustc-wrapper-1.100.1.drv
   /nix/store/cnl3xkxg04b0rm0hpkvkfc41wdxi3p3f-aarch64-unknown-linux-gnu-cargo-1.100.1.drv
@@ -348,8 +333,6 @@ these 929 derivations will be built:
   /nix/store/9r74ji5lrl2zarbny8adahsnq5x22hn6-python3-aarch64-unknown-linux-gnu-3.14.11-env.drv
   /nix/store/4in3a4q89f54dqs665xj8rgm50q6kddv-graphite2-aarch64-unknown-linux-gnu-1.3.15.drv
   /nix/store/f2cjnj34wsf36rwchnyd8yab31l6rlhv-harfbuzz-aarch64-unknown-linux-gnu-14.5.1.drv
-  /nix/store/51gifq5ybji86y1pwq2r6861iryfm3ws-libdatrie-aarch64-unknown-linux-gnu-2019-12-20.drv
-  /nix/store/riidnqkn7j38imnghsp4fvdwq1m1viyy-libthai-aarch64-unknown-linux-gnu-0.1.30.drv
   /nix/store/h54spj7df2z22yzani6yxvwbsaxdgqvy-freefont-ttf-20120503.drv
   /nix/store/rxwxj8kpa0xcnhad627frmmn2fwav4cm-fonts.conf.drv
   /nix/store/9mgsk6lj07fdh1dsl7w1bhz0pk363x8j-pango-aarch64-unknown-linux-gnu-1.58.2.drv
@@ -366,14 +349,12 @@ these 929 derivations will be built:
   /nix/store/lb5v9xxqfbb3dwkqanvw7cf5r2v6q4mc-iso-codes-aarch64-unknown-linux-gnu-4.20.1.drv
   /nix/store/6pnnpsxpj6ys8pn43qd0lm5k8hxsriyq-libdeflate-aarch64-unknown-linux-gnu-1.27.drv
   /nix/store/ifk0ldr4z3k5yl63zmbdql0vjpvhwpnq-lerc-aarch64-unknown-linux-gnu-4.3.1.drv
-  /nix/store/xvmg5fbx1443ddgsfgc4b7cjs62xpyh0-libjpeg-turbo-aarch64-unknown-linux-gnu-3.2.1.drv
   /nix/store/yg41kc55z2a1xxmld2cdq85qdskjmx0a-giflib-aarch64-unknown-linux-gnu-6.1.3.drv
   /nix/store/q5vi4g8k1c0i85knqahn2v5ay21wa3q8-libwebp-aarch64-unknown-linux-gnu-1.6.0.drv
   /nix/store/gh6gwg303y0hsrmw9s2sjsakw1srza57-libtiff-aarch64-unknown-linux-gnu-4.7.2.drv
   /nix/store/lbqa4ymxj2gnwcwrf8lhf9rxwr2n65ic-gdk-pixbuf-aarch64-unknown-linux-gnu-2.44.8.drv
   /nix/store/ngfmzznkabhkz8cdiyd4pmq7wyn30g3r-libxcursor-aarch64-unknown-linux-gnu-1.2.3.drv
   /nix/store/c81iz1hw474dmwing5682v64ja5vhs80-libusb-aarch64-unknown-linux-gnu-1.0.30.drv
-  /nix/store/yn15lwgf9yq3h8pm6wbfjz1q70ajjzyl-libpaper-aarch64-unknown-linux-gnu-2.2.8.drv
   /nix/store/prcxknwszr5qzlnwkblhm8q691sv0clw-cups-aarch64-unknown-linux-gnu-2.4.21.drv
   /nix/store/3jyqmfdn3hpsriz3xdmcp9zv36d335hv-gtk+3-aarch64-unknown-linux-gnu-3.24.52.drv
   /nix/store/3agcxzqp3bdl8hs1sycpk5fpwbwm2maz-libxcb-render-util-aarch64-unknown-linux-gnu-0.3.10.drv
@@ -387,7 +368,6 @@ these 929 derivations will be built:
   /nix/store/wdvb5f79fw1466xni97c5c2397z68nc2-mariadb-connector-c-aarch64-unknown-linux-gnu-3.3.5.drv
   /nix/store/y0zk4hhjpkjyv3nkvv5fmry6z12prd1a-libxcb-wm-aarch64-unknown-linux-gnu-0.4.2.drv
   /nix/store/yj9bza26mn3zxbbyr2pq6ns7h8wmgwv3-qtbase5-setup-hook.drv
-  /nix/store/zilnlaj6z5y641gamkagsz3cyqphhrb1-libxslt-aarch64-unknown-linux-gnu-1.1.45.drv
   /nix/store/vfimijmqfzw78bp9hls84klrzvw4wldc-qtbase-aarch64-unknown-linux-gnu-5.15.19.drv
   /nix/store/pk66z4qc1ayqvvgwdz1j42ka6w16sda8-libavif-1.4.2.drv
   /nix/store/pfh45k5z5v5k8srzvbp4vs070f8j3vcy-gd-2.3.3.drv
@@ -456,13 +436,13 @@ these 929 derivations will be built:
   /nix/store/fal57sq7wqnqskim42qjnnx88j5nnkmc-libxxf86vm-aarch64-unknown-linux-gnu-1.1.7.drv
   /nix/store/ha325qxflnx2psv8ivzj4anr1zqfcyld-clang-wrapper-23.1.7.drv
   /nix/store/hwiipdx4a4jsfy1qam6z74jzh45981nj-directx-headers-aarch64-unknown-linux-gnu-1.619.1.drv
+  /nix/store/va4i13g4bf97ji44lyiw5dl9j6psp3cv-llvm-src-22.1.8.drv
   /nix/store/i1imfzx6nf58ihpllaski30k1mrknwx1-llvm-aarch64-unknown-linux-gnu-22.1.8.drv
   /nix/store/lzdb0nhbpckx580dlz4bcl1zsgrvw34m-mesa-libclc-tools.drv
   /nix/store/n12r9vbxl6z69qhqaj1zhzcmd439fb93-mesa-libclc-aarch64-unknown-linux-gnu-22.1.8.3.drv
   /nix/store/p75ppq2pwvr5c2262yrf8bsdawk879wj-libunwind-aarch64-unknown-linux-gnu-1.8.3.drv
   /nix/store/pf9h5v172l7ay3cn2zbn8yg9ka5amjdx-libva-minimal-aarch64-unknown-linux-gnu-2.24.1.drv
   /nix/store/rrq50fikpinbq1x0ig4sl83vnga1k678-lm-sensors-aarch64-unknown-linux-gnu-3.6.2.drv
-  /nix/store/viyzdpi6vznj0w3wcdbsgnvnynyyklck-mesa-gl-headers-aarch64-unknown-linux-gnu-25.1.0.drv
   /nix/store/wxdcyr31mmiq19icymrv1cyv9yxpa6dd-mesa-libgbm-aarch64-unknown-linux-gnu-26.3.1.drv
   /nix/store/y8ywrk7x716hli265phjg68xa2ysxir3-mesa-rust-package-cache.drv
   /nix/store/k23cn2qdipx27b55n3gcgn8cbzi487s2-mesa-aarch64-unknown-linux-gnu-26.3.3.drv
@@ -476,24 +456,25 @@ these 929 derivations will be built:
   /nix/store/cd3c479qf7rbfibvlnwxw3x4gswiavlz-qtquickcontrols-5.15.19.drv
   /nix/store/7zhri1phlbf8hb4bcahhbnkyxg7817h4-qtwayland-5.15.19.drv
   /nix/store/vmq836gl0xbvbi631livsl0pmwbz2ckd-wrap-qt5-apps-hook.drv
-  /nix/store/w810pgs6l8wv97izy6cki8vrz940xyzn-unzip-aarch64-unknown-linux-gnu-6.0.drv
   /nix/store/2h91xnqci20zb1rwlm3pgwv2xgyi60ga-touchkio-aarch64-unknown-linux-gnu-1.4.2.drv
   /nix/store/2vgzcrvjh7dzwq2l42rcp3vg7zgazdl9-bcache-tools-aarch64-unknown-linux-gnu-1.1.drv
-  /nix/store/3499njqk2b9wpczf8fp694n7z8gpx962-gnused-aarch64-unknown-linux-gnu-4.10.drv
   /nix/store/p9c6p541fwyx2bkzs3p3yb99ck56rmlq-sops-3.13.3-go-modules-aarch64-unknown-linux-gnu.drv
   /nix/store/3yk4fxvy7g5n4a1b909060zn6ha1nm9q-sops-aarch64-unknown-linux-gnu-3.13.3.drv
+  /nix/store/74yj4xwi5hjzzxlb1xf0j43q5ks896qm-ed-aarch64-unknown-linux-gnu-1.22.6.drv
   /nix/store/498sjx5ny50zbl7hagx50hqqqqjib98s-patch-aarch64-unknown-linux-gnu-2.8.1.drv
+  /nix/store/4rv9d5zclwc84pxcii6yjagnh26l6a7r-hostname-hostname-debian-aarch64-unknown-linux-gnu-3.25.drv
+  /nix/store/568476rh4jhn1aqgc6ib939gg6438jmb-libmnl-aarch64-unknown-linux-gnu-1.0.5.drv
+  /nix/store/8kk5lzwfrjmip5l3iacydd08cjk8myw3-libnftnl-aarch64-unknown-linux-gnu-1.3.2.drv
+  /nix/store/f10v1nicyixwv6jqca7258jjx8qs534d-libnfnetlink-aarch64-unknown-linux-gnu-1.0.2.drv
+  /nix/store/whlghdq54ahnw3n4g312dl392vym07v9-libnetfilter_conntrack-aarch64-unknown-linux-gnu-1.1.1.drv
   /nix/store/hyf0kl7hzflrb468b1iv3331151cg8vj-iptables-aarch64-unknown-linux-gnu-1.8.13.drv
   /nix/store/l0hcrgkx10svzy08qkypja55yysnshrl-db-aarch64-unknown-linux-gnu-5.3.28.drv
   /nix/store/ldj2zx8zapmpg257l4v9i5jjdfmn59yh-iproute2-aarch64-unknown-linux-gnu-7.3.0.drv
   /nix/store/nz5a9vkhmld27dqi1q1gm2n8kggc4ixy-tailscale-1.106.6-go-modules-aarch64-unknown-linux-gnu.drv
   /nix/store/4w95fkw8l9dpikd0bcvjn18mx0wq395l-tailscale-aarch64-unknown-linux-gnu-1.106.6.drv
-  /nix/store/5ccsp5w2bylljqh4i1fh915zvclr5ags-openresolv-aarch64-unknown-linux-gnu-3.17.4.drv
   /nix/store/5l1xg77saifgsa031kkyrmnjq9ldhacr-vim-aarch64-unknown-linux-gnu-9.2.1252.drv
   /nix/store/5wp9m0p0p185xi20mavw62ihnr2r73k5-bluez-tools-aarch64-unknown-linux-gnu-0-unstable-2020-10-24.drv
-  /nix/store/6ys214a42qfhanf3w83yb17dcmbccyiw-oh-my-zsh-aarch64-unknown-linux-gnu-2026-12-16.drv
-  /nix/store/7175bikk7k20ibmrmarljxzc98hpnhph-which-aarch64-unknown-linux-gnu-2.25.drv
-  /nix/store/afcvd16zic9g0rxli3hfjfl4rkxqgvkf-boost-aarch64-unknown-linux-gnu-1.93.0.drv
+  /nix/store/689dhclqy1xbqajabi6vlh56avwckcd9-nix-info-aarch64-unknown-linux-gnu.drv
   /nix/store/99xap1v1kyip0ll33af61kjrqpbf304g-pciutils-aarch64-unknown-linux-gnu-3.15.0.drv
   /nix/store/8cypjmr86lnxnwyam9dc0b8vhk3i5vg2-hwloc-aarch64-unknown-linux-gnu-2.16.0.drv
   /nix/store/n2ibdzi30298rz5r8qn1bs3k7m623l6x-onetbb-aarch64-unknown-linux-gnu-2022.3.0.drv
@@ -513,7 +494,6 @@ these 929 derivations will be built:
   /nix/store/0zqgfyl54h55384mjfmafl67z6qnr386-nix-fetchers-aarch64-unknown-linux-gnu-2.35.6+1.drv
   /nix/store/3jam3h16jnc3m6cxxgm73dpxbimkdbd1-nix-util-c-aarch64-unknown-linux-gnu-2.35.6+1.drv
   /nix/store/5is70ffjgqygvl47ljzsy6bl4x1yqpd8-nix-store-c-aarch64-unknown-linux-gnu-2.35.6+1.drv
-  /nix/store/63sqpyypli4winf3n9vvlzqx6h23l5j4-boehm-gc-aarch64-unknown-linux-gnu-8.2.12.drv
   /nix/store/5szcdalwnn0qk5y65l389zcxizk7axbb-nix-expr-aarch64-unknown-linux-gnu-2.35.6+1.drv
   /nix/store/j7m78ly7rdv651cgi4b9n53a52mwirl0-nix-expr-c-aarch64-unknown-linux-gnu-2.35.6+1.drv
   /nix/store/35lw0fhnad75pb6i4dc1nrpvzcd260kn-nix-fetchers-c-aarch64-unknown-linux-gnu-2.35.6+1.drv
@@ -521,6 +501,7 @@ these 929 derivations will be built:
   /nix/store/1barmiymaryp0dbkf94nixsq9vdvvhip-nix-flake-c-aarch64-unknown-linux-gnu-2.35.6+1.drv
   /nix/store/djzy7wgnx36m35dzjzv98ghi5bx962m4-nix-main-aarch64-unknown-linux-gnu-2.35.6+1.drv
   /nix/store/2xyzq26hkdn7h5y5qcfjzrvmqr3hm6gr-nix-main-c-aarch64-unknown-linux-gnu-2.35.6+1.drv
+  /nix/store/kg2gzq2yl7cyzijgwxy72bkwcd6lv248-lowdown-aarch64-unknown-linux-gnu-3.0.1.drv
   /nix/store/praxd1l45f5gk7c19605100w4xnbn1yg-nix-cmd-aarch64-unknown-linux-gnu-2.35.6+1.drv
   /nix/store/bxspligd48b1xnhbzcnc6fd8rkvzlw5f-aws-c-http-1.3.1.drv
   /nix/store/fgar9md029mkpr8k3fp3fi62i2a04jwg-aws-c-mqtt-1.1.5.drv
@@ -553,30 +534,24 @@ these 929 derivations will be built:
   /nix/store/yrk2phan6pbqx6s4kbyp6cr9hbxcnjrn-nix-aarch64-unknown-linux-gnu-2.35.6+1.drv
   /nix/store/qnwq1dd0vllhv33dp06p90djzx67zw6c-nix-aarch64-unknown-linux-gnu-2.35.6+1.drv
   /nix/store/7nzqf5hrm6ddaf5nyphp9r7336z8jh9j-nixos-rebuild-27.05-aarch64-unknown-linux-gnu.drv
-  /nix/store/7vrn7m9ipwxq20q20m7rzqc2b6i2lj5g-coreutils-full-aarch64-unknown-linux-gnu-9.12.drv
   /nix/store/d0k7aifn735976dfl2rv8sys7mhyqcr1-openssh-aarch64-unknown-linux-gnu-10.6p2.drv
   /nix/store/7zfr9n7f8cd9h3a00kv7svh1dcwg3fwa-sshfs-fuse-aarch64-unknown-linux-gnu-3.7.7.drv
-  /nix/store/80405cs2j6x03653wq7g0zszvl0bpia7-socat-aarch64-unknown-linux-gnu-1.8.1.3.drv
   /nix/store/866gxygicrcrf94j1k1iwpb77ibcqlsw-usbutils-aarch64-unknown-linux-gnu-020.drv
-  /nix/store/8l9ln327z5mm0ij8df06r0a4kn604igl-glibc-locales-aarch64-unknown-linux-gnu-2.44-94.drv
   /nix/store/6g878i9jd6yy84gx01pmb9jkd3hfi5lv-mount-util-linux-aarch64-unknown-linux-gnu-2.42.4.drv
   /nix/store/8zp12lwj8y25jr284nak42vbcay0ahzy-ntfs3g-aarch64-unknown-linux-gnu-2026.12.17.drv
+  /nix/store/9jrpnlvjb1nyqckr1ibgmfljr3hgqzi4-file-aarch64-unknown-linux-gnu-5.48.drv
   /nix/store/93qdlf54ya297v1wzknsbcb1lb8dj7j3-nano-aarch64-unknown-linux-gnu-9.4.drv
   /nix/store/9d4x809wdrpr7rf1a2grfj2p4p6s4gc9-screen-aarch64-unknown-linux-gnu-5.0.4.drv
   /nix/store/c6sz790g5kpyp3sd9h9b0f4c1dhqwz9g-libewf-legacy-aarch64-unknown-linux-gnu-20140816.drv
   /nix/store/ls36pac3wpgpxjq9vnmqyr2gan0i6rlv-e2fsprogs-aarch64-unknown-linux-gnu-1.47.4.drv
   /nix/store/9nidbr8xzx2krvg90h1bfn6a1crr75w0-testdisk-aarch64-unknown-linux-gnu-7.2.drv
-  /nix/store/ai3r7plvxn87c0638wcgcd366xpnnfv5-time-aarch64-unknown-linux-gnu-1.10.drv
   /nix/store/vy599cgba7kg9lvlvlkkriqnw3fvpaq1-libpipeline-aarch64-unknown-linux-gnu-1.5.8.drv
   /nix/store/wzvjr6pzdyrh06q7cr8x0manm14m4h0a-gnulib-aarch64-unknown-linux-gnu-20241001.drv
   /nix/store/azaa1a4xa0gn8w8fqkdbm2jpvcn15f6s-man-db-aarch64-unknown-linux-gnu-2.13.3.drv
-  /nix/store/b4gzvmwmf29qj0lchx5v082bj1rjagmb-libressl-aarch64-unknown-linux-gnu-4.4.1.drv
   /nix/store/bkm55cyf1xxwxwi5paphikwm85pisl65-hicolor-icon-theme-0.18.drv
-  /nix/store/af75k5hvidbbcz03kl865gz2wik25jqz-boehm-gc-aarch64-unknown-linux-gnu-8.2.12.drv
   /nix/store/lbz6f1wpcz401aibd3lpy5ml34c6phjs-gpm-aarch64-unknown-linux-gnu-1.20.7-unstable-2020-06-17.drv
   /nix/store/c8g3mwy575l9k0lp45238j78nkgk608b-w3m-aarch64-unknown-linux-gnu-0.5.6.drv
   /nix/store/849d4i609j5fyyczd32ahz8rz3j1yds7-talloc-aarch64-unknown-linux-gnu-2.6.0.drv
-  /nix/store/9l4d1mshfmdw4d0gj2x7rswb04kh2lwy-jansson-aarch64-unknown-linux-gnu-2.15.1.drv
   /nix/store/cayjc4jylwi18hjfwp8mlplx3bwad2hm-tevent-aarch64-unknown-linux-gnu-0.17.4.drv
   /nix/store/y3xrcq26pnmj3agdhkpyrqxm793q6szg-tdb-aarch64-unknown-linux-gnu-1.4.15.drv
   /nix/store/a3ys41x8gmvcvwmyzxf6saw1w84y56lj-ldb-aarch64-unknown-linux-gnu-2.9.2.drv
@@ -589,28 +564,26 @@ these 929 derivations will be built:
   /nix/store/cd1322yzvbhn6g600vh6w4y50hlgakms-cifs-utils-aarch64-unknown-linux-gnu-7.9.drv
   /nix/store/d096vxmw1knxli5ffr88s9pdzb74sd1l-smartmontools-aarch64-unknown-linux-gnu-7.5.drv
   /nix/store/7a6f2izq8hhsm906vy9mx9bwcpfbidis-libtirpc-aarch64-unknown-linux-gnu-1.3.7.drv
+  /nix/store/7y5agg39hxa50847qkj3vwgadl3kn7j6-libtool-aarch64-unknown-linux-gnu-2.6.2.drv
   /nix/store/pwacprvr8rikwgmryww1s41pzbchfq7p-cyrus-sasl-aarch64-unknown-linux-gnu-2.1.28.drv
   /nix/store/7jcf7bk6jpxk134cmphmq2wnr7kyd0rq-openldap-aarch64-unknown-linux-gnu-2.6.13.drv
-  /nix/store/7jxvww44szx87bzlqpg813fq549q1b5j-python3-3.14.11-env.drv
   /nix/store/npfc74681kc6pi30qawh51lx2r8r97ia-systemd-minimal-aarch64-unknown-linux-gnu-262.2.drv
   /nix/store/1qrnd6cjqhzqxj2p4k8x833awcdld16a-nfs-utils-aarch64-unknown-linux-gnu-3.2.1.drv
-  /nix/store/jnx1cw381dkzw5zb2fsrxq8243cjvxg5-sysstat-aarch64-unknown-linux-gnu-12.8.1.drv
   /nix/store/f1mp5p37yzskb018mcy8m7811x4q1283-zfs-user-2.4.5-aarch64-unknown-linux-gnu.drv
   /nix/store/g02nwf1akjczx6rhp2xjfkdwdhk492di-strace-aarch64-unknown-linux-gnu-7.3.drv
-  /nix/store/gkxl2zc1fd1x9yr3zz0kp68x89h82rn5-cpio-aarch64-unknown-linux-gnu-2.15.drv
   /nix/store/gmp17h3vz9xb7bi1zaks4706i2qckg4k-mkpasswd-aarch64-unknown-linux-gnu-5.6.6.drv
   /nix/store/p8my96xf95a7dnff5p4llckba5raj9yx-perl5.42.3-IO-Stringy-2.113-aarch64-unknown-linux-gnu.drv
   /nix/store/yvwcwiwszx87qzyrwks04qqi1mb1i8p0-perl5.42.3-Config-IniFiles-3.002000-aarch64-unknown-linux-gnu.drv
   /nix/store/fkbapir67dban1npajah6nfihldjy10y-perl-aarch64-unknown-linux-gnu-5.42.3-env.drv
-  /nix/store/27pw7vbr7lwhnqsxdbpd61kvc6wgjd89-python3-3.14.11-env.drv
   /nix/store/r237vfxir9jx51sk6584nh55j55y8j76-btrfs-progs-aarch64-unknown-linux-gnu-7.3.drv
   /nix/store/f4xq80cy42gvfdbc6wn8385kihiy2zib-cargo-setup-hook.sh.drv
   /nix/store/f71mxlgi18igrx5j5mpdmzd68d1cq9qp-cargo-deps-vendor.drv
   /nix/store/hj28ajsw2wb1ixrb4ndwkzxac05cz8mp-rust-bindgen-hook.drv
+  /nix/store/ip37iznbdsj0y92dfbjs1g91l0fh28fq-liburcu-aarch64-unknown-linux-gnu-0.15.7.drv
   /nix/store/snab2ix37l6kff7y2hrlf0jx7ydhb1i8-bcachefs-tools-aarch64-unknown-linux-gnu-1.40.2.drv
   /nix/store/gwn2s2zm86f1jf0f3y7g09qiy8nighkw-nixos-generate-config.drv
-  /nix/store/h84z7imrfcxy75p11cpfpvh2sdnskcgs-gnutar-aarch64-unknown-linux-gnu-1.35.drv
   /nix/store/0zc9sa9ahhy7vv4alr6rqzf0ri3s1akl-dhcpcd-aarch64-unknown-linux-gnu-10.5.3.drv
+  /nix/store/dqaw7zca790avflg16dm6skf37c8ffj7-ethtool-aarch64-unknown-linux-gnu-7.2.drv
   /nix/store/5a2gf4jh0a01n17q1cr9hgswrfwra5iw-fix-paths.patch.drv
   /nix/store/7dwim840z3f837pvzr562145ca1cw4fm-libndp-aarch64-unknown-linux-gnu-1.9.drv
   /nix/store/hl77iyqplnclxl9gr0l4cm8ga53n78mf-mobile-broadband-provider-info-aarch64-unknown-linux-gnu-20240407.drv
@@ -632,7 +605,6 @@ these 929 derivations will be built:
   /nix/store/hvf67sxf2j97gxikqpvb4619v7awkg6j-networkmanager-aarch64-unknown-linux-gnu-1.58.1.drv
   /nix/store/hzmrmr7mvrwd2xxxfirkg8ym9hy18k88-desktop-file-utils-0.28.drv
   /nix/store/ijc2l0nv9j6gb2lwnlxz52cf4fwl6l3h-parted-aarch64-unknown-linux-gnu-3.8.drv
-  /nix/store/j80cb7divvhfl4dhavk3rk7c6m2qlab7-sound-theme-freedesktop-aarch64-unknown-linux-gnu-0.8.drv
   /nix/store/i7cfcfg2rxr0haj5fq3f14npk8cwxmhr-nixos-manual.desktop.drv
   /nix/store/3hvsrz334yyjwh1vsy9ba6l8zyin248z-nix-manual-2.35.6+1.drv
   /nix/store/1aq8mq43773l78gf8hbyk2ypxgrymaid-nix-store-test-support-2.35.6+1.drv
@@ -662,23 +634,16 @@ these 929 derivations will be built:
   /nix/store/bw7l7b0nil6ljlrlrz5xmv8dysd74335-python3-aarch64-unknown-linux-gnu-3.14.11-env.drv
   /nix/store/qd4qkayyiiny9f9mkzqg7d4xplzwvpyj-inih-aarch64-unknown-linux-gnu-62.drv
   /nix/store/k3s4sbg5q31ps3m1blalfwv0swiwvvlp-xfsprogs-aarch64-unknown-linux-gnu-7.2.1.drv
-  /nix/store/kb846xhcrzzv6hn27lysw5nn81xsjnwp-zip-aarch64-unknown-linux-gnu-3.0.drv
   /nix/store/ki2yaxn2z8xc89n27s74w5l76w6ad211-efivar-aarch64-unknown-linux-gnu-39.drv
-  /nix/store/lgnrkar3q7hxksfhffsz9m2p6iac6m2a-zsh-syntax-highlighting-aarch64-unknown-linux-gnu-0.8.0.drv
   /nix/store/lhi7vqmrsa6fagnmw1my940n9r1j624y-f2fs-tools-aarch64-unknown-linux-gnu-1.16.0.drv
-  /nix/store/lx60qpb5rk0dq3ky1h3gf1y1496lg2yk-ddrescue-aarch64-unknown-linux-gnu-1.30.drv
-  /nix/store/mayzbi1zvlg19jm2yfwkqg71z171c6jc-sdparm-aarch64-unknown-linux-gnu-1.12.drv
   /nix/store/n4m0zycahk7d098b7hv8y8636f4bqpf7-nix-bash-completions-aarch64-unknown-linux-gnu-0.6.8.drv
+  /nix/store/ap5cydvc7mkmqhzqgfnlmxf9rd49ig9v-protobuf-aarch64-unknown-linux-gnu-37.0.drv
   /nix/store/pa45gz536miw69zzpx1z1rnshaa281f6-libutempter-aarch64-unknown-linux-gnu-1.2.3.drv
   /nix/store/n78qhma6zp16z2l5ydy7a9na93dhpf3f-mosh-aarch64-unknown-linux-gnu-1.4.0.drv
-  /nix/store/niyp83n6s56l55r7iashyab9yvq9yjh7-texinfo-interactive-aarch64-unknown-linux-gnu-7.3.drv
-  /nix/store/nx6r1mj7vwmgqym249zlyvxakb682isg-dosfstools-aarch64-unknown-linux-gnu-4.2.drv
   /nix/store/fgibadkwc86vj155dsinnyiawprizdka-dtc-aarch64-unknown-linux-gnu-1.8.1.drv
   /nix/store/p3ckmb0nfpglc5aqrnifnpv7qpha5l2b-raspberrypi-utils-aarch64-unknown-linux-gnu-0-unstable-2026-12-02.drv
   /nix/store/p6hvwjcmafbwxm8jpy38j3kk2miq11p6-efibootmgr-aarch64-unknown-linux-gnu-18.drv
   /nix/store/pqjfrilgl4h05zscsjdvshmdfsc4i8g1-nixos-configuration-reference-manpage.drv
-  /nix/store/pvfd7svawgl8zqgaswx7yb16ivi5nsdl-zsh-aarch64-unknown-linux-gnu-5.9.3.drv
-  /nix/store/21czdgkmpiqzg04hjwwim567lp7qhvjm-zlib-ng-aarch64-unknown-linux-gnu-2.3.3.drv
   /nix/store/q62yd4s0b48r3hivnxidhhxdgdw3mb9q-git-aarch64-unknown-linux-gnu-2.56.1.drv
   /nix/store/q6n9rb1spsm4cyg8nmqv1xkrbmwa1yic-gptfdisk-aarch64-unknown-linux-gnu-1.0.10.drv
   /nix/store/qiw3z5cbqbqn5xh7nibkc3z539dmjzjq-htop-aarch64-unknown-linux-gnu-3.5.3.drv
@@ -697,13 +662,11 @@ these 929 derivations will be built:
   /nix/store/lmkpap262fmyg0l4ghjkh45jjy85qma7-c-ini-aarch64-unknown-linux-gnu-1.1.0.drv
   /nix/store/y75hsz5dzrdcglf8achwnh954ipqad5l-c-dvar-aarch64-unknown-linux-gnu-1.2.0.drv
   /nix/store/viv206mvw8d0nw8hy7rv8n0smr3526mw-dbus-broker-aarch64-unknown-linux-gnu-37.drv
-  /nix/store/p8jja3xjxvmbllvpp2gy6b0spjcvdqyj-xxhash-aarch64-unknown-linux-gnu-0.8.4.drv
   /nix/store/wflij19q4fjv9wimnali8hd5mjklfffk-rsync-aarch64-unknown-linux-gnu-3.5.2.drv
   /nix/store/wszyj2sxxg9wr3cjy2s1v985bpn0iw6f-sudo-aarch64-unknown-linux-gnu-1.9.17p2.drv
   /nix/store/x3g0z4f4bgd1zsd4r27axl2j9xpw6l1z-protobuf-aarch64-unknown-linux-gnu-33.6.drv
   /nix/store/42npwqq4p3brg957x69r5yi5psv9hfm5-protobuf-c-aarch64-unknown-linux-gnu-1.5.2.drv
-  /nix/store/g7b0nc4sq6f8pppxn7alv43vm3w1gk8r-jemalloc-aarch64-unknown-linux-gnu-5.4.0.drv
-  /nix/store/g9k58nz83h050b4b77hk0jlh4acqs9zx-libuv-aarch64-unknown-linux-gnu-1.53.0.drv
+  /nix/store/i62pj38x1s9cxa0r3asdmq503h2lphi9-fstrm-aarch64-unknown-linux-gnu-0.6.1.drv
   /nix/store/x9h0pymml8ylsc8gksgjnjc473hr5m6p-bind-aarch64-unknown-linux-gnu-9.20.32.drv
   /nix/store/3nx3h7rwjk9f40pygb9gigdvpjd2llnk-age-1.4.0-go-modules-aarch64-unknown-linux-gnu.drv
   /nix/store/zvgh88d2xcp8dyf9cykyih0pj2p6m7hd-age-aarch64-unknown-linux-gnu-1.4.0.drv
@@ -722,15 +685,25 @@ these 929 derivations will be built:
   /nix/store/360iaki3nawxc8k2lg5h3zdbhpa9bsma-cargo-nextest-0.9.152.drv
   /nix/store/qsknrd54gybh5hq92c45x5j817vrjyw7-cargo-nextest-hook.sh.drv
   /nix/store/b80ddl4wkn5zkl3mcbf222mxw5bnqnik-kmodigest-0.2.0.drv
+  /nix/store/d6lj2byzd4nqj4bff0skycx29mgxwnbp-rust-lib-src.drv
   /nix/store/4jra023fvq0p0g02krlqrfjgjqhg5413-linux-config-aarch64-unknown-linux-gnu-6.18.65-stable_20261127.drv
   /nix/store/6gl0f21jj55yqshxn1z0gbxy408rgr2c-linux_rpi-bcm2712-aarch64-unknown-linux-gnu-6.18.65-stable_20261127.drv
   /nix/store/a49jys0fx2afkq6hdf7z5bak4nn367b1-perl-aarch64-unknown-linux-gnu-5.42.3-env.drv
+  /nix/store/390aj4p7jsl7j5sa483z38f4rvm1mbr0-rt5677-firmware-4.16-10.drv
+  /nix/store/6j9xh962nhisrf1ia5j0yjjjwvx1lf7b-rt5677-firmware-4.16-10-zstd.drv
+  /nix/store/8wi4y06k8i3245j3fjwgfzzfmiynibv6-zd1211-firmware-1.5-zstd.drv
+  /nix/store/bg3v5x7lj9l3i4aw4dyf4iv4g5ip51pp-wireless-regdb-2026.09.03.drv
+  /nix/store/ci96n46fbaxfrw5l37pc1zqr4n84m0dn-wireless-regdb-2026.09.03-zstd.drv
   /nix/store/6l04avl70phqzgcx9vjcm1spz8bzsmb1-raspberrypi-wireless-firmware-2026-11-23.drv
   /nix/store/ij8xcgl9xhm81jgv9mva8ma9ji5f0cwh-raspberrypi-wireless-firmware-2026-11-23-zstd.drv
+  /nix/store/82dgby2x7k8zslpn4y4lr72hdc4m4dwm-ipw2200-firmware-3.1.drv
+  /nix/store/js7261inxggkaixcy52kps7h366nals2-ipw2200-firmware-3.1-zstd.drv
   /nix/store/jhixnywpvfs76a6njcdfpcy0al32wycy-alsa-firmware-aarch64-unknown-linux-gnu-1.2.4.drv
   /nix/store/kc43yq7qaw0hrw17h8bgg8gqc32sx3m4-alsa-firmware-aarch64-unknown-linux-gnu-1.2.4-zstd.drv
   /nix/store/7fk3j4nqvx9pr3hs6xz48h1dwxwicd8k-sof-firmware-2025.12.2.drv
   /nix/store/nyf65amfjafrx4vv4ccabyqwal2rsm62-sof-firmware-2025.12.2-zstd.drv
+  /nix/store/wjn9rvk8sbsyi95n4s6z0jrjfc62sh37-linux-firmware-20261224.drv
+  /nix/store/z1bcv9mvid1pd83rvk88gpc10257akyq-linux-firmware-20261224-zstd.drv
   /nix/store/p6jfm28kcfhlvwqd0vcznq4a91a46lb3-firmware.drv
   /nix/store/pnzkqiknq1ccl0pmsk6hyr6dffx2ggrm-systemd.drv
   /nix/store/1p3cz2h4kxxgb9c5hgvk7bzn773l0awg-50-coredump.conf.drv
@@ -739,7 +712,6 @@ these 929 derivations will be built:
   /nix/store/68y84bwwxly51lifd95iy34ljjh3kamn-55-nixos-aslr-entropy.conf.drv
   /nix/store/6vsmqa4q30x46ya3sic3izr51hpgphri-etc-modprobe.d-firmware.conf.drv
   /nix/store/6wznlp5zjhgiwnn7ncwpm9h6drl67wh4-nixos.conf.drv
-  /nix/store/74r3yzkdjdc4v93xp9kyrhknbv3bmpdm-etc-zshenv.drv
   /nix/store/7lj2mw38lnpz1jnbhdxkn5sh9i003gc6-system-generators.drv
   /nix/store/z54cz8hxw6bi146zvqsnninv6cfrzjnn-string-hosts.drv
   /nix/store/83iy06pxpydd16zmx585l3bjkfl3cazq-hosts.drv
@@ -748,17 +720,15 @@ these 929 derivations will be built:
   /nix/store/6p8g7xr62bbjcn8v98yv1s8rmhibzr0v-libxmu-aarch64-unknown-linux-gnu-1.3.1.drv
   /nix/store/fwr5x0pq27ckw11javjcr57z240l2ln2-xauth-aarch64-unknown-linux-gnu-1.1.5.drv
   /nix/store/a6zggs06fd6915xhqnpccq9gdpxb141w-sshd.conf-final.drv
-  /nix/store/ajlwkz180cw3hn1w0zgyzsaklf26zwym-kmod-debian-aliases.conf-aarch64-unknown-linux-gnu-30+20230601-2.drv
   /nix/store/az21hf52jnyvxcw04idbrrvaykv24q64-etc-lvm-lvm.conf.drv
   /nix/store/bgvd46cx5lgwjhvhlir1pfff304br7pd-etc-zshrc.drv
-  /nix/store/bn2mr9hmlh25xparr7q740339a1jmk4w-console-env.drv
+  /nix/store/mprm7530snskjgkl5d4q1ja5fvqa3801-source.drv
   /nix/store/8imngfyq7grksp8jnlmb38xywhsq2kv5-raspberrypi-udev-rules-20260202.drv
   /nix/store/8s4axl90sv2wgkiqcqfawjhs6cpwz0rf-extra-udev-rules.drv
   /nix/store/d2r1qr0vspyzk1d3bf4vqdpdicxygx5c-udev-path.drv
   /nix/store/9cfrr4c085d56fwk5sm3xfj7xfyyhg8a-swtpm-0.10.1-unstable-2026-05-21.drv
   /nix/store/5vxyn70glm0axqqjqq361gx2aap8yn4c-tpm2-tss-4.2.3.drv
   /nix/store/g7ffrzx18fbk7q5g8czp09rlrlp209n7-systemd-262.2.drv
-  /nix/store/kp7kn08j0m5wg85mhifpk0rv58dcm46j-system-sendmail-aarch64-unknown-linux-gnu-1.0.drv
   /nix/store/ja366zprvdj0cbfalqlvjgfg2xbf2j1i-mdadm-aarch64-unknown-linux-gnu-4.6.drv
   /nix/store/c1vh1ayc10nahc7cp2dlbi010yw3y86d-udev-rules.drv
   /nix/store/2wxajbgziilqjmk2zambij8i7ryksm7h-unit-dbus.service.drv
@@ -789,7 +759,6 @@ these 929 derivations will be built:
   /nix/store/9423ivyg6avk4x62v3hvqb8y7jwppylb-unit-systemd-oomd.service.drv
   /nix/store/94n88gisivm1giif39gqz9xkpdxbx2z0-unit-sshd-keygen.service.drv
   /nix/store/9d49rla7106ixzq48j52grv3k3myyd6p-unit-kmod-static-nodes.service.drv
-  /nix/store/wcx48012s4v1c79qj8bl9z2jbi2z6zhs-unit-script-resolvconf-start.drv
   /nix/store/9d7dbbndwpkxds037hl44bvc5kxl37lx-unit-resolvconf.service.drv
   /nix/store/lwkghgdqmgjiza8d49j8cr2487q2n4r4-unit-script-wpa_supplicant-start.drv
   /nix/store/a611ychfkshqavli7b3ldivzzd70gp0a-unit-wpa_supplicant.service.drv
@@ -808,6 +777,7 @@ these 929 derivations will be built:
   /nix/store/gb49a005dsbn9rviyjizk5xija39yp90-libfontenc-aarch64-unknown-linux-gnu-1.1.10.drv
   /nix/store/6m5n69zxl7gm5bvy0xn4x7kkx6k0fqjy-libxfont_2-aarch64-unknown-linux-gnu-2.0.10.drv
   /nix/store/by63bdjbqqy7p63i9zk029crwxs6a48j-libxkbfile-aarch64-unknown-linux-gnu-1.2.0.drv
+  /nix/store/ri2akaykbv518f5mp9ylk7gvj9jvw910-util-macros-1.20.2.drv
   /nix/store/adkxfjww7ap67s1ijbm4rnaasdznj7vs-xkbcomp-aarch64-unknown-linux-gnu-1.5.0.drv
   /nix/store/x8349s5x01bagcdpsl3hjj70s027na1q-setup-hook.sh.drv
   /nix/store/6zc3wfrbq6wnxn62qad2i2qwi2dlc7fy-eglexternalplatform-aarch64-unknown-linux-gnu-1.2.1.drv
@@ -845,9 +815,7 @@ these 929 derivations will be built:
   /nix/store/d50nii2hlkm6n0lqcxw67imji542v8lp-unit-systemd-update-utmp.service.drv
   /nix/store/g45xxqw4mvrgn2lg5qq1kcmp8bjghk1r-unit-systemd-remount-fs.service.drv
   /nix/store/3ixkq1dijcn5cizwb6jqmk9nbkw5ymh0-nsncd-1.6.0-vendor.drv
-  /nix/store/3zz0spgzq5z3x9bz7p7nl8d37ndysl73-cargo-check-hook.sh.drv
   /nix/store/d3wqax6vg9zw8myfamvcg3r7xrk3134z-auditable-aarch64-unknown-linux-gnu-cargo-1.100.1.drv
-  /nix/store/r94l80vjs2z2f49njf3n3j6lsbng0k2l-cargo-build-hook.sh.drv
   /nix/store/5yyjg6pri94wjws66nl5gchrhajry79v-nsncd-aarch64-unknown-linux-gnu-1.6.0.drv
   /nix/store/g5c8mn9l77cg2s07yk35iks7rij7bdci-unit-nscd.service.drv
   /nix/store/h3a5k255bx8fqgm77iv5hwc0panb9xfw-unit-systemd-journal-flush.service.drv
@@ -865,7 +833,6 @@ these 929 derivations will be built:
   /nix/store/wcnkpink06qdix3s1b4q2gwcf7lfsy5d-etc-polkit-1-rules.d-10-nixos.rules.drv
   /nix/store/dz5h5y11z7drslw4713p2igfa13yn5wk-X-Reload-Triggers-polkit.drv
   /nix/store/k43d8fnm25bjc9836pk1hcjn98ssjy3v-unit-polkit.service.drv
-  /nix/store/r6ndxhnfqw5mng7bz756r2zd8n4w8fyn-unit-script-network-local-commands-start.drv
   /nix/store/kc7nf36kxc3npsg9qs554p1knahawwav-unit-network-local-commands.service.drv
   /nix/store/kk2krzj93vvnwamx0498qk8bfpps494g-unit-systemd-bless-boot.service.drv
   /nix/store/kmw55wb5954zm4ahhqnxf6k0yvc1bd9j-unit-xfs_scrub_all.service.drv
@@ -875,7 +842,6 @@ these 929 derivations will be built:
   /nix/store/843w3q1akcz2gik596v7xn9l4whlz951-unit-script-expand-root-partition-start.drv
   /nix/store/mfc16wlxsi1ivj722b553gl7srfxlksg-unit-expand-root-partition.service.drv
   /nix/store/mfq0zckrhaajah39s3l513aaifbrbzjm-unit-sshd-vsock-.service.drv
-  /nix/store/wk8jc8n06bsfivv03b51530szd5gcb0j-X-Restart-Triggers-reload-systemd-vconsole-setup.drv
   /nix/store/mkvkx6fkri5ch0rnzq9fhydkpcgmyvxp-unit-reload-systemd-vconsole-setup.service.drv
   /nix/store/chgiq0ik87vic1l4vbx7sp0p449baimq-zpool-sync-shutdown.drv
   /nix/store/9d8xn0564vmvq4q8ravbwv3ys8vn1rgk-shutdown-ramfs-contents.json.drv
@@ -934,15 +900,12 @@ these 929 derivations will be built:
   /nix/store/zjsnrgxss39dm123p0nb2qilz0la71a6-unit-zfs-share.service.drv
   /nix/store/hprm3s1rkp7bl1jnzq4rzhpf4ba5nmk8-system-units.drv
   /nix/store/jn8sdhy93mymzpdsdxdrdl4mh5hb5wz2-etc-systemd-system.conf.drv
-  /nix/store/m56lbs0gqb4cwpnq2w0smsyhxmyq3cyr-etc-bashrc.drv
   /nix/store/mpch55cplc670jm1v1y1y4b4dgr30zqh-hwdb.bin.drv
   /nix/store/n1vqq9wzffgcylrqswacxmn6k0l27904-nixos-init-aarch64-unknown-linux-gnu-0.1.0.drv
   /nix/store/9zj6qa1bb7qb51xm20m8m0kpn35sp9pg-sudoers-in.drv
   /nix/store/n4prk33i1q5wa70kjhl6zxmy43mxqzzf-sudoers.drv
-  /nix/store/rf11qwiga3vvbvm6dvdlvjbhr4z6fw7s-etc-shells.drv
   /nix/store/2iiamn2clacpydh69vnq1mcdg28vdci3-logger-util-linux-aarch64-unknown-linux-gnu-2.42.4.drv
   /nix/store/s0wfg069v77wnc9y9am7js61azzhs1xy-etc-zfs-zed.d-zed.rc.drv
-  /nix/store/ssbvpkjprx6qsnc4w9qkqd77kh62yczh-kmod-blacklist-aarch64-unknown-linux-gnu-31+20240202-2ubuntu8.drv
   /nix/store/jjnarphis0ssnh2161j4xzrg7yia7jyd-fc-cache.drv
   /nix/store/n8qkg66nrgck71whaswc0ksdqpqx6jxw-fc-00-nixos-cache.conf.drv
   /nix/store/vgn28qg8ppkimmnfys60crgk7l7ilari-fontconfig-conf.drv
@@ -989,7 +952,7 @@ these 929 derivations will be built:
   /nix/store/syzd8qfvn6kx371979dnf9mcvzfpkcrf-switch-to-configuration-aarch64-unknown-linux-gnu-0.1.0.drv
   /nix/store/wnm7vf0asd129wpjds0w2x0hja9dmilf-ensure-wrapper-integrity.drv
   /nix/store/1cnxdz51rr10pkwnxbmpvgj23lvb4kz6-nixos-system-ilbl-dash-sd-card-27.05.20261226.08188e7.drv
-these 28 paths will be fetched (350.2 MiB download, 1.1 GiB unpacked):
+these 27 paths will be fetched (350.2 MiB download, 1.1 GiB unpacked):
   /nix/store/pwd3jm91hwmmwv9sjg9xv5h719viinnq-0012-qtbase-loongarch64.patch
   /nix/store/zv2nzcqf6mmn7c3i9qh1bcy90miq23z4-bluez-firmware
   /nix/store/asgckh03cp57giqgyddjaky69kg5ba8d-cross_build_mysql.diff
@@ -1011,7 +974,6 @@ these 28 paths will be fetched (350.2 MiB download, 1.1 GiB unpacked):
   /nix/store/vsx6lqlxy84ilg0d01lx867ab2478z8n-qttools-3e3ab58
   /nix/store/b9bh35xjxmbl6c4appkdaskmrnkl6j4q-qttranslations-388e4f3
   /nix/store/1zpb9kr68cx7lv5k502yikpb4nv1rw60-qtwayland-605b8bc
-  /nix/store/0n4vxbcxxb4ljsnxj596gd7cb8jyf3bk-source
   /nix/store/3m49jp2szbpcvma92dxnfy6531c8mp11-source
   /nix/store/64m3syy216sqqni2h10kipk5mxjwpbxg-source
   /nix/store/jrgylbjbcsl688bs9yhy5kgaf8qx2q11-source
@@ -1020,131 +982,234 @@ these 28 paths will be fetched (350.2 MiB download, 1.1 GiB unpacked):
   /nix/store/pzhwq65dwa1yv1vx6sdzbsfana7a20ip-source
 building '/nix/store/54mwzj1cvvfjvf88gwgzjn9nniz343p7-etc-hostname.drv'...
 building '/nix/store/wcnkpink06qdix3s1b4q2gwcf7lfsy5d-etc-polkit-1-rules.d-10-nixos.rules.drv'...
+building '/nix/store/z54cz8hxw6bi146zvqsnninv6cfrzjnn-string-hosts.drv'...
+building '/nix/store/af12b097rbraaw6xq982znb316b3hk4j-nixos-tmpfiles.d.drv'...
+building '/nix/store/8s4axl90sv2wgkiqcqfawjhs6cpwz0rf-extra-udev-rules.drv'...
 building '/nix/store/3x55ngyvb2pkzdrjnd8v9m4qh859cai8-logrotate.conf.drv'...
-building '/nix/store/6wznlp5zjhgiwnn7ncwpm9h6drl67wh4-nixos.conf.drv'...
-building '/nix/store/ai3r7plvxn87c0638wcgcd366xpnnfv5-time-aarch64-unknown-linux-gnu-1.10.drv'...
-building '/nix/store/la4ysbfngyknyi52mmry4nkbfddfgaq9-tzdata-aarch64-unknown-linux-gnu-2026f.drv'...
 copying path '/nix/store/aa9m84dm7njqh9y1i5rv6np4859743z1-python3.14-nose2-0.16.0' from 'https://cache.nixos.org'...
 copying path '/nix/store/j2xjwgfih672k4j672k4dlpdsxnd1q6q-python3.14-shtab-1.11.0' from 'https://cache.nixos.org'...
-copying path '/nix/store/0n4vxbcxxb4ljsnxj596gd7cb8jyf3bk-source' from 'https://nixos-raspberrypi.cachix.org'...
 copying path '/nix/store/3m49jp2szbpcvma92dxnfy6531c8mp11-source' from 'https://nixos-raspberrypi.cachix.org'...
 copying path '/nix/store/pzhwq65dwa1yv1vx6sdzbsfana7a20ip-source' from 'https://nixos-raspberrypi.cachix.org'...
+building '/nix/store/6wznlp5zjhgiwnn7ncwpm9h6drl67wh4-nixos.conf.drv'...
+warning: file 'nar/f5956479-ef73-44b0-bc65-0092491a8e64.nar.xz' does not exist in binary cache 'https://nixos-raspberrypi.cachix.org'
+warning: file 'nar/36bd1080-3bb0-4ef1-bcf0-b34c868bea5b.nar.xz' does not exist in binary cache 'https://nixos-raspberrypi.cachix.org'
 copying path '/nix/store/hw41rszpahr71i6qb3xi7ikabfrfq1yb-nspr-4.41.tar.gz' from 'https://cache.nixos.org'...
 copying path '/nix/store/k3n7l78ydimkyxd79i54g1s1a741c4zx-source' from 'https://cache.nixos.org'...
+building '/nix/store/xahcahscninr37y8i72i9qyrgw13j4a2-02overridedns.drv'...
+building '/nix/store/w0ah8ky0f78nnpbc3529cg51zzvcf365-firewall-start.drv'...
 copying path '/nix/store/sh8bl5wr7jhh0da5942gi9hlnyi50qx9-python3.14-gyp-unstable-2024-02-07' from 'https://cache.nixos.org'...
 copying path '/nix/store/zv2nzcqf6mmn7c3i9qh1bcy90miq23z4-bluez-firmware' from 'https://nixos-raspberrypi.cachix.org'...
 copying path '/nix/store/zlnkn0zf7pw071p0grn239m00971wb8r-firmware-nonfree' from 'https://nixos-raspberrypi.cachix.org'...
-warning: file 'nar/fda66ad3-52dc-4233-bd82-9361a16be75e.nar.xz' does not exist in binary cache 'https://nixos-raspberrypi.cachix.org'
-warning: file 'nar/f5956479-ef73-44b0-bc65-0092491a8e64.nar.xz' does not exist in binary cache 'https://nixos-raspberrypi.cachix.org'
-warning: file 'nar/36bd1080-3bb0-4ef1-bcf0-b34c868bea5b.nar.xz' does not exist in binary cache 'https://nixos-raspberrypi.cachix.org'
+building '/nix/store/lwkghgdqmgjiza8d49j8cr2487q2n4r4-unit-script-wpa_supplicant-start.drv'...
+warning: file 'nar/5c7282ac-e37a-49f5-a237-10d447b78772.nar.xz' does not exist in binary cache 'https://nixos-raspberrypi.cachix.org'
+warning: file 'nar/da36d2d7-ef5b-4104-9f75-caa5b7077ce7.nar.xz' does not exist in binary cache 'https://nixos-raspberrypi.cachix.org'
 copying path '/nix/store/pwd3jm91hwmmwv9sjg9xv5h719viinnq-0012-qtbase-loongarch64.patch' from 'https://cache.nixos.org'...
 copying path '/nix/store/asgckh03cp57giqgyddjaky69kg5ba8d-cross_build_mysql.diff' from 'https://cache.nixos.org'...
 copying path '/nix/store/f323153wsgyh1qrbf2f8dnpwa744v7iz-qtbase-fbed962' from 'https://cache.nixos.org'...
 copying path '/nix/store/1zpb9kr68cx7lv5k502yikpb4nv1rw60-qtwayland-605b8bc' from 'https://cache.nixos.org'...
+building '/nix/store/33iw4pn7wsdlqbx7chbxcqg863nr0yqi-perl5.42.3-File-Slurp-9999.32-aarch64-unknown-linux-gnu.drv'...
+building '/nix/store/p8my96xf95a7dnff5p4llckba5raj9yx-perl5.42.3-IO-Stringy-2.113-aarch64-unknown-linux-gnu.drv'...
 copying path '/nix/store/hhqznwgh4lcf6r5vqca4dxf2qr9lrmgl-gcc-wrapper-16.2.0' from 'https://cache.nixos.org'...
-copying path '/nix/store/gjdqlgskp9z403qqzbnwdkfdikknvn0k-libpq-19.0-dev' from 'https://cache.nixos.org'...
 copying path '/nix/store/difay72lx6lwwgb6ywi7wq92dk1fhg0c-mariadb-connector-c-3.3.5-dev' from 'https://cache.nixos.org'...
 copying path '/nix/store/lh6wkx1vqspn8r0jpa5i10mkskkdl986-qtbase5-setup-hook' from 'https://cache.nixos.org'...
+copying path '/nix/store/gjdqlgskp9z403qqzbnwdkfdikknvn0k-libpq-19.0-dev' from 'https://cache.nixos.org'...
 copying path '/nix/store/znbkvwfq3hkjakdi2i8vvnhd5m6jwzzn-e8448137f3365568090d5c0d4051039ddc1cdb6f.patch' from 'https://cache.nixos.org'...
 copying path '/nix/store/ixsfvq1cwvaaxgdzmagfnkxixjnm6cwy-mariadb-connector-c-fix-cmake-4.patch' from 'https://cache.nixos.org'...
 copying path '/nix/store/88kacixcrzc5hasfjp10afp4xcn1wxvi-qtquickcontrols-af7fc48' from 'https://cache.nixos.org'...
-warning: file 'nar/5c7282ac-e37a-49f5-a237-10d447b78772.nar.xz' does not exist in binary cache 'https://nixos-raspberrypi.cachix.org'
 copying path '/nix/store/jrgylbjbcsl688bs9yhy5kgaf8qx2q11-source' from 'https://cache.nixos.org'...
-copying path '/nix/store/b9bh35xjxmbl6c4appkdaskmrnkl6j4q-qttranslations-388e4f3' from 'https://cache.nixos.org'...
-warning: file 'nar/da36d2d7-ef5b-4104-9f75-caa5b7077ce7.nar.xz' does not exist in binary cache 'https://nixos-raspberrypi.cachix.org'
-copying path '/nix/store/pn7r31fmj966q17dmn8gq2yyabc51qhf-source' from 'https://cache.nixos.org'...
 copying path '/nix/store/64m3syy216sqqni2h10kipk5mxjwpbxg-source' from 'https://cache.nixos.org'...
-copying path '/nix/store/vsx6lqlxy84ilg0d01lx867ab2478z8n-qttools-3e3ab58' from 'https://cache.nixos.org'...
+copying path '/nix/store/pn7r31fmj966q17dmn8gq2yyabc51qhf-source' from 'https://cache.nixos.org'...
+copying path '/nix/store/b9bh35xjxmbl6c4appkdaskmrnkl6j4q-qttranslations-388e4f3' from 'https://cache.nixos.org'...
 copying path '/nix/store/7vpb38hwrpdwmb8pswk5dcydm6qpg22q-qtdeclarative-5bc1ac0' from 'https://cache.nixos.org'...
+copying path '/nix/store/vsx6lqlxy84ilg0d01lx867ab2478z8n-qttools-3e3ab58' from 'https://cache.nixos.org'...
 copying path '/nix/store/wmfk154aliwxdi9bm86sbc9ida5sghw6-qtsvg-d2abfb9' from 'https://cache.nixos.org'...
-building '/nix/store/j80cb7divvhfl4dhavk3rk7c6m2qlab7-sound-theme-freedesktop-aarch64-unknown-linux-gnu-0.8.drv'...
-building '/nix/store/80405cs2j6x03653wq7g0zszvl0bpia7-socat-aarch64-unknown-linux-gnu-1.8.1.3.drv'...
-building '/nix/store/mayzbi1zvlg19jm2yfwkqg71z171c6jc-sdparm-aarch64-unknown-linux-gnu-1.12.drv'...
-building '/nix/store/hi0bv22f9zn8hdcsvlglmyasnqa1c4v4-perl-aarch64-unknown-linux-gnu-5.42.3.drv'...
-building '/nix/store/498sjx5ny50zbl7hagx50hqqqqjib98s-patch-aarch64-unknown-linux-gnu-2.8.1.drv'...
-building '/nix/store/5ccsp5w2bylljqh4i1fh915zvclr5ags-openresolv-aarch64-unknown-linux-gnu-3.17.4.drv'...
-building '/nix/store/6ys214a42qfhanf3w83yb17dcmbccyiw-oh-my-zsh-aarch64-unknown-linux-gnu-2026-12-16.drv'...
+building '/nix/store/689dhclqy1xbqajabi6vlh56avwckcd9-nix-info-aarch64-unknown-linux-gnu.drv'...
 building '/nix/store/n4m0zycahk7d098b7hv8y8636f4bqpf7-nix-bash-completions-aarch64-unknown-linux-gnu-0.6.8.drv'...
-building '/nix/store/93qdlf54ya297v1wzknsbcb1lb8dj7j3-nano-aarch64-unknown-linux-gnu-9.4.drv'...
-error: Cannot build '/nix/store/93qdlf54ya297v1wzknsbcb1lb8dj7j3-nano-aarch64-unknown-linux-gnu-9.4.drv'.
-       Reason: builder failed with exit code 2.
-       Output paths:
-         /nix/store/8wjghw5j3m3xkxcdcbnd2h8v9lc9jdid-nano-aarch64-unknown-linux-gnu-9.4-man
-         /nix/store/d3z7ppq0l0x2pj67vn7fpyzvq9jrbvy8-nano-aarch64-unknown-linux-gnu-9.4-doc
-         /nix/store/dhfn8dlbb7zpj9a5w2v8l3892mm6pq39-nano-aarch64-unknown-linux-gnu-9.4
-         /nix/store/v1bly6qv9p3ksh5pczs1f076gh9174dq-nano-aarch64-unknown-linux-gnu-9.4-info
-       Last 25 log lines:
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-mbrtowc.o `test -f 'mbrtowc.c' || echo './'`mbrtowc.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-mbsnlen.o `test -f 'mbsnlen.c' || echo './'`mbsnlen.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-mbsrtoc32s.o `test -f 'mbsrtoc32s.c' || echo './'`mbsrtoc32s.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-mbsrtowcs.o `test -f 'mbsrtowcs.c' || echo './'`mbsrtowcs.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-mbszero.o `test -f 'mbszero.c' || echo './'`mbszero.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-memchr.o `test -f 'memchr.c' || echo './'`memchr.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-memeq.o `test -f 'memeq.c' || echo './'`memeq.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-nl_langinfo.o `test -f 'nl_langinfo.c' || echo './'`nl_langinfo.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o glthread/libgnu_a-once.o `test -f 'glthread/once.c' || echo './'`glthread/once.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-open.o `test -f 'open.c' || echo './'`open.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-openat.o `test -f 'openat.c' || echo './'`openat.c
-       > open.c: In function 'rpl_open':
-       > open.c:231:11: error: implicit declaration of function 'close' [-Wimplicit-function-declaration]
-       >   231 |           close (fd);
-       >       |           ^~~~~
-       > make[4]: *** [Makefile:5065: libgnu_a-open.o] Error 1
-       > make[4]: *** Waiting for unfinished jobs....
-       > make[4]: Leaving directory '/build/nano-9.4/lib'
-       > make[3]: *** [Makefile:6600: all-recursive] Error 1
-       > make[3]: Leaving directory '/build/nano-9.4/lib'
-       > make[2]: *** [Makefile:3188: all] Error 2
-       > make[2]: Leaving directory '/build/nano-9.4/lib'
-       > make[1]: *** [Makefile:2337: all-recursive] Error 1
-       > make[1]: Leaving directory '/build/nano-9.4'
-       > make: *** [Makefile:2278: all] Error 2
-       For full logs, run:
-         nix log /nix/store/93qdlf54ya297v1wzknsbcb1lb8dj7j3-nano-aarch64-unknown-linux-gnu-9.4.drv
-error: Cannot build '/nix/store/93qdlf54ya297v1wzknsbcb1lb8dj7j3-nano-aarch64-unknown-linux-gnu-9.4.drv'.
-       Reason: builder failed with exit code 2.
-       Output paths:
-         /nix/store/8wjghw5j3m3xkxcdcbnd2h8v9lc9jdid-nano-aarch64-unknown-linux-gnu-9.4-man
-         /nix/store/d3z7ppq0l0x2pj67vn7fpyzvq9jrbvy8-nano-aarch64-unknown-linux-gnu-9.4-doc
-         /nix/store/dhfn8dlbb7zpj9a5w2v8l3892mm6pq39-nano-aarch64-unknown-linux-gnu-9.4
-         /nix/store/v1bly6qv9p3ksh5pczs1f076gh9174dq-nano-aarch64-unknown-linux-gnu-9.4-info
-       Last 25 log lines:
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-mbrtowc.o `test -f 'mbrtowc.c' || echo './'`mbrtowc.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-mbsnlen.o `test -f 'mbsnlen.c' || echo './'`mbsnlen.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-mbsrtoc32s.o `test -f 'mbsrtoc32s.c' || echo './'`mbsrtoc32s.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-mbsrtowcs.o `test -f 'mbsrtowcs.c' || echo './'`mbsrtowcs.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-mbszero.o `test -f 'mbszero.c' || echo './'`mbszero.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-memchr.o `test -f 'memchr.c' || echo './'`memchr.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-memeq.o `test -f 'memeq.c' || echo './'`memeq.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-nl_langinfo.o `test -f 'nl_langinfo.c' || echo './'`nl_langinfo.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o glthread/libgnu_a-once.o `test -f 'glthread/once.c' || echo './'`glthread/once.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-open.o `test -f 'open.c' || echo './'`open.c
-       > aarch64-unknown-linux-gnu-gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -g -O2 -Wall -c -o libgnu_a-openat.o `test -f 'openat.c' || echo './'`openat.c
-       > open.c: In function 'rpl_open':
-       > open.c:231:11: error: implicit declaration of function 'close' [-Wimplicit-function-declaration]
-       >   231 |           close (fd);
-       >       |           ^~~~~
-       > make[4]: *** [Makefile:5065: libgnu_a-open.o] Error 1
-       > make[4]: *** Waiting for unfinished jobs....
-       > make[4]: Leaving directory '/build/nano-9.4/lib'
-       > make[3]: *** [Makefile:6600: all-recursive] Error 1
-       > make[3]: Leaving directory '/build/nano-9.4/lib'
-       > make[2]: *** [Makefile:3188: all] Error 2
-       > make[2]: Leaving directory '/build/nano-9.4/lib'
-       > make[1]: *** [Makefile:2337: all-recursive] Error 1
-       > make[1]: Leaving directory '/build/nano-9.4'
-       > make: *** [Makefile:2278: all] Error 2
-       For full logs, run:
-         nix log /nix/store/93qdlf54ya297v1wzknsbcb1lb8dj7j3-nano-aarch64-unknown-linux-gnu-9.4.drv
 building '/nix/store/1zm36wabin1h02dxdamcb2ym1bx4rgik-mtools-aarch64-unknown-linux-gnu-4.0.50.drv'...
-error: Cannot build '/nix/store/w602fhdr4gvicd3bdp5lgyrq3zn0m8gi-etc-nanorc.drv'.
+building '/nix/store/v6q2if0ngmvd1a5ahamdakdd7xsp5122-ms-sys-aarch64-unknown-linux-gnu-2.8.0.drv'...
+building '/nix/store/gmp17h3vz9xb7bi1zaks4706i2qckg4k-mkpasswd-aarch64-unknown-linux-gnu-5.6.6.drv'...
+building '/nix/store/0n4vlj79awbqjj4x26cd8dv75mvl1axm-kexec-tools-aarch64-unknown-linux-gnu-2.0.32.drv'...
+building '/nix/store/4rv9d5zclwc84pxcii6yjagnh26l6a7r-hostname-hostname-debian-aarch64-unknown-linux-gnu-3.25.drv'...
+building '/nix/store/5k8scs21r43nwi24bd5swav2dyy1rj5g-firmware-nonfree.drv'...
+building '/nix/store/y8ykhd5kshfpfhp6jd8rnf1mc5phhg6v-bluez-firmware.drv'...
+building '/nix/store/x1drq28alg2sc6lrpd00fk6174zhqrjy-python3-3.14.11-env.drv'...
+building '/nix/store/73gyji445rbsly2hxwhixn88z6b359zr-firewall-reload.drv'...
+building '/nix/store/r3frymh0qbrvaqycfaigbh0hjv0psi31-utils.bash.drv'...
+building '/nix/store/8v700h6vly02qcjf77m3vr6kr33n2r29-g-ir-scanner-lddwrapper.drv'...
+building '/nix/store/m7mgv5zgbmvps1si4zgbc9vdpxhz3vi5-tcl-aarch64-unknown-linux-gnu-8.6.16.drv'...
+building '/nix/store/x3g0z4f4bgd1zsd4r27axl2j9xpw6l1z-protobuf-aarch64-unknown-linux-gnu-33.6.drv'...
+building '/nix/store/28l4c340fiqpmfib2v0v4drmpm9x7w56-perl5.42.3-Test-Pod-1.52-aarch64-unknown-linux-gnu.drv'...
+building '/nix/store/spr9fqlyfdrmpz3jczavv6mp943z3s9b-perl5.42.3-Parse-Yapp-1.21-aarch64-unknown-linux-gnu.drv'...
+building '/nix/store/i6ry121dl1d1mg5i4910hsax0s7bjygd-meson-1.12.1.drv'...
+building '/nix/store/f0g03swz447sy7aag7virdcmpgvprc89-mailcap-aarch64-unknown-linux-gnu-2.1.54.drv'...
+building '/nix/store/kg2gzq2yl7cyzijgwxy72bkwcd6lv248-lowdown-aarch64-unknown-linux-gnu-3.0.1.drv'...
+building '/nix/store/83iy06pxpydd16zmx585l3bjkfl3cazq-hosts.drv'...
+building '/nix/store/fk4vchg4hwdd62s90mkw2rsh4qps35g8-unit-systemd-tmpfiles-setup.service.drv'...
+building '/nix/store/k8h7pasmjfjay7bwp4w64s9m96dmmfmq-unit-systemd-tmpfiles-setup-sysroot.service.drv'...
+building '/nix/store/mbcfknv3qk1hrmyf5dmnnrwklaqjcdcz-unit-panic-on-fail.service.drv'...
+building '/nix/store/ikchhniccsbd62bb64ib7x5n4gkbxnrl-unit-initrd-switch-root.service.drv'...
+building '/nix/store/gj1ympl2703klb7k8z7hlck85wd82cv5-unit-initrd-parse-etc.service.drv'...
+building '/nix/store/90by6rfs9xi3wyvcq7fap3rgs9i5qnb6-unit-dbus.service.drv'...
+building '/nix/store/wfrvq0a71x6f5vqx3h3b8whb20vmzqn3-users-groups.json.drv'...
+building '/nix/store/bakjfrgjrmc5kvbrj2zp96y495is59ih-initrd-hostname.drv'...
+building '/nix/store/pggsl7msd6j1qbclcl15gnrh0l3kd8kn-icu4c-build-root-78.3.drv'...
+building '/nix/store/8v739xkwiqmsnjh5r68nlla4nzl84wca-docbook-xsl-nons-aarch64-unknown-linux-gnu-1.79.2.drv'...
+building '/nix/store/knrsyg4ls0kldiqvq5h4ynx624zyxabv-clang-src-23.1.7.drv'...
+building '/nix/store/jffxmssvlcz5490z9svqrxxmp5zqd9w7-aarch64-unknown-linux-gnu-binutils-2.46.1.drv'...
+building '/nix/store/plnld2illigr8zmmbk7wv74fv5yna33m-llvm-src-23.1.7.drv'...
+building '/nix/store/6m73placlg0fnz4csmjnrsyq8jypa6v9-jemalloc-5.4.0.drv'...
+building '/nix/store/vy9saqc8y414wif6qpj92laipfb4rqgp-X-Restart-Triggers-NetworkManager-dispatcher.drv'...
+building '/nix/store/8mzdb3rfwi0xln6gs0h5435r7jv9dfbf-nspr-aarch64-unknown-linux-gnu-4.41.drv'...
+building '/nix/store/6pnnpsxpj6ys8pn43qd0lm5k8hxsriyq-libdeflate-aarch64-unknown-linux-gnu-1.27.drv'...
+building '/nix/store/c6gzchgmrchi5plc22k3b2d54ldjfdh5-pkg-config-aarch64-unknown-linux-gnu-0.29.2.drv'...
+building '/nix/store/x8349s5x01bagcdpsl3hjj70s027na1q-setup-hook.sh.drv'...
+building '/nix/store/ri2akaykbv518f5mp9ylk7gvj9jvw910-util-macros-1.20.2.drv'...
+building '/nix/store/yj9bza26mn3zxbbyr2pq6ns7h8wmgwv3-qtbase5-setup-hook.drv'...
+building '/nix/store/d2dw5fj3hw6z7lkqpmb9wk2lxpjh6qz9-ncompress-aarch64-unknown-linux-gnu-5.0.drv'...
+building '/nix/store/29qm8wlgj8d54b9xcpsl16pv89yw21h9-musl-aarch64-unknown-linux-gnu-1.2.6.drv'...
+building '/nix/store/ngj1asmwl8b389zhihm9m9c01z4hvfd2-lua-aarch64-unknown-linux-gnu-5.4.9.drv'...
+building '/nix/store/va4i13g4bf97ji44lyiw5dl9j6psp3cv-llvm-src-22.1.8.drv'...
+building '/nix/store/zi90y8xl2mg5mqhk5wkp68sbqc1hxmrl-libevdev-aarch64-unknown-linux-gnu-1.14.0.drv'...
+building '/nix/store/ifk0ldr4z3k5yl63zmbdql0vjpvhwpnq-lerc-aarch64-unknown-linux-gnu-4.3.1.drv'...
+building '/nix/store/h54spj7df2z22yzani6yxvwbsaxdgqvy-freefont-ttf-20120503.drv'...
+building '/nix/store/bbw2w8w0r54f0kd4iing5pjj4hbvbgrh-die-hook.drv'...
+building '/nix/store/id90i8zkb2ii3ghmabpwqsba05hjhqgz-compiler-rt-src-23.1.7.drv'...
+building '/nix/store/pcqxgj7kj3gx2k9lqnxihndin9lpphwz-cmocka-aarch64-unknown-linux-gnu-2.0.2.drv'...
+building '/nix/store/8iq66li0ywd0jfh4pr7l4m1w838yxah3-aws-c-common-aarch64-unknown-linux-gnu-1.0.7.drv'...
+building '/nix/store/5b9ls2jwrwigmadi922526rhq55yp8wp-mtdev-aarch64-unknown-linux-gnu-1.1.7.drv'...
+building '/nix/store/42npwqq4p3brg957x69r5yi5psv9hfm5-protobuf-c-aarch64-unknown-linux-gnu-1.5.2.drv'...
+building '/nix/store/llg3s5qpysn8kvd7q3i77pmkbgvy0cyn-make-binary-wrapper-hook.drv'...
+building '/nix/store/aa175y1k68didgdqa7mzsx97dnbaffpv-icu4c-aarch64-unknown-linux-gnu-78.3.drv'...
+building '/nix/store/f4zfwhw6y0bq169xjggcdvj1cnxcsimc-sqlite-aarch64-unknown-linux-gnu-3.54.1.drv'...
+building '/nix/store/yvwcwiwszx87qzyrwks04qqi1mb1i8p0-perl5.42.3-Config-IniFiles-3.002000-aarch64-unknown-linux-gnu.drv'...
+building '/nix/store/fy9dak4hfbzknsq0j9xp45xq42mcwg88-pkg-config-wrapper-0.29.2.drv'...
+building '/nix/store/fkbapir67dban1npajah6nfihldjy10y-perl-aarch64-unknown-linux-gnu-5.42.3-env.drv'...
+building '/nix/store/ywcp7dmapv7zjjrw1y6j9f4d7wpkl262-aws-c-compression-aarch64-unknown-linux-gnu-1.0.0.drv'...
+building '/nix/store/73cbxkk9jyiqjbcrjm2vc8143qpnza6p-compiler-rt-libc-aarch64-unknown-linux-gnu-23.1.7.drv'...
+building '/nix/store/9j3y2cq8b37v0hah5n8q1ch64jcbyg6g-perl5.42.3-JSON-4.10-aarch64-unknown-linux-gnu.drv'...
+building '/nix/store/b10f4dlijaam6gxmvnnyan0f2ih0yzw1-aarch64-unknown-linux-gnu-clang-wrapper-23.1.7.drv'...
+building '/nix/store/gviq2vw8k5sg248vddslash4r54r6ilq-perl-aarch64-unknown-linux-gnu-5.42.3-env.drv'...
+building '/nix/store/xhax1ykzq57il6mpxja9qv4ml97qv5i9-aws-checksums-aarch64-unknown-linux-gnu-1.0.0.drv'...
+building '/nix/store/nhb02izqj6qym97ndj2b40n0mbjxmj2g-rustc-1.100.1.drv'...
+building '/nix/store/8yjzynzgd123hgvzbj552d7627bj3b8x-busybox-aarch64-unknown-linux-gnu-1.37.0.drv'...
+building '/nix/store/x4zg376qcibki1d8b7ny3bs4h1q8v19j-bpftools-7.3.drv'...
+building '/nix/store/bgvd46cx5lgwjhvhlir1pfff304br7pd-etc-zshrc.drv'...
+building '/nix/store/hhzfzn4hya18pkywnzrswgv7fyklwn36-site.cfg.drv'...
+building '/nix/store/a49jys0fx2afkq6hdf7z5bak4nn367b1-perl-aarch64-unknown-linux-gnu-5.42.3-env.drv'...
+building '/nix/store/f88n11sdw07shfl4jh1vccsngxcvswmn-aws-c-sdkutils-aarch64-unknown-linux-gnu-1.0.1.drv'...
+building '/nix/store/hj28ajsw2wb1ixrb4ndwkzxac05cz8mp-rust-bindgen-hook.drv'...
+building '/nix/store/p1xfbf49lbp4jmy63s4a2cc0qw9lhyf5-fix-paths.patch.drv'...
+building '/nix/store/6l04avl70phqzgcx9vjcm1spz8bzsmb1-raspberrypi-wireless-firmware-2026-11-23.drv'...
+building '/nix/store/kyzg0wrx6pi97k99sh8rikyg6ymlxg8j-libcbor-aarch64-unknown-linux-gnu-0.14.1.drv'...
+building '/nix/store/ij8xcgl9xhm81jgv9mva8ma9ji5f0cwh-raspberrypi-wireless-firmware-2026-11-23-zstd.drv'...
+building '/nix/store/nl3mg8yvdl1fr8jia5rmb5jbnghc4c1j-qttools-libclang-main-header.patch.drv'...
+building '/nix/store/yg41kc55z2a1xxmld2cdq85qdskjmx0a-giflib-aarch64-unknown-linux-gnu-6.1.3.drv'...
+building '/nix/store/jhixnywpvfs76a6njcdfpcy0al32wycy-alsa-firmware-aarch64-unknown-linux-gnu-1.2.4.drv'...
+building '/nix/store/37qnmknwmadq0qvr9rj5jw7nhrwxx5ck-brotli-aarch64-unknown-linux-gnu-1.2.1.drv'...
+building '/nix/store/kc43yq7qaw0hrw17h8bgg8gqc32sx3m4-alsa-firmware-aarch64-unknown-linux-gnu-1.2.4-zstd.drv'...
+building '/nix/store/f4xq80cy42gvfdbc6wn8385kihiy2zib-cargo-setup-hook.sh.drv'...
+building '/nix/store/169km2dyr85k45yq2b0zsg0mpqs6a20v-db-aarch64-unknown-linux-gnu-4.8.30.drv'...
+building '/nix/store/l0hcrgkx10svzy08qkypja55yysnshrl-db-aarch64-unknown-linux-gnu-5.3.28.drv'...
+building '/nix/store/yc6318hccci8m1fxdsx1g62sfjwwkb1y-duktape-aarch64-unknown-linux-gnu-2.7.0.drv'...
+building '/nix/store/zp1lw7qdl04kgzfvg6x1gd8mnzdxxaz8-source.drv'...
+building '/nix/store/r6dbc8h564ap33dl4pn3hswbvp9bjhw8-source.drv'...
+building '/nix/store/gyqhnl7w9jfmj3p5ahazgrzx7k0lv88y-X-Restart-Triggers-systemd-modules-load.drv'...
+building '/nix/store/8pr7ph50py26yrml1a0cdl07rlnvwnyi-raspberrypi-firmware-0-unstable-20261123.drv'...
+building '/nix/store/vfrj9imv3xqhcbxkgqg9qhr7dyh0ddim-python3-3.14.11-env.drv'...
+building '/nix/store/jascr0djzszdklz5sn5bpy6c9rz6hmkh-install-firmware.sh.drv'...
+building '/nix/store/bzmcplkbk9bk9r2rsh7j8rxh3xiwkijv-replace-workspace-values.drv'...
+building '/nix/store/3fkp561977py13linrhn2kzdql3rvi4y-install-device-tree.sh.drv'...
+building '/nix/store/7d5k72fbk31h4bd2vzlq6s1610c2s3jg-python3-3.14.11-env.drv'...
+building '/nix/store/9iiq2sa17fs0msmdjj0mdd6g65rjhc04-kernelboot-gen-builder.sh.drv'...
+building '/nix/store/7hxl62i1rizdzp2zsp6rr5lj4hqns3c4-fetch-cargo-vendor-util.drv'...
+building '/nix/store/gb8439c1gb37rmb5ard2w4fnnmficcsw-nixos-generations-builder.sh.drv'...
+building '/nix/store/lzdb0nhbpckx580dlz4bcl1zsgrvw34m-mesa-libclc-tools.drv'...
+building '/nix/store/dcqc9phbk511gxpwi98fvp1qipyhwlpj-fix-paths.patch.drv'...
+building '/nix/store/078a9bxrpawvjrfi3kg5yqlwvcbn5flh-zd1211-firmware-1.5.drv'...
+building '/nix/store/bg3v5x7lj9l3i4aw4dyf4iv4g5ip51pp-wireless-regdb-2026.09.03.drv'...
+building '/nix/store/8wi4y06k8i3245j3fjwgfzzfmiynibv6-zd1211-firmware-1.5-zstd.drv'...
+building '/nix/store/ci96n46fbaxfrw5l37pc1zqr4n84m0dn-wireless-regdb-2026.09.03-zstd.drv'...
+building '/nix/store/062k2228v7rn1wxjm4aax3phdd4242hs-w3m-mktable.drv'...
+building '/nix/store/h4zq3i3a8mxhjfyc1lpqpy58hx1yqbks-valgrind-aarch64-unknown-linux-gnu-3.28.0.drv'...
+error: Cannot build '/nix/store/h4zq3i3a8mxhjfyc1lpqpy58hx1yqbks-valgrind-aarch64-unknown-linux-gnu-3.28.0.drv'.
+       Reason: builder failed with exit code 1.
+       Output paths:
+         /nix/store/6m6ajyyx3djrrjvyqrxv9v6s6ry58x60-valgrind-aarch64-unknown-linux-gnu-3.28.0-doc
+         /nix/store/7ilbbzicp3mppdifikndw966f796yd6s-valgrind-aarch64-unknown-linux-gnu-3.28.0
+         /nix/store/9x6pdi7f537n8rfscw6bwh28v7a9j0fc-valgrind-aarch64-unknown-linux-gnu-3.28.0-debug
+         /nix/store/nfbag5fxda0gdpvxf16d4xr83mvgsyyw-valgrind-aarch64-unknown-linux-gnu-3.28.0-dev
+         /nix/store/xf6l39m1ijsjn71f59grxmacw7rnnh5z-valgrind-aarch64-unknown-linux-gnu-3.28.0-man
+       Last 25 log lines:
+       > checking if x86/amd64 assembler supports 'lzcnt'... no
+       > checking if x86/amd64 assembler supports 'loopnel'... no
+       > checking if x86/amd64 assembler supports 'addr32'... no
+       > checking if x86/amd64 assembler speaks SSE4.2... no
+       > checking if x86/amd64 assembler speaks SSE4.2 x86... no
+       > checking if x86/amd64 assembler speaks AES... no
+       > checking if x86/amd64 assembler speaks AVX... no
+       > checking if x86/amd64 assembler speaks AVX2... no
+       > checking if x86/amd64 assembler speaks TSX... no
+       > checking if x86/amd64 assembler speaks BMI1 and BMI2... no
+       > checking if x86/amd64 assembler speaks FMA... no
+       > checking if amd64 assembler knows the MPX instructions... no
+       > checking if amd64 assembler knows the ADX instructions... no
+       > checking if amd64 assembler knows the RDRAND instruction... no
+       > checking if amd64 assembler knows the RDSEED instruction... no
+       > checking if amd64 assembler knows the F16C instructions... no
+       > checking if x86/amd64 assembler knows the MOVBE insn... no
+       > checking if x86/amd64 assembler knows the MOVBE insn x86... no
+       > checking if gcc supports the ifunc attribute... yes
+       > checking if gcc supports the armv8 crc feature flag... yes
+       > checking if gcc supports the armv81 feature flag and assembler supports v8.1 instructions... yes
+       > checking if gcc supports the armv82 feature flag and assembler supports v8.2 instructions... yes
+       > checking if armv82-a+dotprod is supported for tests... configure: error: in '/build/valgrind-3.28.0':
+       > configure: error: cannot run test program while cross compiling
+       > See 'config.log' for more details
+       For full logs, run:
+         nix log /nix/store/h4zq3i3a8mxhjfyc1lpqpy58hx1yqbks-valgrind-aarch64-unknown-linux-gnu-3.28.0.drv
+building '/nix/store/r57wl6nbafr49mic5w1d8vzc2hjppr9c-touchkio-linux-arm64-1.4.2.zip.drv'...
+error: Cannot build '/nix/store/4i2qqcb60qgjg0f81lmkc0lrzqiipcjv-libdrm-aarch64-unknown-linux-gnu-2.4.134.drv'.
        Reason: 1 dependency failed.
        Output paths:
-         /nix/store/9cqi2kw28a0ylrcagpzzzxydq8gnw5kd-etc-nanorc
+         /nix/store/0h743r7iv9r0py0dy2zy46gqchvjj9b5-libdrm-aarch64-unknown-linux-gnu-2.4.134
+         /nix/store/x4dkqpjp6pv0lhf7sncsqha4px3vvgkj-libdrm-aarch64-unknown-linux-gnu-2.4.134-dev
+         /nix/store/yvgsc5wz2z4sckfka5ci947wl6lmvr1m-libdrm-aarch64-unknown-linux-gnu-2.4.134-bin
+error: Cannot build '/nix/store/k23cn2qdipx27b55n3gcgn8cbzi487s2-mesa-aarch64-unknown-linux-gnu-26.3.3.drv'.
+       Reason: 1 dependency failed.
+       Output paths:
+         /nix/store/6aa4q8nr5rqxv698807133hnzy6gxf1n-mesa-aarch64-unknown-linux-gnu-26.3.3-spirv2dxil
+         /nix/store/caf89bmp5iv329hpv0js1f99kvl8h91r-mesa-aarch64-unknown-linux-gnu-26.3.3-debug
+         /nix/store/hnwxd1n400fsiw04nmlv0mqdda0pdcji-mesa-aarch64-unknown-linux-gnu-26.3.3
+         /nix/store/vcjzjgaawcpghwmsxv7q6h9ilwjlqlxs-mesa-aarch64-unknown-linux-gnu-26.3.3-opencl
+error: Cannot build '/nix/store/z7a5zar8q7aj8fj5qh719mahcfcam231-graphics-drivers.drv'.
+       Reason: 1 dependency failed.
+       Output paths:
+         /nix/store/1vrddvzhy0p8a9paqph3mmszf223yzld-graphics-drivers
+error: Cannot build '/nix/store/yy4xybqaymclm03r6xlph5c3h06jgnf9-libliftoff-aarch64-unknown-linux-gnu-0.5.0.drv'.
+       Reason: 1 dependency failed.
+       Output paths:
+         /nix/store/hh8jv7c52h9dn6swpc2y9a4xa5p8n5mk-libliftoff-aarch64-unknown-linux-gnu-0.5.0
+error: Cannot build '/nix/store/2h91xnqci20zb1rwlm3pgwv2xgyi60ga-touchkio-aarch64-unknown-linux-gnu-1.4.2.drv'.
+       Reason: 1 dependency failed.
+       Output paths:
+         /nix/store/vcpm72pg5y9c0l76jcyg34jd055kkcw4-touchkio-aarch64-unknown-linux-gnu-1.4.2
+error: Cannot build '/nix/store/1hqh8x6sg58mqa2fgc6smyag5d8rsw3a-xwayland-aarch64-unknown-linux-gnu-26.1.0.drv'.
+       Reason: 1 dependency failed.
+       Output paths:
+         /nix/store/1kbrp7vljiis83w1zki34gvykfbmlg9v-xwayland-aarch64-unknown-linux-gnu-26.1.0
+building '/nix/store/mprm7530snskjgkl5d4q1ja5fvqa3801-source.drv'...
+error: Cannot build '/nix/store/nx3y8qq91375prpp8v6426v9zk2h1dfz-graphics-driver.conf.drv'.
+       Reason: 1 dependency failed.
+       Output paths:
+         /nix/store/x1vk1bgr44v5yppha24aij38m3gpl7dk-graphics-driver.conf
 error: Cannot build '/nix/store/7dzsykkwsqj4ckp745fyf92nczkxmmj0-system-path.drv'.
        Reason: 1 dependency failed.
        Output paths:
          /nix/store/63m8lgwnxw2vpypyppxhkhz630vxspqx-system-path
+error: Cannot build '/nix/store/cqhnj8vwzbvx7gijqhhzllzic9j1fp7i-unit-cage-tty1.service.drv'.
+       Reason: 1 dependency failed.
+       Output paths:
+         /nix/store/6v6bpmxdx12d88vnp8vkn03fda1c4fzn-unit-cage-tty1.service
 error: Cannot build '/nix/store/1cnxdz51rr10pkwnxbmpvgj23lvb4kz6-nixos-system-ilbl-dash-sd-card-27.05.20261226.08188e7.drv'.
        Reason: 1 dependency failed.
        Output paths:

@@ -1,0 +1,788 @@
+warning: Git tree '/tmp/nix-cache-compiler/repo' is dirty
+Using saved setting for 'extra-substituters = https://bincache.yoke.sereia.gay https://nixos-raspberrypi.cachix.org' from ~/.local/share/nix/trusted-settings.json.
+Using saved setting for 'extra-trusted-public-keys = yoke-bin-cache:ddWddUNLU59tCn5o6xwweO88tXpcnJql6pqpF2aYkc4= nixos-raspberrypi.cachix.org-1:4iMO9LXa8BqhU+Rpg6LQKiGa2lsNh/j2oiYLNOQ5sPI=' from ~/.local/share/nix/trusted-settings.json.
+warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
+
+response body:
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>; retrying in 55 ms (attempt 1/5)
+warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
+
+response body:
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>; retrying in 97 ms (attempt 2/5)
+warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
+
+response body:
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>; retrying in 147 ms (attempt 3/5)
+warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
+
+response body:
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>; retrying in 567 ms (attempt 4/5)
+warning: unable to download 'https://bincache.yoke.sereia.gay/nix-cache-info': HTTP error 502
+
+         response body:
+
+         <html>
+         <head><title>502 Bad Gateway</title></head>
+         <body>
+         <center><h1>502 Bad Gateway</h1></center>
+         <hr><center>nginx</center>
+         </body>
+         </html>
+error:
+       … while calling the 'derivationStrict' builtin
+         at «nix-internal»/derivation-internal.nix:37:12:
+           36|
+           37|   strict = derivationStrict drvAttrs;
+             |            ^
+           38|
+
+       … while evaluating derivation 'system-manager'
+         whose name attribute is located at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/stdenv/generic/make-derivation.nix:622:11
+
+       … while evaluating attribute 'buildCommand' of derivation 'system-manager'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/build-support/trivial-builders/default.nix:88:9:
+           87|         inherit name;
+           88|         buildCommand = lib.toFunction buildCommand finalAttrs;
+             |         ^
+           89|         passAsFile = defaultPassAsFile ++ (userAttrs.passAsFile or [ ]);
+
+       … from call site
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/build-support/trivial-builders/default.nix:88:24:
+           87|         inherit name;
+           88|         buildCommand = lib.toFunction buildCommand finalAttrs;
+             |                        ^
+           89|         passAsFile = defaultPassAsFile ++ (userAttrs.passAsFile or [ ]);
+
+       … while calling 'toFunction'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/trivial.nix:1236:16:
+         1235|   */
+         1236|   toFunction = v: if isFunction v then v else k: v;
+             |                ^
+         1237|
+
+       … while evaluating a branch condition
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/trivial.nix:1236:19:
+         1235|   */
+         1236|   toFunction = v: if isFunction v then v else k: v;
+             |                   ^
+         1237|
+
+       … from call site
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/trivial.nix:1236:22:
+         1235|   */
+         1236|   toFunction = v: if isFunction v then v else k: v;
+             |                      ^
+         1237|
+
+       … while calling anonymous lambda
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/trivial.nix:1144:5:
+         1143|     in
+         1144|     f:
+             |     ^
+         1145|     # Equivalent to `isLambda f || (f ? __functor && isFunction f.__functor && isFunction (f.__functor f))`
+
+       … in the left operand of the OR (||) operator
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/trivial.nix:1148:5:
+         1147|     isLambda f
+         1148|     || (
+             |     ^
+         1149|       f ? __functor
+
+       … while calling the 'isFunction' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/trivial.nix:1147:5:
+         1146|     # but faster when `f.__functor` and `f.__functor f` are both lambdas.
+         1147|     isLambda f
+             |     ^
+         1148|     || (
+
+       … while calling the 'concatStringsSep' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/build-support/trivial-builders/default.nix:714:11:
+          713|         cd $out
+          714|         ${lib.concatStrings linkCommands}
+             |           ^
+          715|       '';
+
+       … while calling anonymous lambda
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/build-support/trivial-builders/default.nix:692:48:
+          691|
+          692|       linkCommands = lib.mapAttrsToList (name: path: ''
+             |                                                ^
+          693|         mkdir -p -- "$(dirname -- ${lib.escapeShellArg "${name}"})"
+
+       … from call site
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/build-support/trivial-builders/default.nix:694:20:
+          693|         mkdir -p -- "$(dirname -- ${lib.escapeShellArg "${name}"})"
+          694|         ln -s -- ${lib.escapeShellArg "${path}"} ${lib.escapeShellArg "${name}"}
+             |                    ^
+          695|       '') entries';
+
+       … while calling anonymous lambda
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/strings.nix:1257:5:
+         1256|     in
+         1257|     arg:
+             |     ^
+         1258|     let
+
+       … while evaluating a branch condition
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/strings.nix:1268:5:
+         1267|     in
+         1268|     if alreadyEscaped string == null then "'${escapeQuotes string}'" else string;
+             |     ^
+         1269|
+
+       … while calling the 'match' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/strings.nix:1268:8:
+         1267|     in
+         1268|     if alreadyEscaped string == null then "'${escapeQuotes string}'" else string;
+             |        ^
+         1269|
+
+       … while evaluating the second argument passed to builtins.match
+
+       … while evaluating a branch condition
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/strings.nix:1266:9:
+         1265|         # dependency on the entire original source.
+         1266|         if isPath arg && !isStorePath arg then "${arg}" else toString arg;
+             |         ^
+         1267|     in
+
+       … in the left operand of the AND (&&) operator
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/strings.nix:1266:23:
+         1265|         # dependency on the entire original source.
+         1266|         if isPath arg && !isStorePath arg then "${arg}" else toString arg;
+             |                       ^
+         1267|     in
+
+       … while calling the 'isPath' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/strings.nix:1266:12:
+         1265|         # dependency on the entire original source.
+         1266|         if isPath arg && !isStorePath arg then "${arg}" else toString arg;
+             |            ^
+         1267|     in
+
+       … while calling the 'derivationStrict' builtin
+         at «nix-internal»/derivation-internal.nix:37:12:
+           36|
+           37|   strict = derivationStrict drvAttrs;
+             |            ^
+           38|
+
+       … while evaluating derivation 'etcFiles'
+         whose name attribute is located at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/stdenv/generic/make-derivation.nix:622:11
+
+       … while evaluating attribute 'text' of derivation 'etcFiles'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/build-support/trivial-builders/default.nix:137:11:
+          136|           name
+          137|           text
+             |           ^
+          138|           executable
+
+       … while calling the 'toJSON' builtin
+         at /nix/store/jwdn85gxza4ig8n2fz9zcs6bvxrgfd5l-source/nix/lib.nix:177:18:
+          176|           destination = "/etcFiles.json";
+          177|           text = lib.generators.toJSON { } { inherit (config.build.etc) entries staticEnv; };
+             |                  ^
+          178|         };
+
+       … while evaluating attribute 'entries'
+         at /nix/store/jwdn85gxza4ig8n2fz9zcs6bvxrgfd5l-source/nix/lib.nix:177:73:
+          176|           destination = "/etcFiles.json";
+          177|           text = lib.generators.toJSON { } { inherit (config.build.etc) entries staticEnv; };
+             |                                                                         ^
+          178|         };
+
+       … while evaluating attribute '"systemd/system"'
+
+       … while evaluating attribute 'source'
+         at /nix/store/jwdn85gxza4ig8n2fz9zcs6bvxrgfd5l-source/nix/modules/default.nix:355:57:
+          354|
+          355|           entries = lib.mapAttrs (name: file: file // { source = "${srcDrvs.${name}}"; }) filteredEntries;
+             |                                                         ^
+          356|
+
+       … while calling the 'derivationStrict' builtin
+         at «nix-internal»/derivation-internal.nix:37:12:
+           36|
+           37|   strict = derivationStrict drvAttrs;
+             |            ^
+           38|
+
+       … while evaluating derivation 'systemd-system-etc-link'
+         whose name attribute is located at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/stdenv/generic/make-derivation.nix:622:11
+
+       … while evaluating attribute 'buildCommand' of derivation 'systemd-system-etc-link'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/build-support/trivial-builders/default.nix:88:9:
+           87|         inherit name;
+           88|         buildCommand = lib.toFunction buildCommand finalAttrs;
+             |         ^
+           89|         passAsFile = defaultPassAsFile ++ (userAttrs.passAsFile or [ ]);
+
+       (8 duplicate frames omitted)
+
+       … while evaluating derivation 'system-manager-units'
+         whose name attribute is located at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/stdenv/generic/make-derivation.nix:622:11
+
+       … while evaluating attribute 'buildCommand' of derivation 'system-manager-units'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/build-support/trivial-builders/default.nix:88:9:
+           87|         inherit name;
+           88|         buildCommand = lib.toFunction buildCommand finalAttrs;
+             |         ^
+           89|         passAsFile = defaultPassAsFile ++ (userAttrs.passAsFile or [ ]);
+
+       (7 duplicate frames omitted)
+
+       … while calling the 'toString' builtin
+         at /nix/store/jwdn85gxza4ig8n2fz9zcs6bvxrgfd5l-source/nix/modules/systemd.nix:286:26:
+          285|
+          286|               for i in ${toString (lib.mapAttrsToList (n: v: v.unit) enabledUnits)}; do
+             |                          ^
+          287|                 fn=$(basename $i/*)
+
+       … while evaluating the first argument passed to builtins.toString
+
+       … while calling the 'derivationStrict' builtin
+         at «nix-internal»/derivation-internal.nix:37:12:
+           36|
+           37|   strict = derivationStrict drvAttrs;
+             |            ^
+           38|
+
+       … while evaluating derivation 'unit-userborn.service'
+         whose name attribute is located at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/stdenv/generic/make-derivation.nix:622:11
+
+       … while evaluating attribute 'text' of derivation 'unit-userborn.service'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:80:11:
+           79|           allowSubstitutes = false;
+           80|           text = unit.text or "";
+             |           ^
+           81|           __structuredAttrs = true;
+
+       … from call site
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:80:18:
+           79|           allowSubstitutes = false;
+           80|           text = unit.text or "";
+             |                  ^
+           81|           __structuredAttrs = true;
+
+       … while calling anonymous lambda
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:287:38:
+          286|             let
+          287|               recurse = mapAttrs (n: v: if v._type or null == "option" then v.value else recurse v);
+             |                                      ^
+          288|             in
+
+       … while evaluating the attribute 'value'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1254:9:
+         1253|         options = [ ];
+         1254|         value = addErrorContext "while evaluating the option `${showOption loc}':" (
+             |         ^
+         1255|           if options ? apply then options.apply res.mergedValue else res.mergedValue
+
+       … while evaluating the option `systemd.units."userborn.service".text':
+
+       … while evaluating the attribute 'mergedValue'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1428:5:
+         1427|     # Type-check the remaining definitions, and merge them. Or throw if no definitions.
+         1428|     mergedValue =
+             |     ^
+         1429|       if isDefined then
+
+       … while evaluating a branch condition
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1429:7:
+         1428|     mergedValue =
+         1429|       if isDefined then
+             |       ^
+         1430|         if type.merge ? v2 then
+
+       … while evaluating the attribute 'values'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1417:11:
+         1416|         {
+         1417|           values =
+             |           ^
+         1418|             # Sort mkOrder properties.
+
+       … while evaluating a branch condition
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1419:13:
+         1418|             # Sort mkOrder properties.
+         1419|             if any (def: def.value._type or "" == "order") defsFiltered.values then
+             |             ^
+         1420|               sortProperties defsFiltered.values
+
+       … while calling the 'any' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1419:16:
+         1418|             # Sort mkOrder properties.
+         1419|             if any (def: def.value._type or "" == "order") defsFiltered.values then
+             |                ^
+         1420|               sortProperties defsFiltered.values
+
+       … from call site
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1414:26:
+         1413|           # Process mkOverride properties.
+         1414|           defsFiltered = filterOverrides' defsNormalized;
+             |                          ^
+         1415|         in
+
+       … while calling anonymous lambda
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1625:5:
+         1624|     in
+         1625|     defs:
+             |     ^
+         1626|     # Optimize for the singleton case, equivalent to the `else` clause.
+
+       … while evaluating a branch condition
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1627:5:
+         1626|     # Optimize for the singleton case, equivalent to the `else` clause.
+         1627|     if length defs == 1 then
+             |     ^
+         1628|       {
+
+       … while calling the 'length' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1627:8:
+         1626|     # Optimize for the singleton case, equivalent to the `else` clause.
+         1627|     if length defs == 1 then
+             |        ^
+         1628|       {
+
+       … while calling the 'concatMap' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1392:28:
+         1391|           # Process mkMerge and mkIf properties.
+         1392|           defsNormalized = concatMap (
+             |                            ^
+         1393|             { file, value, ... }@def:
+
+       … while calling anonymous lambda
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1393:13:
+         1392|           defsNormalized = concatMap (
+         1393|             { file, value, ... }@def:
+             |             ^
+         1394|             addErrorContext "while evaluating definitions from `${file}':" (
+
+       … while evaluating definitions from `/nix/store/jwdn85gxza4ig8n2fz9zcs6bvxrgfd5l-source/nix/modules/systemd.nix':
+
+       … while evaluating a branch condition
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1395:15:
+         1394|             addErrorContext "while evaluating definitions from `${file}':" (
+         1395|               if value ? _type then
+             |               ^
+         1396|                 map (
+
+       … from call site
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:769:12:
+          768|       ;
+          769|     text = commonUnitText def (
+             |            ^
+          770|       ''
+
+       … while calling 'commonUnitText'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:737:10:
+          736|   commonUnitText =
+          737|     def: lines:
+             |          ^
+          738|     (settingsToSections { Unit = def.unitConfig; })
+
+       … from call site
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:738:6:
+          737|     def: lines:
+          738|     (settingsToSections { Unit = def.unitConfig; })
+             |      ^
+          739|     + lines
+
+       … while calling 'settingsToSections'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:369:5:
+          368|   settingsToSections =
+          369|     settings:
+             |     ^
+          370|     concatStringsSep "\n" (
+
+       … while calling the 'concatStringsSep' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:370:5:
+          369|     settings:
+          370|     concatStringsSep "\n" (
+             |     ^
+          371|       mapAttrsToList (section_name: section_attrs: ''
+
+       … while calling anonymous lambda
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:371:37:
+          370|     concatStringsSep "\n" (
+          371|       mapAttrsToList (section_name: section_attrs: ''
+             |                                     ^
+          372|         [${section_name}]
+
+       … from call site
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:373:11:
+          372|         [${section_name}]
+          373|         ${attrsToSection section_attrs}
+             |           ^
+          374|       '') settings
+
+       … while calling 'attrsToSection'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:356:5:
+          355|   attrsToSection =
+          356|     as:
+             |     ^
+          357|     concatStrings (
+
+       … while calling the 'concatStringsSep' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:357:5:
+          356|     as:
+          357|     concatStrings (
+             |     ^
+          358|       concatLists (
+
+       … while calling the 'concatLists' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:358:7:
+          357|     concatStrings (
+          358|       concatLists (
+             |       ^
+          359|         mapAttrsToList (
+
+       … from call site
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:359:9:
+          358|       concatLists (
+          359|         mapAttrsToList (
+             |         ^
+          360|           name: value:
+
+       … while calling 'mapAttrsToList'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/attrsets.nix:1079:23:
+         1078|   */
+         1079|   mapAttrsToList = f: attrs: attrValues (mapAttrs f attrs);
+             |                       ^
+         1080|
+
+       … while calling the 'attrValues' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/attrsets.nix:1079:30:
+         1078|   */
+         1079|   mapAttrsToList = f: attrs: attrValues (mapAttrs f attrs);
+             |                              ^
+         1080|
+
+       … while calling the 'mapAttrs' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/attrsets.nix:1079:42:
+         1078|   */
+         1079|   mapAttrsToList = f: attrs: attrValues (mapAttrs f attrs);
+             |                                          ^
+         1080|
+
+       … from call site
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:738:34:
+          737|     def: lines:
+          738|     (settingsToSections { Unit = def.unitConfig; })
+             |                                  ^
+          739|     + lines
+
+       … while calling anonymous lambda
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:287:38:
+          286|             let
+          287|               recurse = mapAttrs (n: v: if v._type or null == "option" then v.value else recurse v);
+             |                                      ^
+          288|             in
+
+       … while evaluating the attribute 'value'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1254:9:
+         1253|         options = [ ];
+         1254|         value = addErrorContext "while evaluating the option `${showOption loc}':" (
+             |         ^
+         1255|           if options ? apply then options.apply res.mergedValue else res.mergedValue
+
+       … while evaluating the option `systemd.services.userborn.unitConfig':
+
+       (13 duplicate frames omitted)
+
+       … in the left operand of the update (//) operator
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:616:12:
+          615|         }
+          616|         // optionalAttrs (config ? restartTriggers && config.restartTriggers != [ ]) {
+             |            ^
+          617|           X-Restart-Triggers = "${pkgs.writeText "X-Restart-Triggers-${name}" (
+
+       … from call site
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:616:12:
+          615|         }
+          616|         // optionalAttrs (config ? restartTriggers && config.restartTriggers != [ ]) {
+             |            ^
+          617|           X-Restart-Triggers = "${pkgs.writeText "X-Restart-Triggers-${name}" (
+
+       … while calling 'optionalAttrs'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/attrsets.nix:1479:25:
+         1478|   */
+         1479|   optionalAttrs = cond: as: if cond then as else { };
+             |                         ^
+         1480|
+
+       … while evaluating a branch condition
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/attrsets.nix:1479:29:
+         1478|   */
+         1479|   optionalAttrs = cond: as: if cond then as else { };
+             |                             ^
+         1480|
+
+       … in the right operand of the AND (&&) operator
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:616:52:
+          615|         }
+          616|         // optionalAttrs (config ? restartTriggers && config.restartTriggers != [ ]) {
+             |                                                    ^
+          617|           X-Restart-Triggers = "${pkgs.writeText "X-Restart-Triggers-${name}" (
+
+       … from call site
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/lib/systemd-lib.nix:616:55:
+          615|         }
+          616|         // optionalAttrs (config ? restartTriggers && config.restartTriggers != [ ]) {
+             |                                                       ^
+          617|           X-Restart-Triggers = "${pkgs.writeText "X-Restart-Triggers-${name}" (
+
+       … while calling anonymous lambda
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:287:38:
+          286|             let
+          287|               recurse = mapAttrs (n: v: if v._type or null == "option" then v.value else recurse v);
+             |                                      ^
+          288|             in
+
+       … while evaluating the attribute 'value'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1254:9:
+         1253|         options = [ ];
+         1254|         value = addErrorContext "while evaluating the option `${showOption loc}':" (
+             |         ^
+         1255|           if options ? apply then options.apply res.mergedValue else res.mergedValue
+
+       … while evaluating the option `systemd.services.userborn.restartTriggers':
+
+       … while evaluating the attribute 'mergedValue'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1428:5:
+         1427|     # Type-check the remaining definitions, and merge them. Or throw if no definitions.
+         1428|     mergedValue =
+             |     ^
+         1429|       if isDefined then
+
+       … while evaluating the attribute 'value'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/types.nix:1061:13:
+         1060|             headError = checkDefsForError check loc defs;
+         1061|             value = map (x: x.optionalValue.value or x.mergedValue) evals;
+             |             ^
+         1062|             valueMeta.list = map (v: v.checkedAndMerged.valueMeta) evals;
+
+       … while calling the 'map' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/types.nix:1061:21:
+         1060|             headError = checkDefsForError check loc defs;
+         1061|             value = map (x: x.optionalValue.value or x.mergedValue) evals;
+             |                     ^
+         1062|             valueMeta.list = map (v: v.checkedAndMerged.valueMeta) evals;
+
+       … while calling the 'filter' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/types.nix:1041:21:
+         1040|           let
+         1041|             evals = filter (x: x.optionalValue ? value) (
+             |                     ^
+         1042|               concatLists (
+
+       … while calling anonymous lambda
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/types.nix:1041:29:
+         1040|           let
+         1041|             evals = filter (x: x.optionalValue ? value) (
+             |                             ^
+         1042|               concatLists (
+
+       … while evaluating the attribute 'optionalValue'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1494:5:
+         1493|
+         1494|     optionalValue = if isDefined then { value = mergedValue; } else { };
+             |     ^
+         1495|   };
+
+       … while evaluating a branch condition
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1494:21:
+         1493|
+         1494|     optionalValue = if isDefined then { value = mergedValue; } else { };
+             |                     ^
+         1495|   };
+
+       … while evaluating a branch condition
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1379:7:
+         1378|       # original singleton straight to the type merge.
+         1379|       if
+             |       ^
+         1380|         length defs == 1
+
+       … in the right operand of the AND (&&) operator
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1381:9:
+         1380|         length defs == 1
+         1381|         && addErrorContext "while evaluating definitions from `${(head defs).file}':" (
+             |         ^
+         1382|           !(head defs).value ? _type
+
+       … while evaluating definitions from `/nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/modules/services/system/userborn.nix':
+
+       … in the argument of the not operator
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/modules.nix:1382:12:
+         1381|         && addErrorContext "while evaluating definitions from `${(head defs).file}':" (
+         1382|           !(head defs).value ? _type
+             |            ^
+         1383|         )
+
+       … while evaluating the attribute 'value'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/types.nix:1051:25:
+         1050|                         inherit file;
+         1051|                         value = def';
+             |                         ^
+         1052|                       }
+
+       … while calling the 'elemAt' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/lists.nix:346:43:
+          345|   */
+          346|   imap1 = f: list: genList (n: f (n + 1) (elemAt list n)) (length list);
+             |                                           ^
+          347|
+
+       … from call site
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/modules/services/system/userborn.nix:55:24:
+           54|
+           55|   userbornConfigJson = pkgs.writeText "userborn.json" (builtins.toJSON userbornConfig);
+             |                        ^
+           56|   userbornStaticFiles =
+
+       … while calling 'writeText'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/build-support/trivial-builders/default.nix:199:11:
+          198|   writeText =
+          199|     name: text:
+             |           ^
+          200|     # TODO: To fully deprecate, replace the assertion with `lib.isString` and remove the warning
+
+       … in the condition of the assert statement
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/build-support/trivial-builders/default.nix:201:5:
+          200|     # TODO: To fully deprecate, replace the assertion with `lib.isString` and remove the warning
+          201|     assert
+             |     ^
+          202|       lib.strings.isConvertibleWithToString text
+
+       … in the left operand of the OR (||) operator
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/build-support/trivial-builders/default.nix:203:7:
+          202|       lib.strings.isConvertibleWithToString text
+          203|       || throw "pkgs.writeText ${lib.strings.escapeNixString name}: The second argument should be a string, but it's a ${builtins.typeOf text} instead.";
+             |       ^
+          204|     lib.warnIf (!lib.isString text)
+
+       … from call site
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/pkgs/build-support/trivial-builders/default.nix:202:7:
+          201|     assert
+          202|       lib.strings.isConvertibleWithToString text
+             |       ^
+          203|       || throw "pkgs.writeText ${lib.strings.escapeNixString name}: The second argument should be a string, but it's a ${builtins.typeOf text} instead.";
+
+       … while calling anonymous lambda
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/strings.nix:2683:5:
+         2682|     in
+         2683|     x: isStringLike x || elem (typeOf x) types || (isList x && all isConvertibleWithToString x);
+             |     ^
+         2684|
+
+       … in the left operand of the OR (||) operator
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/strings.nix:2683:48:
+         2682|     in
+         2683|     x: isStringLike x || elem (typeOf x) types || (isList x && all isConvertibleWithToString x);
+             |                                                ^
+         2684|
+
+       … in the left operand of the OR (||) operator
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/strings.nix:2683:23:
+         2682|     in
+         2683|     x: isStringLike x || elem (typeOf x) types || (isList x && all isConvertibleWithToString x);
+             |                       ^
+         2684|
+
+       … from call site
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/strings.nix:2683:8:
+         2682|     in
+         2683|     x: isStringLike x || elem (typeOf x) types || (isList x && all isConvertibleWithToString x);
+             |        ^
+         2684|
+
+       … while calling 'isStringLike'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/strings.nix:2703:18:
+         2702|   */
+         2703|   isStringLike = x: isString x || isPath x || x ? outPath || x ? __toString;
+             |                  ^
+         2704|
+
+       … in the left operand of the OR (||) operator
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/strings.nix:2703:59:
+         2702|   */
+         2703|   isStringLike = x: isString x || isPath x || x ? outPath || x ? __toString;
+             |                                                           ^
+         2704|
+
+       … in the left operand of the OR (||) operator
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/strings.nix:2703:44:
+         2702|   */
+         2703|   isStringLike = x: isString x || isPath x || x ? outPath || x ? __toString;
+             |                                            ^
+         2704|
+
+       … in the left operand of the OR (||) operator
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/strings.nix:2703:32:
+         2702|   */
+         2703|   isStringLike = x: isString x || isPath x || x ? outPath || x ? __toString;
+             |                                ^
+         2704|
+
+       … while calling the 'isString' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/lib/strings.nix:2703:21:
+         2702|   */
+         2703|   isStringLike = x: isString x || isPath x || x ? outPath || x ? __toString;
+             |                     ^
+         2704|
+
+       … while calling the 'toJSON' builtin
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/modules/services/system/userborn.nix:55:56:
+           54|
+           55|   userbornConfigJson = pkgs.writeText "userborn.json" (builtins.toJSON userbornConfig);
+             |                                                        ^
+           56|   userbornStaticFiles =
+
+       … while evaluating attribute 'normalGidRange'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/modules/services/system/userborn.nix:19:5:
+           18|     };
+           19|     normalGidRange = {
+             |     ^
+           20|       min = config.security.loginDefs.settings.GID_MIN;
+
+       … while evaluating attribute 'max'
+         at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/modules/services/system/userborn.nix:21:7:
+           20|       min = config.security.loginDefs.settings.GID_MIN;
+           21|       max = config.security.loginDefs.settings.GID_MAX;
+             |       ^
+           22|     };
+
+       error: attribute 'loginDefs' missing
+       at /nix/store/pv0rzgjwjxwhy6ps20p4xcicznc5xmbn-source/nixos/modules/services/system/userborn.nix:21:13:
+           20|       min = config.security.loginDefs.settings.GID_MIN;
+           21|       max = config.security.loginDefs.settings.GID_MAX;
+             |             ^
+           22|     };

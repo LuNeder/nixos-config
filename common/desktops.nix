@@ -11,7 +11,7 @@
     pkgs.rar # broken in aarch64
     pkgs.planify # To-do lists
     pkgs.intiface-central
-    pkgs.merpkgs.buttui
+    #pkgs.merpkgs.buttui
     pkgs.kdePackages.oxygen
     pkgs.kdePackages.oxygen-icons
     pkgs.kdePackages.oxygen-sounds

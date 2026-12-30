@@ -1,20 +1,33 @@
-{pkgs, ...}: {
-  services.minecraft-servers.servers.vanilla = {
+{pkgs, config, ...}: {
+  services.minecraft-servers.servers.poopflavoured = { # Poop bc it's called "Matcha Flavoured" and matcha tastes like poop (but in a bad way).
     enable = true;
     enableReload = true;
     whitelist = import ../../whitelist.nix;
     operators = import ../../ops.nix;
     package = pkgs.paperServers.paper-26_4;
-    jvmOpts = ((import ../../aikar-flags.nix) "2G") + "-Dpaper.disableChannelLimit=true";
+    jvmOpts = ((import ../../aikar-flags.nix) "4G") + "-Dpaper.disableChannelLimit=true";
     serverProperties = {
       server-port = 25571;
       online-mode = false;
       enforce-secure-profile = false;
       enable-rcon = false;
       enforce-secure-profiles = false;
-      motd = "The Gay Mermaid's Vanilla+ Server";
+      motd = "The Gay Mermaid's Matcha Flavoured Server";
+      difficulty = "normal";
     };
     files = {
+      "datapacks/MF_DP_1_12_11.zip" = pkgs.fetchurl {
+        url = "https://cdn.modrinth.com/data/QI0EmgZ1/versions/EBLHLYvk/MF_DP_1_12_11.zip";
+        hash = "sha256-2c85KCCIHijhLaU0RE4U8bQDJuv0SmY86YSCLEL3ICk=";
+      };
+      "world/datapacks/MF_DP_1_12_11.zip" = pkgs.fetchurl {
+        url = "https://cdn.modrinth.com/data/QI0EmgZ1/versions/EBLHLYvk/MF_DP_1_12_11.zip";
+        hash = "sha256-2c85KCCIHijhLaU0RE4U8bQDJuv0SmY86YSCLEL3ICk=";
+      };
+      "resourcepacks/MF_RP_1_12_11.zip" = pkgs.fetchurl {
+        url = "https://cdn.modrinth.com/data/QI0EmgZ1/versions/HmZtPKa6/MF_RP_1_12_11.zip";
+        hash = "sha256-kj1f3FGLmmMurJzPAXabBSKGcgVzuyMJkAeBwuCVhRk=";
+      };
       "config/paper-global.yml".value = {
         proxies.bungee-cord = {
           enabled = true;
@@ -37,7 +50,7 @@
         checkforupdates = false;
       };
       "plugins/LuckPerms/config.yml".value = {
-        server = "vanilla";
+        server = "poopflavoured";
         storage-method = "mysql";
         data = {
           address = "127.0.0.1";
@@ -47,10 +60,6 @@
           table-prefix = "luckperms_";
         };
         messaging-service = "sql";
-      };
-      "plugins/AxGraves/config.yml".value = {
-        update-notifier.enabled = false;
-        despawn-time-seconds = -1;
       };
       "plugins/ReplenishPlusPlus/config.yml".value = {
         checkUpdates = false;
@@ -80,11 +89,6 @@
           url = "https://download.luckperms.net/${build}/bukkit/loader/${pname}-Bukkit-${version}.jar";
           hash = "sha256-dDTM2ead2EQ/bI/xQR9UyGkFjsbQSc/OyFZYnFf24Mw";
         };
-      "plugins/VillagerInABukkit.jar" = pkgs.fetchurl rec {
-        pname = "VillagerInABukkit";
-        url = "https://cdn.modrinth.com/data/IAvnm8Mq/versions/f3KfjRWd/VillagerInABukkit-paper-1.6.2.jar?mr_download_reason=standalone";
-        hash = "sha256-zuMbD91N1xjXm6EziBI+vFq4V4Arp39DKl1gVAjCOIM=";
-      };
       "plugins/SkinsRestorer.jar" = pkgs.fetchurl rec {
         pname = "SkinsRestorer";
         url = "https://cdn.modrinth.com/data/TsLS8Py5/versions/kDI5xf0m/SkinsRestorer.jar?mr_download_reason=standalone";
@@ -110,11 +114,6 @@
         url = "https://cdn.modrinth.com/data/MpPUdJdc/versions/TA1yAaAB/simpletpa-1.8.jar?mr_download_reason=standalone";
         hash = "sha256-4TZq+UMhrMayvPQW74KxTa4ZCrVmPU4osOQ7Uv6KQ4g=";
       };
-      "plugins/ChunkLoader.jar" = pkgs.fetchurl rec {
-        pname = "ChunkLoader";
-        url = "https://cdn.modrinth.com/data/muS1ZQvT/versions/L033gp84/ChunkLoader-1.0.7.jar?mr_download_reason=standalone";
-        hash = "sha256-PFYzYzXSAMJ1XAlSPDNoWq4R6eftBzoNkddkOZvXUw0=";
-      };
       "plugins/ReplenishPlusPlus.jar" = pkgs.fetchurl rec {
         pname = "ReplenishPlusPlus";
         url = "https://cdn.modrinth.com/data/9rWJrVZX/versions/Dkzq2vje/ReplenishPlusPlus-7.0.2%2Bbuild.312-9b48d91-mc26.3-papermc.jar?mr_download_reason=standalonee";
@@ -125,11 +124,6 @@
         url = "https://cdn.modrinth.com/data/OhduvhIc/versions/SFHXVWPw/veinminer-paper-2.14.1.jar?mr_download_reason=standalone";
         hash = "sha256-MDsbOvPk0Z0TwBVfWe0H6GBu7g+to3HogMNetdz1fLI=";
       };
-      "plugins/AxGraves.jar" = pkgs.fetchurl rec {
-        pname = "AxGraves";
-        url = "https://cdn.modrinth.com/data/Cz6msz34/versions/QWxqif3j/AxGraves-1.34.0.jar?mr_download_reason=standalone";
-        hash = "sha256-0UHoW8ODi858bVJnDFHzIJzID5l8Bc+L2VAinbaqcyA=";
-      };
       "plugins/Plan.jar" = pkgs.fetchurl rec { # 8804
         pname = "Plan";
         url = "https://cdn.modrinth.com/data/wJQfHhxh/versions/ujwLQDzH/Plan-5.9-dev-build-3945.jar?mr_download_reason=standalone";
@@ -139,11 +133,6 @@
         pname = "UndyingPets";
         url = "https://cdn.modrinth.com/data/AVhwYiSD/versions/RSotxfFl/Undying%20Pets-1.0.0.1.jar?mr_download_reason=standalone";
         hash = "sha256-vWc+bqBPahxwBQ0TaMTJvcCYpf8ArPgiHLDQCVWduts=";
-      };
-      "plugins/MobHealth.jar" = pkgs.fetchurl rec {
-        pname = "MobHealth";
-        url = "https://cdn.modrinth.com/data/VLCY8WJF/versions/hK5BZUvL/MobHealth-2.0.3.jar?mr_download_reason=standalone";
-        hash = "sha256-I5lN1INR3ApqJC50gLhAIXJC4Ea9cF4IcoIj/IIqmfw=";
       };
       "plugins/lock-end.jar" = pkgs.fetchurl rec {
         pname = "lock-end";
